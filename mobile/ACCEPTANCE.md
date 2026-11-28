@@ -11,3 +11,9 @@
 | Đóng gói | TypeScript thành công. Expo xuất bundle Web, Android và iOS. | Bundle chưa phải bản ký phát hành qua store. |
 
 Tài khoản dùng trong phép thử đã được xóa sau nghiệm thu. Hướng dẫn khởi chạy, cấu hình và các bước kiểm tra thiết bị nằm trong [README](README.md).
+
+## Kiểm thử Expo Go và Android
+
+Đã build APK debug của com.sbtc.lingocraft và cài trên máy ảo Pixel 8 Pro API 35. Trong Expo Go 58.0.5, tài khoản QA đăng nhập Supabase thật và mở bài đang dở đúng câu 2/5. Kiểm tra SQL với hai danh tính xác nhận mỗi người chỉ thấy câu sai của mình. Tạm ẩn Nghe/Nói dùng chung thời hạn 15 phút giữa hai mục học.
+
+Đã lên lịch nhắc học, đưa Expo Go về nền và xác minh Android đăng thông báo của LingoCraft theo mã lịch của tài khoản QA. Kiểm thử này dùng máy ảo, chưa đo độ trễ thông báo trên điện thoại thật ở chế độ tiết kiệm pin. TypeScript, Expo lint và Expo export cho Android, iOS, web đều thành công.

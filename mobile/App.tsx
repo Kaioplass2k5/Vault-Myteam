@@ -1,9 +1,10 @@
+import {useQuietStudy} from './useQuietStudy';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {Brand, DeckButton, StudioHero} from './StudioUI';
 import {Speaking} from './Tutor';
 import {StudyTools} from './StudyTools';
 import {LessonPractice} from './LessonPractice';
-import React, {useEffect, useState} from 'react';
+import React, {useEffect, useRef, useState} from 'react';
 import {AppState, Platform, Pressable, ScrollView, Text, TextInput, View, useWindowDimensions, useColorScheme} from 'react-native';
 import {StatusBar} from 'expo-status-bar';
 import type {Session} from '@supabase/supabase-js';
@@ -30,7 +31,8 @@ export default function App() {
   const [tab,setTab]=useState<'Bài học'|'Luyện nói'|'Bạn học'>('Bài học');
   const c = theme.colors;
   const [session,setSession] = useState<Session|null>(null);
-  const [ready,setReady] = useState(false);
+  const [ready,setReady] = useState(!db);
+  const sessionOwner=useRef<string|undefined>(undefined);
   const [signup,setSignup] = useState(true);
   const [email,setEmail] = useState('');
   const [password,setPassword] = useState('');
@@ -44,11 +46,17 @@ export default function App() {
   const [loadError,setLoadError] = useState(false);
   const [revision,reload] = useState(0);
   const userId = session?.user.id;
+  const quietStudy=useQuietStudy(userId);
   const emailError = !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
   const passwordError = signup ? password.length < 6 : !password;
   useEffect(() => {
-    if (!db) {setReady(true); return;}
+    if (!db) return;
     const {data} = db.auth.onAuthStateChange((_event,next) => {
+      if(sessionOwner.current!==next?.user.id){
+        sessionOwner.current=next?.user.id;setProfile(null);setLoadError(false);setTab('Bài học');
+        const preferred=next?.user.user_metadata.target_track;
+        if(goals.some(g=>g.code===preferred))setGoal(preferred);
+      }
       setSession(next); setReady(true);
     });
     const listener = Platform.OS === 'web' ? null : AppState.addEventListener('change', state => {
@@ -56,9 +64,9 @@ export default function App() {
     });
     return () => { data.subscription.unsubscribe(); listener?.remove(); };
   }, []);
+  const initialGoal=session?.user.user_metadata.target_track;
   useEffect(() => {
     let current = true;
-    setProfile(null); setLoadError(false);
     const client = db;
     if (userId && client) {
       async function load() {
@@ -67,12 +75,21 @@ export default function App() {
           client!.from('learning_tracks').select('code,title').order('code'),
         ]);
         if (p.error || t.error) throw Error();
-        if (current) {setProfile(p.data); setTracks(t.data);}
+        let loaded=p.data;
+        if(current && !loaded.target_track && t.data.some(row=>row.code===initialGoal)){
+          const stored=await client!.from('profiles').update({target_track:initialGoal}).eq('id',userId!).is('target_track',null)
+            .select('target_track,hearts_current,xp_total,streak_current').maybeSingle();
+          if(stored.error)throw stored.error;
+          if(stored.data)loaded=stored.data;
+          else {const latest=await client!.from('profiles').select('target_track,hearts_current,xp_total,streak_current').eq('id',userId!).single();
+            if(latest.error)throw latest.error;loaded=latest.data;}
+        }
+        if (current) {setLoadError(false);setProfile(loaded); setTracks(t.data);}
       }
       load().catch(() => {if (current) setLoadError(true);});
     }
     return () => {current=false;};
-  }, [userId,revision]);
+  }, [userId,revision,initialGoal]);
 
   async function submit() {
     setAttempt(true); setMessage('');
@@ -92,10 +109,6 @@ export default function App() {
       }
     } catch {setMessage('Không thể kết nối. Hãy thử lại.');} finally {setBusy(false);}
   }
-  const initialGoal = session?.user.user_metadata.target_track;
-  useEffect(() => {
-    if (typeof initialGoal === 'string' && goals.some(g => g.code === initialGoal)) setGoal(initialGoal);
-  },[initialGoal,userId]);
   async function saveGoal(code:string) {
     if (!db || !userId) return;
     setBusy(true);setMessage('');
@@ -106,14 +119,6 @@ export default function App() {
       setProfile(result.data);
     } catch {setMessage('Chưa lưu được lộ trình. Vui lòng thử lại.');} finally {setBusy(false);}
   }
-  const [autoAttempt,setAutoAttempt] = useState('');
-  useEffect(() => {
-    if (!userId) {setAutoAttempt('');return;}
-    if (profile && !profile.target_track && tracks.some(t=>t.code===initialGoal) && autoAttempt!==userId) {
-      setAutoAttempt(userId); void saveGoal(initialGoal);
-    }
-  },[userId,profile,tracks,initialGoal,autoAttempt]);
-
   const label = (value:string, strong=false) => <Text style={{color:c.textPrimary,...(strong?theme.typography.headingMd:theme.typography.body)}}>{value}</Text>;
   function button(title:string, action:()=>void, primary=false) {
     return <DeckButton key={title} theme={theme} title={title} onPress={action} primary={primary} disabled={busy}/>;
@@ -172,8 +177,8 @@ export default function App() {
             {(['Bài học','Luyện nói','Bạn học'] as const).map(t=><Pressable accessibilityRole="tab" accessibilityState={{selected:tab===t}} key={t} onPress={()=>setTab(t)} style={{flex:1,minHeight:48,alignItems:'center',justifyContent:'center',backgroundColor:tab===t?c.primary:'transparent',borderRadius:12}}>
               <Text style={{fontWeight:'700',color:tab===t?c.textOnPrimary:c.textSecondary}}>{t}</Text></Pressable>)}
           </View>
-          {tab==='Bài học'&&<LessonPractice uid={userId!} hearts={profile.hearts_current} track={profile.target_track} theme={theme} onRefresh={refresh}/>}
-          {tab==='Luyện nói'&&<Speaking onRefresh={refresh} track={profile.target_track} theme={theme} uid={userId!}/>}
+          {tab==='Bài học'&&<LessonPractice quiet={quietStudy.quiet} onQuiet={()=>quietStudy.toggle(!quietStudy.quiet)} uid={userId!} hearts={profile.hearts_current} track={profile.target_track} theme={theme} onRefresh={refresh}/>}
+          {tab==='Luyện nói'&&<Speaking quiet={quietStudy.quiet} onQuiet={enabled=>{quietStudy.toggle(enabled);if(enabled)setTab('Bài học');}} onRefresh={refresh} track={profile.target_track} theme={theme} uid={userId!}/>}
           <StudyTools key={userId} visible={tab==='Bạn học'} theme={theme} uid={userId!}/>
 
         </>}

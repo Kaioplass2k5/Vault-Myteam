@@ -1,4 +1,4 @@
-# LingoCraft AI · Sprint 1
+# LingoCraft AI · Expo
 
 ## Chạy thử trên Windows
 
@@ -13,7 +13,9 @@ Copy-Item .env.example .env.local
 npm run web
 ```
 
-Để chạy trên thiết bị dùng npm start rồi mở bằng Expo Go tương thích với SDK của project. Khởi động lại Expo sau khi đổi biến môi trường.
+Để mở trên điện thoại, kết nối cùng Wi-Fi với máy phát triển, chạy `npm run go` rồi quét mã QR bằng Expo Go tương thích SDK 58. Nếu máy có nhiều card mạng, đặt REACT_NATIVE_PACKAGER_HOSTNAME bằng IPv4 Wi-Fi trước khi khởi động. Với Expo Go, Metro chuyển các yêu cầu trợ giảng qua đường dẫn /lingocraft-api đến cổng 8091 trên máy phát triển. Khởi động tutor/run.py như hướng dẫn bên dưới. Quảng cáo và thanh toán cần bản native có SDK nhà cung cấp.
+
+Khi Android SDK đã được cài, mở máy ảo rồi chạy `npm run android` để build và cài app Android riêng của nhóm. Dùng `npm run typecheck` và `npx expo lint` để kiểm tra mã.
 
 ## Kiểm tra US-01
 
@@ -66,3 +68,7 @@ Sau starter-tutor-hints.sql, áp dụng verified-rewards.sql và speech-rewards.
 | LingoCraft Pro | REVENUECAT_V1_KEY, REVENUECAT_ENTITLEMENT (mặc định pro), SUPABASE_SERVICE_ROLE_KEY. Đồng bộ khi mua/khôi phục. | Đặt EXPO_PUBLIC_RC_ANDROID_KEY / EXPO_PUBLIC_RC_IOS_KEY cho từng store, cấu hình gói monthly trong current offering và liên kết entitlement. Màn hình thanh toán của store hiển thị giá. |
 
 Nếu dùng quảng cáo cho bản phân phối, hoàn tất quy trình đồng ý quảng cáo áp dụng cho khu vực phát hành và cấu hình tài khoản quảng cáo thật. Gói mua cần thử mua, hủy, hoàn tiền, hết hạn và khôi phục trong sandbox của store; đăng ký webhook /billing/revenuecat và đặt cùng giá trị Authorization vào REVENUECAT_WEBHOOK_AUTH để đồng bộ hoàn tiền, thu hồi hoặc chuyển giao thuê bao. Khi chưa cấu hình store, người học dùng cách miễn phí ôn một câu để hồi tim.
+
+### Học tiếp và ôn tập
+
+Áp dụng 04-architecture/resume-and-review.sql sau các migration ở trên cho database mới. Trang Bài học ưu tiên bài dở có câu trả lời gần nhất. Sau khi hoàn thành bài, người học có thể xem lại lựa chọn đã sai và giải thích, không cộng hoặc trừ điểm lần nữa. Chế độ im lặng dùng chung cho hai mục Bài học và Luyện nói.

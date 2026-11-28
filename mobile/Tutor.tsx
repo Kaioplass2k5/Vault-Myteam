@@ -1,13 +1,15 @@
+import Constants from 'expo-constants';
 import {DeckButton,Wave} from './StudioUI';
-import {Platform, Pressable,Text,View} from 'react-native';
-import {useEffect,useState} from 'react';
-import AsyncStorage from '@react-native-async-storage/async-storage';
+import {Platform, Text,View} from 'react-native';
+import {useEffect,useEffectEvent,useState} from 'react';
 import * as Speech from 'expo-speech';
 import {AudioModule,RecordingPresets,setAudioModeAsync,useAudioRecorder} from 'expo-audio';
 import type {AppTheme} from './theme';
 import {db} from './supabase';
 
-const tutor=process.env.EXPO_PUBLIC_TUTOR_URL || 'http://127.0.0.1:8091';
+const metroHost=Constants.expoConfig?.hostUri;
+const devTutor=__DEV__ && metroHost ? 'http://'+metroHost+'/lingocraft-api' : undefined;
+const tutor=process.env.EXPO_PUBLIC_TUTOR_URL || devTutor || 'http://127.0.0.1:8091';
 export async function tutorRequest(path:string, body:BodyInit, type:string) {
   const token=(await db!.auth.getSession()).data.session?.access_token;
   if(!token)throw Error('Bạn cần đăng nhập.');
@@ -30,18 +32,16 @@ export function Explain({qid,theme}:{qid:string;theme:AppTheme}) {
 }
 const phrases:Record<string,[string,string]>={'a1-daily':['daily','Good morning. Nice to meet you.'],office:['office','Thanks for your help.'],'toeic-b1':['exam','Please confirm your attendance.']};
 type Score={xp?:number;method?:string;score:number;words:{word:string;ok:boolean}[];transcript:string};
-export function Speaking({theme,track,uid,onRefresh}:{onRefresh:()=>Promise<void>;theme:AppTheme;track:string;uid:string}) {
+export function Speaking({theme,track,onRefresh,quiet,onQuiet}:{quiet:boolean;onQuiet:(enabled:boolean)=>void;onRefresh:()=>Promise<void>;theme:AppTheme;track:string;uid:string}) {
   const [open,show]=useState(false),[recording,record]=useState(false),[busy,wait]=useState(false);
-  const [score,setScore]=useState<Score|null>(null),[error,fail]=useState(''),[muted,mute]=useState(0);
+  const [score,setScore]=useState<Score|null>(null),[error,fail]=useState('');
   const recorder=useAudioRecorder(RecordingPresets.HIGH_QUALITY);
+  const stopRecording=useEffectEvent(()=>{void toggle();});
   useEffect(()=>{
     if(!recording)return;
-    const stop=setTimeout(()=>{void toggle();},15000);
+    const stop=setTimeout(stopRecording,15000);
     return ()=>clearTimeout(stop);
   },[recording]);
-  const key='mute-speaking:'+uid;
-  useEffect(()=>{AsyncStorage.getItem(key).then(x=>mute(Number(x)||0));},[key]);
-  useEffect(()=>{if(muted>Date.now()){const timer=setTimeout(()=>mute(0),muted-Date.now());return()=>clearTimeout(timer);}},[muted]);
   const [id,phrase]=phrases[track]||phrases['a1-daily'];
   async function toggle(){
     wait(true);fail('');
@@ -67,8 +67,8 @@ export function Speaking({theme,track,uid,onRefresh}:{onRefresh:()=>Promise<void
     }catch{fail('Chưa xử lý được bản thu. Kiểm tra micro và kết nối tới trợ giảng.');}
     finally{wait(false);}
   }
-  async function skip(){await Speech.stop();const until=Date.now()+900000;await AsyncStorage.setItem(key,String(until));mute(until);show(false);}
-  if(muted>Date.now())return <Action theme={theme} title="Bật lại luyện nói" run={()=>{void AsyncStorage.removeItem(key);mute(0);}}/>;
+  async function skip(){await Speech.stop();show(false);onQuiet(true);}
+  if(quiet)return <Action theme={theme} title="Bật lại luyện nói" run={()=>onQuiet(false)}/>;
   if(!open)return <View style={{padding:18,gap:14,backgroundColor:theme.colors.aiSurface,borderRadius:20}}>
     <Wave size={34} color={theme.colors.aiPrimary}/><Text style={{...theme.typography.headingMd,color:theme.colors.textPrimary}}>Phòng luyện nói</Text>
     <Text style={{...theme.typography.body,color:theme.colors.textSecondary}}>{phrase}</Text>

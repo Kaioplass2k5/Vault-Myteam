@@ -31,7 +31,7 @@ export function StudyTools({uid,theme,visible}:{uid:string;theme:AppTheme;visibl
      }
    },15000);return ()=>clearInterval(timer);
  },[uid,saved]);
- async function change(fn:()=>Promise<void>){setBusy(true);setNote('');try{await fn();}catch{setNote('Chưa lưu được. Kiểm tra quyền, mã bạn học hoặc kết nối rồi thử lại.');}finally{setBusy(false);}}
+ async function change(fn:()=>Promise<void>){setBusy(true);setNote('');try{await fn();}catch(error){if(__DEV__)console.warn('StudyTools:',error instanceof Error?error.message:(error as {code?:string})?.code);setNote('Chưa lưu được. Kiểm tra quyền, mã bạn học hoặc kết nối rồi thử lại.');}finally{setBusy(false);}}
  async function reminder(value:string){
    if(value&&!/^([01]\d|2[0-3]):[0-5]\d$/.test(value)){setNote('Nhập giờ theo dạng HH:MM.');return;}
    if(Platform.OS==='web'){
@@ -40,10 +40,9 @@ export function StudyTools({uid,theme,visible}:{uid:string;theme:AppTheme;visibl
      const N=await import('expo-notifications');
      const identifier='lingocraft-daily-'+uid;
      if(value){
-       if(Platform.OS==='android')await N.setNotificationChannelAsync('daily',{name:'Nhắc học',importance:N.AndroidImportance.DEFAULT});
        if(!(await N.requestPermissionsAsync()).granted){setNote('Thiết bị chưa cho phép thông báo.');return;}
        const [hour,minute]=value.split(':').map(Number);
-       await N.scheduleNotificationAsync({identifier,content:{title:'LingoCraft AI',body:'Đến giờ luyện tiếng Anh của bạn.'},trigger:{type:N.SchedulableTriggerInputTypes.DAILY,hour,minute,channelId:'daily'}});
+       await N.scheduleNotificationAsync({identifier,content:{title:'LingoCraft AI',body:'Đến giờ luyện tiếng Anh của bạn.'},trigger:{type:N.SchedulableTriggerInputTypes.DAILY,hour,minute}});
      }else{await N.cancelScheduledNotificationAsync(identifier);}
    }
    const {error}=await db!.from('profiles').update({reminder_time:value||null}).eq('id',uid);if(error)throw error;

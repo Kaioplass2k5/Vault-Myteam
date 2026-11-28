@@ -6,15 +6,23 @@ import {Pressable, Text, View} from 'react-native';
 import {db} from './supabase';
 import type {AppTheme} from './theme';
 
-type Lesson = {id:string; title:string; estimated_minutes:number};
+type Lesson = {id:string; title:string; estimated_minutes:number; answered:number;total:number;last_answer_at:string|null;score_percent:number|null;xp_earned:number|null};
 type Question = {id:string; prompt_text:string; options_json:string[]};
 type Feedback = {correct:boolean; answer:string; choice:string};
 
-export function LessonPractice({track, theme, onRefresh,uid,hearts}:{
-  track:string; uid:string; hearts:number; theme:AppTheme; onRefresh:()=>Promise<void>;
+export function LessonPractice({track, theme, onRefresh,uid,hearts,quiet,onQuiet}:{
+  quiet:boolean;onQuiet:()=>void;track:string; uid:string; hearts:number; theme:AppTheme; onRefresh:()=>Promise<void>;
 }) {
   const [lessons,setLessons] = useState<Lesson[]>([]);
-  const [completed,setCompleted] = useState<string[]>([]);
+  const [mistakes,setMistakes]=useState<{id:string;prompt:string;choice:string;answer:string}[]|null>(null);
+  async function loadMistakes(){
+    if(!lesson)return;
+    setBusy(true);setError('');
+    try{
+      const {data,error}=await db!.rpc('my_lesson_mistakes',{lesson:lesson.id});
+      if(error)throw error;setMistakes(data);
+    }catch{setError('Chưa tải được câu cần ôn. Hãy thử lại.');}finally{setBusy(false);}
+  }
   const [results,setResults] = useState<Record<string,{score_percent:number;xp_earned:number}>>({});
   const [lesson,setLesson] = useState<Lesson|null>(null);
   const [questions,setQuestions] = useState<Question[]>([]);
@@ -40,12 +48,14 @@ export function LessonPractice({track, theme, onRefresh,uid,hearts}:{
     async function load() {
       setBusy(true); setError('');
       try {
-        const [catalog,progress]=await Promise.all([
-          db!.from('lessons').select('id,title,estimated_minutes,learning_tracks!inner(code)').eq('learning_tracks.code',track).order('order_index'),
-          db!.from('user_progress').select('lesson_id,score_percent,xp_earned'),
-        ]);
-        if(catalog.error || progress.error) throw Error();
-        if(current){setLessons(catalog.data);setCompleted(progress.data.map(p=>p.lesson_id));setResults(Object.fromEntries(progress.data.map(p=>[p.lesson_id,p])));}
+        const {data,error}=await db!.rpc('my_lesson_catalog',{track_code:track});
+        if(error)throw error;
+        const catalog:Lesson[]=data;
+        if(current){
+          setLessons(catalog);
+          setResults(Object.fromEntries(catalog.filter(l=>l.score_percent!==null)
+            .map(l=>[l.id,{score_percent:l.score_percent!,xp_earned:l.xp_earned??0}])));
+        }
       } catch {if(current)setError('Chưa tải được danh sách bài học.');}
       finally {if(current)setBusy(false);}
     }
@@ -65,7 +75,7 @@ export function LessonPractice({track, theme, onRefresh,uid,hearts}:{
       setIndex(data.filter(q=>done.has(q.id)).length);
       // Resume even if earlier answers were submitted on a different device.
       setQuestions([...data.filter(q=>done.has(q.id)),...data.filter(q=>!done.has(q.id))]);
-      setLesson(row);setFeedback(null);setChoice('');
+      setMistakes(null);setLesson(row);setFeedback(null);setChoice('');
     } catch {setError('Chưa mở được bài. Hãy thử lại.');}
     finally {setBusy(false);}
   }
@@ -90,6 +100,9 @@ export function LessonPractice({track, theme, onRefresh,uid,hearts}:{
     return <DeckButton key={title} title={title} theme={theme} onPress={fn} selected={active} primary={active&&!disabled} disabled={busy||disabled}/>;
   }
   function leave(){setLesson(null);setError('');reload(v=>v+1);}
+  const started=lessons.filter(l=>l.answered>0&&l.answered<l.total)
+    .sort((a,b)=>(b.last_answer_at??'').localeCompare(a.last_answer_at??''));
+  const resume=started[0];
   const question=questions[index];
   return <View style={{gap:12}}>
     <Text style={{...theme.typography.headingMd,color:c.textPrimary}}>{lesson?.title ?? 'Bài học của bạn'}</Text>
@@ -108,17 +121,26 @@ export function LessonPractice({track, theme, onRefresh,uid,hearts}:{
     </> : <>
       <Meter theme={theme} value={1}/><Text style={{...theme.typography.headingMd,color:c.textPrimary}}>Đã hoàn thành bài học. Kết quả của bạn đã được lưu.</Text>
       {results[lesson.id]&&<Text style={{color:c.textPrimary}}>Độ chính xác {results[lesson.id].score_percent}% · {results[lesson.id].xp_earned} XP</Text>}
+      {mistakes===null?action('Xem lại câu đã sai',loadMistakes):mistakes.length===0?
+        <Text style={{color:c.success}}>Bạn đã trả lời đúng tất cả các câu.</Text>:
+        mistakes.map(m=><View key={m.id} style={{padding:14,gap:6,borderRadius:14,backgroundColor:c.primarySurface}}>
+          <Text style={{...theme.typography.buttonLabel,color:c.textPrimary}}>{m.prompt}</Text>
+          <Text style={{color:c.textSecondary}}>Bạn chọn: {m.choice}</Text>
+          <Text style={{color:c.textPrimary}}>Đáp án: {m.answer}</Text>
+          <Explain qid={m.id} theme={theme}/></View>)}
       {action('Về lộ trình',leave,true)}
     </> : <>
+      {resume&&action('Học tiếp: '+resume.title+' · câu '+(resume.answered+1)+'/'+resume.total,()=>openLesson(resume),true)}
       {lessons.map((l,i)=><Pressable key={l.id} accessibilityRole="button" disabled={busy} onPress={()=>openLesson(l)}
         style={({pressed})=>({flexDirection:'row',alignItems:'center',gap:12,padding:14,minHeight:78,borderRadius:19,borderWidth:1,borderBottomWidth:pressed?1:3,borderColor:c.border,backgroundColor:c.background})}>
         <View style={{width:44,height:44,borderRadius:14,backgroundColor:['#D5C3FF','#CAECB8','#FFD9B3'][i%3],alignItems:'center',justifyContent:'center',borderBottomWidth:3,borderColor:['#AB91DE','#A1C98F','#DBB18C'][i%3]}}>
           <Text style={{fontWeight:'900',fontSize:20,color:'#382B48'}}>{String(i+1).padStart(2,'0')}</Text></View>
         <View style={{flex:1,gap:4}}><Text style={{...theme.typography.buttonLabel,color:c.textPrimary}}>{l.title}</Text>
-          <Text style={{fontSize:13,color:c.textSecondary}}>{l.estimated_minutes} phút{completed.includes(l.id)?' · Đã hoàn thành':''}</Text></View><Text style={{color:c.primary,fontSize:24}}>›</Text></Pressable>)}
+          <Text style={{fontSize:13,color:c.textSecondary}}>{l.estimated_minutes} phút{l.score_percent!==null?' · Đã hoàn thành':l.answered>0?' · '+l.answered+'/'+l.total+' câu':''}</Text></View><Text style={{color:c.primary,fontSize:24}}>›</Text></Pressable>)}
       {busy&&<Text style={{color:c.textSecondary}}>Đang tải…</Text>}
       {!busy&&!error&&!lessons.length&&<Text style={{color:c.textSecondary}}>Lộ trình này chưa có bài học.</Text>}
     </>}
+    {action(quiet?'Bật lại Nghe/Nói':'Tạm ẩn Nghe/Nói 15 phút',onQuiet)}
     {hearts===0&&<View style={{gap:8}}><Text style={{color:c.textPrimary}}>Hết tim · Ôn lại một câu đã sai để hồi 1 tim.</Text>
       <StoreOffers uid={uid} theme={theme} onRefresh={onRefresh}/>
       {review?<><Text style={{color:c.textPrimary}}>{review.prompt}</Text>{review.options.map(o=>action(o,()=>recover(o)))}</>:action('Ôn để hồi tim',()=>recover())}</View>}
