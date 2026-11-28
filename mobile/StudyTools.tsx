@@ -5,8 +5,9 @@ import type {AppTheme} from './theme';
 import {db} from './supabase';
 
 type Friend={member:string;label:string;state:'active'|'self'|'sent'|'incoming';invite:string|null;weekly_xp:number|null};
-export function StudyTools({uid,theme}:{uid:string;theme:AppTheme}){
- const [open,show]=useState(false),[code,setCode]=useState(''),[board,setBoard]=useState<Friend[]>([]);
+export function StudyTools({uid,theme,visible}:{uid:string;theme:AppTheme;visible:boolean}){
+ const open=visible;
+ const [code,setCode]=useState(''),[board,setBoard]=useState<Friend[]>([]);
  const [time,setTime]=useState('20:00'),[saved,setSaved]=useState(''),[note,setNote]=useState(''),[busy,setBusy]=useState(false);
  const c=theme.colors;
  async function fetchBoard(){const {data,error}=await db!.rpc('friend_board');if(error)throw error;setBoard(data);}
@@ -52,18 +53,19 @@ export function StudyTools({uid,theme}:{uid:string;theme:AppTheme}){
  const label=(s:string)=><Text style={{color:c.textPrimary,...theme.typography.body}}>{s}</Text>;
  const input=(name:string,value:string,set:(v:string)=>void)=><TextInput accessibilityLabel={name} placeholder={name} placeholderTextColor={c.textSecondary} autoCapitalize="none" value={value} onChangeText={set}
    style={{color:c.textPrimary,borderColor:c.border,borderWidth:1,padding:12,minHeight:48,borderRadius:14}}/>;
- return <View style={{gap:10}}>
-   {action(open?'Thu gọn':'Bạn học và giờ nhắc',()=>show(!open))}
+ if (!visible)return null;
+ return <View style={{gap:12}}>
    {open&&<>
-     {label('Bảng XP tuần của nhóm')}
-     {board.filter(b=>b.state==='active'||b.state==='self').map((b,i)=><Text key={b.member} style={{color:c.textPrimary}}>{i+1}. {b.state==='self'?'Bạn':b.label} · {b.weekly_xp} XP</Text>)}
+     <Text style={{...theme.typography.headingMd,color:c.textPrimary}}>Bảng XP tuần của nhóm</Text>
+     {board.filter(b=>b.state==='active'||b.state==='self').map((b,i)=><View key={b.member} style={{flexDirection:'row',gap:12,alignItems:'center',backgroundColor:c.primarySurface,padding:14,borderRadius:16}}>
+       <Text style={{fontWeight:'900',color:c.primary,fontSize:20}}>{i+1}</Text><Text style={{flex:1,fontWeight:'700',color:c.textPrimary}}>{b.state==='self'?'Bạn':b.label}</Text><Text style={{color:c.textSecondary}}>{b.weekly_xp} XP</Text></View>)}
      <Text selectable style={{color:c.textSecondary}}>Mã của bạn: {uid}</Text>
      {input('Mã bạn học',code,setCode)}
      {action('Gửi lời mời',()=>change(async()=>{const {error}=await db!.rpc('invite_friend',{friend:code.trim()});if(error)throw error;setCode('');await fetchBoard();setNote('Đã xử lý lời mời.');}))}
      {board.filter(b=>b.state==='incoming'||b.state==='sent').map(b=><View key={b.member}>{label((b.state==='sent'?'Đã gửi đến ':'Lời mời từ ')+b.label)}
        {b.state==='incoming'&&[true,false].map(accept=>action(accept?'Chấp nhận':'Từ chối',()=>change(async()=>{
          const {error}=await db!.rpc('answer_invite',{invite:b.invite,accept});if(error)throw error;await fetchBoard();})))}</View>)}
-     {label('Giờ nhắc học trên thiết bị')}{input('HH:MM',time,setTime)}
+     <View style={{height:1,marginVertical:6,backgroundColor:c.border}}/><Text style={{...theme.typography.headingMd,color:c.textPrimary}}>Giờ nhắc học trên thiết bị</Text>{input('HH:MM',time,setTime)}
      {Platform.OS==='web'&&label('Trên web, giữ trang học mở để nhận thông báo.')}
      {action('Lưu giờ nhắc',()=>change(()=>reminder(time)))}
      {!!saved&&action('Tắt nhắc học',()=>change(()=>reminder('')))}

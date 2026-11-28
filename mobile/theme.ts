@@ -1,9 +1,9 @@
 // src/theme/tokens.ts — Single Source of Truth cho toàn bộ Component & Prototype Screens
 
 export const lightColors = {
-  primary: '#4F46E5',
-  primaryPressed: '#4338CA',
-  primarySurface: '#EEF2FF',
+  primary: '#6745C4',
+  primaryPressed: '#442C8C',
+  primarySurface: '#F0EAFE',
   aiPrimary: '#7C3AED',
   aiAccent: '#06B6D4',
   aiSurface: '#F5F3FF',
@@ -16,17 +16,17 @@ export const lightColors = {
   errorSurface: '#FEF2F2',
   warning: '#D97706',
   warningSurface: '#FFFBEB',
-  background: '#F8FAFC',
+  background: '#F6F4EF',
   surface: '#FFFFFF',
-  border: '#E2E8F0',
-  textPrimary: '#0F172A',
-  textSecondary: '#475569',
+  border: '#DBD5E3',
+  textPrimary: '#201B2B',
+  textSecondary: '#655D71',
   textOnPrimary: '#FFFFFF',
 } as const;
 
 export const darkColors: Record<keyof typeof lightColors, string> = {
-  primary: '#6366F1',
-  primaryPressed: '#4F46E5',
+  primary: '#7855C8',
+  primaryPressed: '#6745C4',
   primarySurface: '#1E1B4B',
   aiPrimary: '#8B5CF6',
   aiAccent: '#22D3EE',
@@ -40,11 +40,11 @@ export const darkColors: Record<keyof typeof lightColors, string> = {
   errorSurface: '#450A0A',
   warning: '#FBBF24',
   warningSurface: '#451A03',
-  background: '#0F172A',
-  surface: '#1E293B',
-  border: '#334155',
-  textPrimary: '#F8FAFC',
-  textSecondary: '#94A3B8',
+  background: '#201B2B',
+  surface: '#2A2437',
+  border: '#4E435F',
+  textPrimary: '#F6F4EF',
+  textSecondary: '#C4B8CF',
   textOnPrimary: '#FFFFFF',
 };
 

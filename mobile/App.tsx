@@ -1,7 +1,10 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import {Brand, DeckButton, StudioHero} from './StudioUI';
+import {Speaking} from './Tutor';
 import {StudyTools} from './StudyTools';
 import {LessonPractice} from './LessonPractice';
 import React, {useEffect, useState} from 'react';
-import {AppState, Platform, Pressable, ScrollView, Text, TextInput, View, useColorScheme} from 'react-native';
+import {AppState, Platform, Pressable, ScrollView, Text, TextInput, View, useWindowDimensions, useColorScheme} from 'react-native';
 import {StatusBar} from 'expo-status-bar';
 import type {Session} from '@supabase/supabase-js';
 import {createTheme} from './theme';
@@ -16,7 +19,15 @@ type Profile = {target_track: string | null; hearts_current:number; xp_total:num
 type Track = {code:string; title:string};
 
 export default function App() {
-  const theme = createTheme(useColorScheme() === 'dark' ? 'dark' : 'light');
+  const systemDark=useColorScheme()==='dark';
+  const [override,setOverride]=useState<boolean|null>(null);
+  const theme=createTheme((override??systemDark)?'dark':'light');
+  useEffect(()=>{AsyncStorage.getItem('studio-theme').then(saved=>{if(saved==='dark'||saved==='light')setOverride(saved==='dark');}).catch(()=>{});},[]);
+  function changeMode(){
+    const next=theme.mode!=='dark';setOverride(next);void AsyncStorage.setItem('studio-theme',next?'dark':'light').catch(()=>{});
+  }
+  const wide=useWindowDimensions().width>=860;
+  const [tab,setTab]=useState<'Bài học'|'Luyện nói'|'Bạn học'>('Bài học');
   const c = theme.colors;
   const [session,setSession] = useState<Session|null>(null);
   const [ready,setReady] = useState(false);
@@ -105,16 +116,14 @@ export default function App() {
 
   const label = (value:string, strong=false) => <Text style={{color:c.textPrimary,...(strong?theme.typography.headingMd:theme.typography.body)}}>{value}</Text>;
   function button(title:string, action:()=>void, primary=false) {
-    return <Pressable key={title} accessibilityRole="button" disabled={busy} onPress={action}
-      style={({pressed})=>({minHeight:48,padding:12,justifyContent:'center',alignItems:'center',borderRadius:14,
-        backgroundColor:primary?(pressed?c.primaryPressed:c.primary):c.primarySurface,opacity:busy?0.65:1})}>
-      <Text style={{...theme.typography.buttonLabel,color:primary?c.textOnPrimary:c.textPrimary}}>{title}</Text></Pressable>;
+    return <DeckButton key={title} theme={theme} title={title} onPress={action} primary={primary} disabled={busy}/>;
   }
   function field(title:string,value:string,change:(v:string)=>void,error:string,secret=false) {
     return <View style={{gap:4}}>{label(title)}
       <TextInput accessibilityLabel={title} autoCapitalize="none" autoCorrect={false} secureTextEntry={secret}
+        placeholder={secret?'Mật khẩu của bạn':'ban@example.com'} placeholderTextColor={c.textSecondary}
         keyboardType={secret?'default':'email-address'} value={value} onChangeText={change}
-        style={{minHeight:48,borderWidth:1,borderColor:attempt&&error?c.error:c.border,borderRadius:14,paddingHorizontal:16,color:c.textPrimary,fontSize:16}}/>
+        style={{minHeight:48,borderWidth:1,borderColor:attempt&&error?c.error:c.border,borderRadius:14,paddingHorizontal:16,backgroundColor:c.background,color:c.textPrimary,fontSize:16}}/>
       {attempt&&!!error&&<Text accessibilityLiveRegion="polite" style={{color:c.error}}>{error}</Text>}</View>;
   }
   function picker(items:Track[]) {
@@ -128,13 +137,23 @@ export default function App() {
       setMessage('');setAttempt(false);setPassword('');setSignup(false);
     } catch {setMessage('Chưa đăng xuất được. Hãy thử lại.');}
   }
-  return <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{flexGrow:1,justifyContent:'center',padding:24,paddingVertical:56,backgroundColor:c.background}}>
-    <StatusBar style={theme.mode==='dark'?'light':'dark'}/>
-    <View style={{alignSelf:'center',width:'100%',maxWidth:460,gap:24}}>
-      <Text style={{...theme.typography.headingMd,color:c.primary}}>LingoCraft AI</Text>
-      <View style={{padding:24,gap:16,borderWidth:1,borderColor:c.border,borderRadius:20,backgroundColor:c.surface}}>
+  const dark=theme.mode==='dark';
+  async function refresh(){
+    const {data,error}=await db!.from('profiles').select('target_track,hearts_current,xp_total,streak_current').eq('id',userId!).single();
+    if(error)throw error;setProfile(data);
+  }
+  return <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{flexGrow:1,paddingHorizontal:wide?40:16,paddingTop:wide?30:48,paddingBottom:48,backgroundColor:c.background}}>
+    <StatusBar style={dark?'light':'dark'}/>
+    <View style={{width:'100%',alignSelf:'center',maxWidth:1100,gap:wide?32:16}}>
+      <View style={{flexDirection:'row',alignItems:'center',justifyContent:'space-between',paddingBottom:14,borderBottomWidth:1,borderColor:c.border}}>
+        <Brand theme={theme}/><Pressable accessibilityRole="button" accessibilityLabel={dark?'Bật giao diện sáng':'Bật giao diện tối'} onPress={changeMode}
+          style={{minWidth:48,minHeight:48,alignItems:'center',justifyContent:'center',borderRadius:24,backgroundColor:c.surface,borderWidth:1,borderColor:c.border}}>
+          <Text style={{color:c.textPrimary,fontSize:22}}>{dark?'☀':'☾'}</Text></Pressable></View>
+      <View style={{flexDirection:wide?'row':'column',gap:wide?28:16,alignItems:'stretch'}}>
+        {(!session||wide)&&<View style={wide?{flex:1}:{}}><StudioHero compact={!wide}/></View>}
+        <View style={{flex:wide?1.05:undefined,padding:wide?32:20,gap:16,borderWidth:1,borderBottomWidth:4,borderColor:c.border,borderRadius:28,backgroundColor:c.surface}}>
         {!ready ? label('Đang mở ứng dụng…') : !session ? <>
-          <Text style={{...theme.typography.headingLg,color:c.textPrimary}}>{signup?'Bắt đầu học tiếng Anh':'Đăng nhập'}</Text>
+          <Text style={{fontSize:30,fontWeight:'900',letterSpacing:-1,color:c.textPrimary}}>{signup?'Tạo tài khoản':'Đăng nhập'}</Text>
           {field('Email',email,setEmail,emailError?'Nhập địa chỉ email hợp lệ.':'')}
           {field('Mật khẩu',password,setPassword,passwordError?(signup?'Mật khẩu cần ít nhất 6 ký tự.':'Nhập mật khẩu.'):'',true)}
           {signup&&picker(goals)}
@@ -145,17 +164,22 @@ export default function App() {
           {picker(tracks)}{button('Lưu lộ trình',()=>saveGoal(goal),true)}
         </> : <>
           <Text style={{...theme.typography.headingLg,color:c.textPrimary}}>{tracks.find(t=>t.code===profile.target_track)?.title ?? 'Lộ trình học'}</Text>
-          {label('Tiến độ của bạn',true)}
-          {label(profile.xp_total+' XP   ·   '+profile.streak_current+' ngày liên tiếp   ·   '+profile.hearts_current+' tim')}
-          <LessonPractice uid={userId!} hearts={profile.hearts_current} track={profile.target_track} theme={theme} onRefresh={async()=>{
-            const {data,error}=await db!.from('profiles').select('target_track,hearts_current,xp_total,streak_current').eq('id',userId!).single();
-            if(error) throw error;
-            setProfile(data);
-          }}/>
-          <StudyTools key={userId} theme={theme} uid={userId!}/>
+          <View style={{flexDirection:'row',gap:8}}>
+            {[[profile.xp_total,'XP','#ECDFC2'],[profile.streak_current,'Ngày liên tiếp','#E6DBFF'],[profile.hearts_current,'Tim','#FADAD9']].map(([v,name,color])=><View key={name} style={{flex:1,padding:10,gap:4,borderRadius:15,backgroundColor:String(color)}}>
+              <Text style={{fontWeight:'900',fontSize:22,color:'#352D40'}}>{v}</Text><Text style={{color:'#51465D',fontWeight:'600',fontSize:12}}>{name}</Text></View>)}
+          </View>
+          <View style={{flexDirection:'row',gap:4,padding:4,borderRadius:16,backgroundColor:c.background}}>
+            {(['Bài học','Luyện nói','Bạn học'] as const).map(t=><Pressable accessibilityRole="tab" accessibilityState={{selected:tab===t}} key={t} onPress={()=>setTab(t)} style={{flex:1,minHeight:48,alignItems:'center',justifyContent:'center',backgroundColor:tab===t?c.primary:'transparent',borderRadius:12}}>
+              <Text style={{fontWeight:'700',color:tab===t?c.textOnPrimary:c.textSecondary}}>{t}</Text></Pressable>)}
+          </View>
+          {tab==='Bài học'&&<LessonPractice uid={userId!} hearts={profile.hearts_current} track={profile.target_track} theme={theme} onRefresh={refresh}/>}
+          {tab==='Luyện nói'&&<Speaking onRefresh={refresh} track={profile.target_track} theme={theme} uid={userId!}/>}
+          <StudyTools key={userId} visible={tab==='Bạn học'} theme={theme} uid={userId!}/>
+
         </>}
         {message!==''&&<Text accessibilityLiveRegion="polite" style={{color:c.textSecondary}}>{message}</Text>}
         {session&&button('Đăng xuất',logout)}
+      </View>
       </View>
     </View>
   </ScrollView>;

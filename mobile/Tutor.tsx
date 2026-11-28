@@ -1,3 +1,4 @@
+import {DeckButton,Wave} from './StudioUI';
 import {Platform, Pressable,Text,View} from 'react-native';
 import {useEffect,useState} from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -15,8 +16,7 @@ export async function tutorRequest(path:string, body:BodyInit, type:string) {
   return response.json();
 }
 export function Action({title,run,theme,disabled=false}:{title:string;run:()=>void;theme:AppTheme;disabled?:boolean}) {
-  return <Pressable accessibilityRole="button" disabled={disabled} onPress={run} style={{padding:12,minHeight:48,justifyContent:'center',borderRadius:14,
-    backgroundColor:theme.colors.primarySurface,opacity:disabled?0.55:1}}><Text style={{...theme.typography.buttonLabel,color:theme.colors.textPrimary}}>{title}</Text></Pressable>;
+  return <DeckButton theme={theme} title={title} onPress={run} disabled={disabled}/>;
 }
 export function Explain({qid,theme}:{qid:string;theme:AppTheme}) {
   const [text,setText]=useState(''),[busy,setBusy]=useState(false);
@@ -69,11 +69,15 @@ export function Speaking({theme,track,uid,onRefresh}:{onRefresh:()=>Promise<void
   }
   async function skip(){await Speech.stop();const until=Date.now()+900000;await AsyncStorage.setItem(key,String(until));mute(until);show(false);}
   if(muted>Date.now())return <Action theme={theme} title="Bật lại luyện nói" run={()=>{void AsyncStorage.removeItem(key);mute(0);}}/>;
-  if(!open)return <Action theme={theme} title="Luyện nói theo mẫu" run={()=>show(true)}/>;
-  return <View style={{gap:8}}>
+  if(!open)return <View style={{padding:18,gap:14,backgroundColor:theme.colors.aiSurface,borderRadius:20}}>
+    <Wave size={34} color={theme.colors.aiPrimary}/><Text style={{...theme.typography.headingMd,color:theme.colors.textPrimary}}>Phòng luyện nói</Text>
+    <Text style={{...theme.typography.body,color:theme.colors.textSecondary}}>{phrase}</Text>
+    <DeckButton theme={theme} primary title="Luyện nói theo mẫu" onPress={()=>show(true)}/></View>;
+  return <View style={{gap:12,padding:16,borderRadius:20,backgroundColor:theme.colors.aiSurface}}>
+    <View style={{flexDirection:'row',alignItems:'center',gap:12}}><Wave size={28} color={theme.colors.aiPrimary}/><Text style={{...theme.typography.caption,color:theme.colors.textSecondary}}>{recording?'Đang thu âm':'Câu nói mẫu'}</Text></View>
     <Text style={{...theme.typography.questionTitle,color:theme.colors.textPrimary}}>{phrase}</Text>
     <Action theme={theme} title="Nghe mẫu" disabled={recording||busy} run={()=>Speech.speak(phrase,{language:'en-US',rate:0.85})}/>
-    <Action theme={theme} disabled={busy} title={busy?'Đang xử lý…':recording?'Dừng và kiểm tra':'Thu âm câu trên'} run={toggle}/>
+    <DeckButton theme={theme} primary disabled={busy} title={busy?'Đang xử lý…':recording?'Dừng và kiểm tra':'Thu âm câu trên'} onPress={toggle}/>
     {score&&<><Text style={{color:theme.colors.textPrimary}}>{score.method==='pronunciation'?'Điểm phát âm':'Khớp lời đọc'}: {score.score}%{score.xp ? " · +"+score.xp+" XP" : ""}</Text>
       <Text>{score.words.map((w,i)=><Text key={i} style={{color:w.ok?theme.colors.success:theme.colors.error}}>{w.word}{w.ok?' ✓  ':' ×  '}</Text>)}</Text>
       <Text style={{color:theme.colors.textSecondary}}>{score.score<70?'Nghe lại câu mẫu và đọc chậm các từ có dấu ×.':'Bạn đã đọc được phần lớn câu mẫu.'}</Text></>}

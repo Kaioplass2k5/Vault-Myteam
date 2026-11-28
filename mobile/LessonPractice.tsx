@@ -1,5 +1,6 @@
 import {StoreOffers} from './StoreOffers';
-import {Explain,Speaking} from './Tutor';
+import {DeckButton,Meter} from './StudioUI';
+import {Explain} from './Tutor';
 import React, {useEffect, useState} from 'react';
 import {Pressable, Text, View} from 'react-native';
 import {db} from './supabase';
@@ -86,9 +87,7 @@ export function LessonPractice({track, theme, onRefresh,uid,hearts}:{
     finally {setBusy(false);}
   }
   function action(title:string,fn:()=>void,active=false,disabled=false) {
-    return <Pressable key={title} accessibilityRole="button" disabled={busy||disabled} onPress={fn}
-      style={{minHeight:48,justifyContent:'center',padding:12,borderRadius:14,backgroundColor:active?c.primary:c.primarySurface,opacity:busy||disabled?0.6:1}}>
-      <Text style={{...theme.typography.buttonLabel,color:active?c.textOnPrimary:c.textPrimary}}>{title}</Text></Pressable>;
+    return <DeckButton key={title} title={title} theme={theme} onPress={fn} selected={active} primary={active&&!disabled} disabled={busy||disabled}/>;
   }
   function leave(){setLesson(null);setError('');reload(v=>v+1);}
   const question=questions[index];
@@ -96,22 +95,27 @@ export function LessonPractice({track, theme, onRefresh,uid,hearts}:{
     <Text style={{...theme.typography.headingMd,color:c.textPrimary}}>{lesson?.title ?? 'Bài học của bạn'}</Text>
     {lesson ? question ? <>
       <Text style={{color:c.textSecondary}}>Câu {index+1} / {questions.length}</Text>
+      <Meter theme={theme} value={(index+(feedback?1:0))/questions.length}/>
       <Text style={{...theme.typography.questionTitle,color:c.textPrimary}}>{question.prompt_text}</Text>
       {question.options_json.map(option=>action(option,()=>setChoice(option),option===(feedback?.choice??choice),!!feedback))}
       {feedback ? <>
-        <Text accessibilityLiveRegion="polite" style={{color:feedback.correct?c.success:c.error}}>
-          {feedback.correct?'Chính xác! +10 XP':'Đáp án đúng: '+feedback.answer}</Text>
+        <View style={{backgroundColor:feedback.correct?c.successSurface:c.errorSurface,padding:14,borderRadius:16}}><Text accessibilityLiveRegion="polite" style={{color:feedback.correct?c.success:c.error}}>
+          {feedback.correct?'Chính xác! +10 XP':'Đáp án đúng: '+feedback.answer}</Text></View>
         {!feedback.correct&&<Explain key={question.id} qid={question.id} theme={theme}/>}
         {action('Tiếp tục',()=>{setIndex(i=>i+1);setChoice('');setFeedback(null);},true)}
       </> : action('Kiểm tra',check,true,!choice)}
       {action('Quay lại lộ trình',leave)}
     </> : <>
-      <Text style={{color:c.textPrimary}}>Đã hoàn thành bài học. Kết quả của bạn đã được lưu.</Text>
+      <Meter theme={theme} value={1}/><Text style={{...theme.typography.headingMd,color:c.textPrimary}}>Đã hoàn thành bài học. Kết quả của bạn đã được lưu.</Text>
       {results[lesson.id]&&<Text style={{color:c.textPrimary}}>Độ chính xác {results[lesson.id].score_percent}% · {results[lesson.id].xp_earned} XP</Text>}
       {action('Về lộ trình',leave,true)}
     </> : <>
-      <Speaking onRefresh={onRefresh} track={track} theme={theme} uid={uid}/>
-      {lessons.map(l=>action(l.title+' · '+l.estimated_minutes+' phút'+(completed.includes(l.id)?' · Đã hoàn thành':''),()=>openLesson(l)))}
+      {lessons.map((l,i)=><Pressable key={l.id} accessibilityRole="button" disabled={busy} onPress={()=>openLesson(l)}
+        style={({pressed})=>({flexDirection:'row',alignItems:'center',gap:12,padding:14,minHeight:78,borderRadius:19,borderWidth:1,borderBottomWidth:pressed?1:3,borderColor:c.border,backgroundColor:c.background})}>
+        <View style={{width:44,height:44,borderRadius:14,backgroundColor:['#D5C3FF','#CAECB8','#FFD9B3'][i%3],alignItems:'center',justifyContent:'center',borderBottomWidth:3,borderColor:['#AB91DE','#A1C98F','#DBB18C'][i%3]}}>
+          <Text style={{fontWeight:'900',fontSize:20,color:'#382B48'}}>{String(i+1).padStart(2,'0')}</Text></View>
+        <View style={{flex:1,gap:4}}><Text style={{...theme.typography.buttonLabel,color:c.textPrimary}}>{l.title}</Text>
+          <Text style={{fontSize:13,color:c.textSecondary}}>{l.estimated_minutes} phút{completed.includes(l.id)?' · Đã hoàn thành':''}</Text></View><Text style={{color:c.primary,fontSize:24}}>›</Text></Pressable>)}
       {busy&&<Text style={{color:c.textSecondary}}>Đang tải…</Text>}
       {!busy&&!error&&!lessons.length&&<Text style={{color:c.textSecondary}}>Lộ trình này chưa có bài học.</Text>}
     </>}
