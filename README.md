@@ -15,3 +15,8 @@ graph TD
     E --> G[03. PRDs & User Stories]
     F --> G
     G --> H[04. Architecture & DB Schema]
+```
+
+## Chạy LingoCraft AI
+
+Ứng dụng Expo, cấu hình Supabase, trợ giảng chạy cục bộ và cách thử các luồng học nằm trong [hướng dẫn ứng dụng](mobile/README.md).

@@ -1,0 +1,123 @@
+import {StoreOffers} from './StoreOffers';
+import {Explain,Speaking} from './Tutor';
+import React, {useEffect, useState} from 'react';
+import {Pressable, Text, View} from 'react-native';
+import {db} from './supabase';
+import type {AppTheme} from './theme';
+
+type Lesson = {id:string; title:string; estimated_minutes:number};
+type Question = {id:string; prompt_text:string; options_json:string[]};
+type Feedback = {correct:boolean; answer:string; choice:string};
+
+export function LessonPractice({track, theme, onRefresh,uid,hearts}:{
+  track:string; uid:string; hearts:number; theme:AppTheme; onRefresh:()=>Promise<void>;
+}) {
+  const [lessons,setLessons] = useState<Lesson[]>([]);
+  const [completed,setCompleted] = useState<string[]>([]);
+  const [results,setResults] = useState<Record<string,{score_percent:number;xp_earned:number}>>({});
+  const [lesson,setLesson] = useState<Lesson|null>(null);
+  const [questions,setQuestions] = useState<Question[]>([]);
+  const [index,setIndex] = useState(0);
+  const [choice,setChoice] = useState('');
+  const [feedback,setFeedback] = useState<Feedback|null>(null);
+  const [error,setError] = useState('');
+  const [busy,setBusy] = useState(true);
+  const [revision,reload] = useState(0);
+  const [review,setReview]=useState<{id:string;prompt:string;options:string[]}|null>(null);
+  async function recover(reply?:string) {
+    setBusy(true);setError('');
+    try {
+      const {data,error}=await db!.rpc('heart_review',{candidate:reply?review?.id:null,reply:reply??null});
+      if(error)throw error;
+      if(data.hearts){setReview(null);await onRefresh();} else {setReview(data);if(data.retry)setError('Chưa đúng. Hãy thử lại.');}
+    }catch{setError('Chưa mở được bài ôn. Hãy thử lại.');}finally{setBusy(false);}
+  }
+  const c = theme.colors;
+
+  useEffect(()=>{
+    let current=true;
+    async function load() {
+      setBusy(true); setError('');
+      try {
+        const [catalog,progress]=await Promise.all([
+          db!.from('lessons').select('id,title,estimated_minutes,learning_tracks!inner(code)').eq('learning_tracks.code',track).order('order_index'),
+          db!.from('user_progress').select('lesson_id,score_percent,xp_earned'),
+        ]);
+        if(catalog.error || progress.error) throw Error();
+        if(current){setLessons(catalog.data);setCompleted(progress.data.map(p=>p.lesson_id));setResults(Object.fromEntries(progress.data.map(p=>[p.lesson_id,p])));}
+      } catch {if(current)setError('Chưa tải được danh sách bài học.');}
+      finally {if(current)setBusy(false);}
+    }
+    void load();
+    return ()=>{current=false;};
+  },[track,revision]);
+
+  async function openLesson(row:Lesson) {
+    setBusy(true);setError('');
+    try {
+      const {data,error:loadError}=await db!.from('questions')
+        .select('id,prompt_text,options_json').eq('lesson_id',row.id).order('position');
+      if(loadError || !data.length) throw Error();
+      const answers=await db!.from('lesson_answers').select('question_id').in('question_id',data.map(q=>q.id));
+      if(answers.error) throw Error();
+      const done=new Set(answers.data.map(a=>a.question_id));
+      setIndex(data.filter(q=>done.has(q.id)).length);
+      // Resume even if earlier answers were submitted on a different device.
+      setQuestions([...data.filter(q=>done.has(q.id)),...data.filter(q=>!done.has(q.id))]);
+      setLesson(row);setFeedback(null);setChoice('');
+    } catch {setError('Chưa mở được bài. Hãy thử lại.');}
+    finally {setBusy(false);}
+  }
+  async function check() {
+    setBusy(true);setError('');
+    try {
+      const {data,error:gradeError}=await db!.rpc('check_lesson_answer',{qid:questions[index].id,selected:choice});
+      if(gradeError) {
+        if(gradeError.message.includes('NO_HEARTS')) {setError('Bạn đã hết tim. Tiến độ bài này đã được lưu.');return;}
+        throw gradeError;
+      }
+      setFeedback(data);
+      if(index===questions.length-1){
+        const result=await db!.from('user_progress').select('score_percent,xp_earned').eq('lesson_id',lesson!.id).maybeSingle();
+        if(result.data)setResults(old=>({...old,[lesson!.id]:result.data!}));
+      }
+      await onRefresh();
+    } catch {setError('Chưa đồng bộ được kết quả. Hãy thử lại.');}
+    finally {setBusy(false);}
+  }
+  function action(title:string,fn:()=>void,active=false,disabled=false) {
+    return <Pressable key={title} accessibilityRole="button" disabled={busy||disabled} onPress={fn}
+      style={{minHeight:48,justifyContent:'center',padding:12,borderRadius:14,backgroundColor:active?c.primary:c.primarySurface,opacity:busy||disabled?0.6:1}}>
+      <Text style={{...theme.typography.buttonLabel,color:active?c.textOnPrimary:c.textPrimary}}>{title}</Text></Pressable>;
+  }
+  function leave(){setLesson(null);setError('');reload(v=>v+1);}
+  const question=questions[index];
+  return <View style={{gap:12}}>
+    <Text style={{...theme.typography.headingMd,color:c.textPrimary}}>{lesson?.title ?? 'Bài học của bạn'}</Text>
+    {lesson ? question ? <>
+      <Text style={{color:c.textSecondary}}>Câu {index+1} / {questions.length}</Text>
+      <Text style={{...theme.typography.questionTitle,color:c.textPrimary}}>{question.prompt_text}</Text>
+      {question.options_json.map(option=>action(option,()=>setChoice(option),option===(feedback?.choice??choice),!!feedback))}
+      {feedback ? <>
+        <Text accessibilityLiveRegion="polite" style={{color:feedback.correct?c.success:c.error}}>
+          {feedback.correct?'Chính xác! +10 XP':'Đáp án đúng: '+feedback.answer}</Text>
+        {!feedback.correct&&<Explain key={question.id} qid={question.id} theme={theme}/>}
+        {action('Tiếp tục',()=>{setIndex(i=>i+1);setChoice('');setFeedback(null);},true)}
+      </> : action('Kiểm tra',check,true,!choice)}
+      {action('Quay lại lộ trình',leave)}
+    </> : <>
+      <Text style={{color:c.textPrimary}}>Đã hoàn thành bài học. Kết quả của bạn đã được lưu.</Text>
+      {results[lesson.id]&&<Text style={{color:c.textPrimary}}>Độ chính xác {results[lesson.id].score_percent}% · {results[lesson.id].xp_earned} XP</Text>}
+      {action('Về lộ trình',leave,true)}
+    </> : <>
+      <Speaking onRefresh={onRefresh} track={track} theme={theme} uid={uid}/>
+      {lessons.map(l=>action(l.title+' · '+l.estimated_minutes+' phút'+(completed.includes(l.id)?' · Đã hoàn thành':''),()=>openLesson(l)))}
+      {busy&&<Text style={{color:c.textSecondary}}>Đang tải…</Text>}
+      {!busy&&!error&&!lessons.length&&<Text style={{color:c.textSecondary}}>Lộ trình này chưa có bài học.</Text>}
+    </>}
+    {hearts===0&&<View style={{gap:8}}><Text style={{color:c.textPrimary}}>Hết tim · Ôn lại một câu đã sai để hồi 1 tim.</Text>
+      <StoreOffers uid={uid} theme={theme} onRefresh={onRefresh}/>
+      {review?<><Text style={{color:c.textPrimary}}>{review.prompt}</Text>{review.options.map(o=>action(o,()=>recover(o)))}</>:action('Ôn để hồi tim',()=>recover())}</View>}
+    {error!==''&&<><Text accessibilityLiveRegion="polite" style={{color:c.error}}>{error}</Text>{!lesson&&action('Tải lại',()=>reload(v=>v+1))}</>}
+  </View>;
+}

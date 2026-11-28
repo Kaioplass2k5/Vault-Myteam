@@ -1,0 +1,6 @@
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+vosk==0.3.45
+imageio-ffmpeg>=0.6,<1
+httpx>=0.28,<1
+cryptography>=44,<49
