@@ -1,69 +1,14 @@
-> **Liên kết ngữ cảnh:** [PRD Chính thức](../03-requirements/prd.md) | [Product Backlog](../03-requirements/product-backlog.md) | [DB Schema](./db-schema.md) | [Skill BA](../00-ai-harness/ba-skill.md) | [Skill UI/UX](../00-ai-harness/ui-ux-skill.md) | [Prototype Screens](../02-design-system/prototype-screens.md)
+# Kiến trúc LingoCraft AI
 
-# 🏗️ Kiến trúc Hệ thống (Software Architecture — `LingoCraft AI`)
+| Thành phần | Trách nhiệm | Điểm vào |
+|---|---|---|
+| Expo SDK 58, React Native, Expo Router | Điều hướng, hiển thị bài, phát âm, thu âm, quản lý phiên học | [Các route](../mobile/src/app) |
+| Supabase Auth và Postgres | Xác thực, hồ sơ, câu hỏi theo lộ trình, tiến độ, lịch ôn và bạn học | [Schema và RPC](db-schema.md) |
+| Học liệu đóng gói | Ngữ pháp, từ vựng, đề mô phỏng kèm ảnh và MP3 | [Thư viện](../mobile/src/app/library.tsx), [ngân hàng đề](../mobile/toeic) |
+| AsyncStorage | Từ đã lưu và lượt làm đề theo tài khoản trên thiết bị; đề có khóa riêng | [Lưu lượt thi](../mobile/toeic/useToeicSession.ts) |
+| Dịch vụ Python | Nhận yêu cầu kèm phiên đăng nhập, giải thích, xử lý tiếng nói và hội thoại | [Tutor](../tutor/server.py) |
+| Kho tra cứu | Chuẩn bị chỉ mục từ nguồn dữ liệu ngoài cho tra từ và câu ví dụ | [Công cụ dữ liệu](../content/README.md) |
 
-> **Mục tiêu:** Thiết kế kiến trúc gọn nhẹ, thực dụng cho **4 tuần Vibe Code** (Mobile App React Native + Backend API + Dịch vụ AI), đáp ứng đầy đủ các yêu cầu `FR-01`..`FR-08` và mục tiêu ổn định **O2** (tỷ lệ hoàn thành bài $\ge 70\%$, lỗi crash $\le 2$).
+**Khi trả lời bài theo chặng**, app gọi RPC để đối chiếu đáp án và trả tiến độ. **Khi làm TOEIC**, app đọc ngân hàng của đề đang chọn, lưu lựa chọn trên thiết bị và tính kết quả khi nộp. **Khi cần trợ giảng**, client gọi dịch vụ Python; trong Expo Go, Metro chuyển tiếp qua `/lingocraft-api` đến tutor ở cổng 8091 trên máy phát triển. Kiểm tra địa chỉ dịch vụ khi chuyển sang bản cài riêng.
 
----
-
-## 1. Sơ đồ Kiến trúc Tổng thể (System Architecture — Mermaid)
-
-```mermaid
-flowchart TD
-    subgraph Client["Mobile Client (React Native - Expo TypeScript)"]
-        UI["Screens & Components (02-design-system/)"]
-        Theme["Unified Design Tokens (theme.ts)"]
-        Audio["Expo Audio Recorder (Pronunciation)"]
-        Notif["Local Notifications (US-08 Nhac hoc)"]
-    end
-
-    subgraph Backend["Backend API Server (REST / Node.js or Supabase Edge)"]
-        Auth["Auth & Profile Service (FR-01)"]
-        LessonSvc["Micro-learning & Gamification Service (FR-02, FR-05, FR-06, FR-07)"]
-        AiOrch["AI Orchestrator & Rate Limiter (Freemium / Pro)"]
-    end
-
-    subgraph Data["Database & Storage"]
-        DB[("PostgreSQL / Supabase (db-schema.md)")]
-    end
-
-    subgraph ExternalAI["External AI Services"]
-        LLM["LLM API (Giai thich loi sai tieng Viet <= 4 dong - FR-03)"]
-        STT["Speech-to-Text / Pronunciation API (Cham diem phat am - FR-04)"]
-    end
-
-    UI --> Auth
-    UI --> LessonSvc
-    Audio --> AiOrch
-    UI --> AiOrch
-    Auth --> DB
-    LessonSvc --> DB
-    AiOrch --> DB
-    AiOrch --> LLM
-    AiOrch --> STT
-```
-
----
-
-## 2. Phân tách Tầng Hệ thống (Tech Stack & Responsibilities)
-
-| Tầng (Layer) | Công nghệ đề xuất (4 tuần Vibe Code) | Trách nhiệm chính |
-| :--- | :--- | :--- |
-| **Mobile App** | **React Native (Expo / TypeScript)** | Hiển thị màn hình 1 câu/màn hình (`MicroLessonScreen`), quản lý state chế độ *"Tạm ẩn Nghe/Nói 15 phút"*, thu âm giọng nói (`expo-av`) và nhắc học cục bộ (`expo-notifications`). |
-| **Backend & Auth** | **Node.js (Express/Fastify) hoặc Supabase** | Xác thực người dùng (`JWT`), lưu tiến độ học tập, tính toán `XP`, `Streak`, `Hearts`, xếp hạng thách đấu bạn bè và kiểm soát hạn mức Freemium. |
-| **Database** | **PostgreSQL (Supabase)** | Lưu trữ dữ liệu quan hệ (chi tiết tại [db-schema.md](./db-schema.md)). |
-| **AI Tutor (Text)** | **LLM API** (Prompt khóa ngữ cảnh tiếng Việt) | Nhận câu hỏi + đáp án sai + đáp án đúng $\rightarrow$ trả về lời giải thích bản địa hóa cho người Việt ($\le 4$ dòng, **$\le 3$ giây**). |
-| **AI Speaking** | **Speech-to-Text / Pronunciation Scoring API** | Nhận file audio ngắn từ `PronunciationMicButton` $\rightarrow$ trả về điểm `0–100%` và danh sách từ sai âm cuối. |
-
----
-
-## 3. Ánh xạ API Endpoints theo Functional Requirements (`prd.md`)
-
-| Mã FR | Endpoint (REST) | Method | Mục đích |
-| :--- | :--- | :---: | :--- |
-| **FR-01** | `/api/v1/auth/register`, `/api/v1/auth/login`, `/api/v1/users/me/track` | `POST` / `PATCH` | Đăng ký, đăng nhập và lưu lộ trình mục tiêu (`a1-daily`, `toeic-b1`, `office`). |
-| **FR-02, FR-06** | `/api/v1/tracks/:trackId/lessons`, `/api/v1/lessons/:lessonId/questions` | `GET` | Lấy cây kỹ năng 5–10p; client lọc/chuyển đổi câu Nghe-Nói khi bật `isSpeakingMuted`. |
-| **FR-03** | `/api/v1/ai/explain-error` | `POST` | Gửi `{ questionId, userAnswer, correctAnswer }` $\rightarrow$ nhận giải thích tiếng Việt ($\le 4$ dòng). |
-| **FR-04** | `/api/v1/ai/score-pronunciation` | `POST` | Gửi audio + câu mẫu $\rightarrow$ nhận `{ scorePercent, flaggedWords, vietnameseTip }`. |
-| **FR-05** | `/api/v1/progress/complete-lesson`, `/api/v1/hearts/recover` | `POST` | Cập nhật `XP`, `Streak`, trừ/hồi `Hearts` (sau khi xem quảng cáo hoặc gói Pro). |
-| **FR-07** | `/api/v1/leaderboard/friends` | `GET` | Lấy bảng xếp hạng XP tuần giữa nhóm bạn thách đấu. |
+[Cách chạy từng dịch vụ và cấu hình OAuth](../mobile/README.md) · [Nguồn học liệu TOEIC](../mobile/toeic/SOURCES.md)
