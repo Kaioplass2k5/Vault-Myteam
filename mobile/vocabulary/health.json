@@ -1,0 +1,356 @@
+{
+  "id": "health",
+  "title": "Sức khỏe và cơ thể",
+  "words": [
+    {
+      "term": "body",
+      "ipa": "/ˈbɑːdi/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cơ thể",
+      "example": "The diagram shows the bones in the human body."
+    },
+    {
+      "term": "heart",
+      "ipa": "/hɑːrt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tim",
+      "example": "The heart pumps blood around the body."
+    },
+    {
+      "term": "lung",
+      "ipa": "/lʌŋ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "lá phổi",
+      "example": "The diagram shows the left lung in blue."
+    },
+    {
+      "term": "brain",
+      "ipa": "/breɪn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "não",
+      "example": "The brain receives signals from your senses."
+    },
+    {
+      "term": "stomach",
+      "ipa": "/ˈstʌmək/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "dạ dày",
+      "example": "The stomach helps break down food."
+    },
+    {
+      "term": "skin",
+      "ipa": "/skɪn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "da",
+      "example": "The skin on my hands feels dry in winter."
+    },
+    {
+      "term": "bone",
+      "ipa": "/boʊn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "xương",
+      "example": "The scan showed a small bone in her wrist."
+    },
+    {
+      "term": "muscle",
+      "ipa": "/ˈmʌsəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cơ bắp",
+      "example": "A muscle in my leg felt tight after the climb."
+    },
+    {
+      "term": "joint",
+      "ipa": "/dʒɔɪnt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khớp",
+      "example": "The knee is a joint between the upper and lower leg."
+    },
+    {
+      "term": "shoulder",
+      "ipa": "/ˈʃoʊldɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vai",
+      "example": "The nurse asked me to point to the sore spot on my shoulder."
+    },
+    {
+      "term": "elbow",
+      "ipa": "/ˈelboʊ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khuỷu tay",
+      "example": "My elbow touched the arm of the chair."
+    },
+    {
+      "term": "wrist",
+      "ipa": "/rɪst/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cổ tay",
+      "example": "The nurse checked the band around my wrist."
+    },
+    {
+      "term": "ankle",
+      "ipa": "/ˈæŋkəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cổ chân",
+      "example": "The shoe rubs against my ankle."
+    },
+    {
+      "term": "knee",
+      "ipa": "/niː/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đầu gối",
+      "example": "I bent my knee to tie my shoe."
+    },
+    {
+      "term": "throat",
+      "ipa": "/θroʊt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cổ họng",
+      "example": "My throat feels dry after a long talk."
+    },
+    {
+      "term": "blood",
+      "ipa": "/blʌd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "máu",
+      "example": "The nurse labeled the tube of blood."
+    },
+    {
+      "term": "pulse",
+      "ipa": "/pʌls/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "mạch đập",
+      "example": "The nurse felt my pulse at the wrist."
+    },
+    {
+      "term": "breath",
+      "ipa": "/breθ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hơi thở",
+      "example": "I could see my breath in the cold air."
+    },
+    {
+      "term": "symptom",
+      "ipa": "/ˈsɪmptəm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "triệu chứng",
+      "example": "The nurse asked when the first symptom appeared."
+    },
+    {
+      "term": "fever",
+      "ipa": "/ˈfiːvɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cơn sốt",
+      "example": "My fever started on Sunday evening."
+    },
+    {
+      "term": "cough",
+      "ipa": "/kɔːf/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cơn ho",
+      "example": "A dry cough woke me up last night."
+    },
+    {
+      "term": "headache",
+      "ipa": "/ˈhedeɪk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cơn đau đầu",
+      "example": "I mentioned my headache at the clinic."
+    },
+    {
+      "term": "rash",
+      "ipa": "/ræʃ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vết phát ban",
+      "example": "A red rash appeared on my arm."
+    },
+    {
+      "term": "bruise",
+      "ipa": "/bruːz/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vết bầm",
+      "example": "The bruise on my shin turned purple."
+    },
+    {
+      "term": "blister",
+      "ipa": "/ˈblɪstɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vết phồng rộp",
+      "example": "My new shoes left a blister on my heel."
+    },
+    {
+      "term": "sprain",
+      "ipa": "/spreɪn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "chấn thương bong gân",
+      "example": "The doctor examined the sprain in my ankle."
+    },
+    {
+      "term": "wound",
+      "ipa": "/wuːnd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vết thương",
+      "example": "The nurse measured the wound on his knee."
+    },
+    {
+      "term": "allergy",
+      "ipa": "/ˈælərdʒi/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tình trạng dị ứng",
+      "example": "I wrote my peanut allergy on the form."
+    },
+    {
+      "term": "clinic",
+      "ipa": "/ˈklɪnɪk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phòng khám",
+      "example": "The clinic near our house opens at eight."
+    },
+    {
+      "term": "hospital",
+      "ipa": "/ˈhɑːspɪtəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bệnh viện",
+      "example": "The hospital has a quiet waiting area."
+    },
+    {
+      "term": "ward",
+      "ipa": "/wɔːrd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khu điều trị trong bệnh viện",
+      "example": "My aunt works in the children's ward."
+    },
+    {
+      "term": "patient",
+      "ipa": "/ˈpeɪʃənt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bệnh nhân",
+      "example": "The patient told the nurse how she felt."
+    },
+    {
+      "term": "nurse",
+      "ipa": "/nɝːs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "điều dưỡng viên",
+      "example": "The nurse explained the next step to me."
+    },
+    {
+      "term": "doctor",
+      "ipa": "/ˈdɑːktɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bác sĩ",
+      "example": "The doctor asked about my sleep."
+    },
+    {
+      "term": "dentist",
+      "ipa": "/ˈdentɪst/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nha sĩ",
+      "example": "My dentist showed me a picture of my teeth."
+    },
+    {
+      "term": "pharmacist",
+      "ipa": "/ˈfɑːrməsɪst/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "dược sĩ",
+      "example": "The pharmacist read the label with me."
+    },
+    {
+      "term": "thermometer",
+      "ipa": "/θɚˈmɑːmətɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhiệt kế",
+      "example": "The thermometer by the bed has a digital display."
+    },
+    {
+      "term": "bandage",
+      "ipa": "/ˈbændɪdʒ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "băng y tế",
+      "example": "The nurse wrapped a clean bandage around my hand."
+    },
+    {
+      "term": "prescription",
+      "ipa": "/prɪˈskrɪpʃən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đơn thuốc",
+      "example": "I took the prescription to the pharmacy."
+    },
+    {
+      "term": "ambulance",
+      "ipa": "/ˈæmbjələns/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "xe cứu thương",
+      "example": "The ambulance arrived at the hospital entrance."
+    },
+    {
+      "term": "checkup",
+      "ipa": "/ˈtʃekʌp/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "buổi kiểm tra sức khỏe",
+      "example": "My annual checkup is on Thursday."
+    },
+    {
+      "term": "recover",
+      "ipa": "/rɪˈkʌvɚ/",
+      "partOfSpeech": "Động từ",
+      "meaning": "hồi phục",
+      "example": "He stayed home to recover from the flu."
+    },
+    {
+      "term": "breathe",
+      "ipa": "/briːð/",
+      "partOfSpeech": "Động từ",
+      "meaning": "thở",
+      "example": "The nurse asked me to breathe slowly."
+    },
+    {
+      "term": "sneeze",
+      "ipa": "/sniːz/",
+      "partOfSpeech": "Động từ",
+      "meaning": "hắt hơi",
+      "example": "The dust made me sneeze."
+    },
+    {
+      "term": "heal",
+      "ipa": "/hiːl/",
+      "partOfSpeech": "Động từ",
+      "meaning": "lành lại",
+      "example": "It took a week for the small cut to heal."
+    },
+    {
+      "term": "swallow",
+      "ipa": "/ˈswɑːloʊ/",
+      "partOfSpeech": "Động từ",
+      "meaning": "nuốt",
+      "example": "A sore throat can make it hard to swallow."
+    },
+    {
+      "term": "dizzy",
+      "ipa": "/ˈdɪzi/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "chóng mặt",
+      "example": "I felt dizzy when I stood up."
+    },
+    {
+      "term": "sore",
+      "ipa": "/sɔːr/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "đau nhức",
+      "example": "My arms felt sore after carrying the boxes."
+    },
+    {
+      "term": "swollen",
+      "ipa": "/ˈswoʊlən/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "bị sưng",
+      "example": "My finger looked swollen after the fall."
+    },
+    {
+      "term": "healthy",
+      "ipa": "/ˈhelθi/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "khỏe mạnh",
+      "example": "She felt healthy enough to return to work."
+    }
+  ]
+}

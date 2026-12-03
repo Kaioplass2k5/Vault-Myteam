@@ -1,0 +1,356 @@
+{
+  "id": "work",
+  "title": "Giao tiếp văn phòng",
+  "words": [
+    {
+      "term": "reschedule",
+      "ipa": "/ˌriːˈskedʒuːl/",
+      "partOfSpeech": "Động từ",
+      "meaning": "đổi lịch",
+      "example": "Can we reschedule the meeting for Tuesday?"
+    },
+    {
+      "term": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hạn chót",
+      "example": "The deadline for the report is noon on Friday."
+    },
+    {
+      "term": "attachment",
+      "ipa": "/əˈtætʃmənt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tệp đính kèm",
+      "example": "The attachment contains a copy of the signed contract."
+    },
+    {
+      "term": "update",
+      "ipa": "/ˈʌpdeɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thông tin cập nhật",
+      "example": "Please give us an update on the project."
+    },
+    {
+      "term": "note",
+      "ipa": "/noʊt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ghi chú",
+      "example": "I wrote a note about the new deadline."
+    },
+    {
+      "term": "available",
+      "ipa": "/əˈveɪləbəl/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "rảnh, có thể tham gia",
+      "example": "Are you available for a call this afternoon?"
+    },
+    {
+      "term": "agenda",
+      "ipa": "/əˈdʒendə/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "chương trình cuộc họp",
+      "example": "The first item on the agenda is the new budget."
+    },
+    {
+      "term": "colleague",
+      "ipa": "/ˈkɑːliːɡ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đồng nghiệp",
+      "example": "A colleague showed me around the office."
+    },
+    {
+      "term": "supervisor",
+      "ipa": "/ˈsuːpɚvaɪzɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "người giám sát",
+      "example": "My supervisor checks the evening shift schedule."
+    },
+    {
+      "term": "assistant",
+      "ipa": "/əˈsɪstənt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "trợ lý",
+      "example": "The assistant arranged a call with our client."
+    },
+    {
+      "term": "director",
+      "ipa": "/dəˈrektɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "giám đốc",
+      "example": "The director approved the hiring plan."
+    },
+    {
+      "term": "employee",
+      "ipa": "/ɪmˈplɔɪiː/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhân viên",
+      "example": "Every employee receives a badge on the first day."
+    },
+    {
+      "term": "employer",
+      "ipa": "/ɪmˈplɔɪɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "người sử dụng lao động",
+      "example": "Her employer covers the cost of training."
+    },
+    {
+      "term": "applicant",
+      "ipa": "/ˈæplɪkənt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ứng viên",
+      "example": "Each applicant sent a sample of their work."
+    },
+    {
+      "term": "internship",
+      "ipa": "/ˈɪntɝːnʃɪp/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "kỳ thực tập",
+      "example": "My summer internship taught me how a newsroom works."
+    },
+    {
+      "term": "interview",
+      "ipa": "/ˈɪntɚvjuː/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "buổi phỏng vấn",
+      "example": "My interview for the sales position starts at ten."
+    },
+    {
+      "term": "salary",
+      "ipa": "/ˈsæləri/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tiền lương cố định",
+      "example": "The offer letter lists the annual salary."
+    },
+    {
+      "term": "bonus",
+      "ipa": "/ˈboʊnəs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tiền thưởng",
+      "example": "The team earned a bonus for finishing early."
+    },
+    {
+      "term": "benefit",
+      "ipa": "/ˈbenəfɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phúc lợi",
+      "example": "Paid leave is a valuable benefit."
+    },
+    {
+      "term": "payroll",
+      "ipa": "/ˈpeɪroʊl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bảng lương",
+      "example": "Please add the new assistant to the payroll."
+    },
+    {
+      "term": "contract",
+      "ipa": "/ˈkɑːntrækt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hợp đồng",
+      "example": "We signed a contract for three months of work."
+    },
+    {
+      "term": "clause",
+      "ipa": "/klɔːz/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "điều khoản",
+      "example": "This clause explains how either side can end the agreement."
+    },
+    {
+      "term": "budget",
+      "ipa": "/ˈbʌdʒɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ngân sách",
+      "example": "Our training budget covers two workshops."
+    },
+    {
+      "term": "expense",
+      "ipa": "/ɪkˈspens/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khoản chi",
+      "example": "The train fare is a business expense."
+    },
+    {
+      "term": "invoice",
+      "ipa": "/ˈɪnvɔɪs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hóa đơn yêu cầu thanh toán",
+      "example": "The supplier sent an invoice for the new desks."
+    },
+    {
+      "term": "proposal",
+      "ipa": "/prəˈpoʊzəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bản đề xuất",
+      "example": "Your proposal includes a useful cost estimate."
+    },
+    {
+      "term": "client",
+      "ipa": "/ˈklaɪənt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khách hàng sử dụng dịch vụ",
+      "example": "The client asked for a shorter presentation."
+    },
+    {
+      "term": "vendor",
+      "ipa": "/ˈvendɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhà cung cấp",
+      "example": "Our furniture vendor delivers on Mondays."
+    },
+    {
+      "term": "headquarters",
+      "ipa": "/ˈhedkwɔːrtɚz/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "trụ sở chính",
+      "example": "Our company moved its headquarters to Chicago."
+    },
+    {
+      "term": "department",
+      "ipa": "/dɪˈpɑːrtmənt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phòng ban",
+      "example": "The finance department handles travel claims."
+    },
+    {
+      "term": "workload",
+      "ipa": "/ˈwɝːkloʊd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khối lượng công việc",
+      "example": "Sharing the calls made the workload lighter."
+    },
+    {
+      "term": "overtime",
+      "ipa": "/ˈoʊvɚtaɪm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thời gian làm thêm giờ",
+      "example": "Overtime is paid at a higher rate."
+    },
+    {
+      "term": "shift",
+      "ipa": "/ʃɪft/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ca làm việc",
+      "example": "My evening shift ends at nine."
+    },
+    {
+      "term": "promotion",
+      "ipa": "/prəˈmoʊʃən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sự thăng chức",
+      "example": "Her promotion made her the youngest team leader."
+    },
+    {
+      "term": "policy",
+      "ipa": "/ˈpɑːləsi/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "chính sách",
+      "example": "Our travel policy sets a limit on hotel costs."
+    },
+    {
+      "term": "priority",
+      "ipa": "/praɪˈɔːrəti/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "việc ưu tiên",
+      "example": "Finishing the safety checks is our first priority."
+    },
+    {
+      "term": "negotiate",
+      "ipa": "/nɪˈɡoʊʃieɪt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "đàm phán",
+      "example": "We need to negotiate a better delivery date."
+    },
+    {
+      "term": "approve",
+      "ipa": "/əˈpruːv/",
+      "partOfSpeech": "Động từ",
+      "meaning": "phê duyệt",
+      "example": "Only the manager can approve this expense."
+    },
+    {
+      "term": "delegate",
+      "ipa": "/ˈdeləɡeɪt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "giao việc",
+      "example": "Can you delegate the filing to the new assistant?"
+    },
+    {
+      "term": "recruit",
+      "ipa": "/rɪˈkruːt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "tuyển dụng",
+      "example": "We plan to recruit two technicians this spring."
+    },
+    {
+      "term": "resign",
+      "ipa": "/rɪˈzaɪn/",
+      "partOfSpeech": "Động từ",
+      "meaning": "từ chức",
+      "example": "She decided to resign from her position in June."
+    },
+    {
+      "term": "postpone",
+      "ipa": "/poʊstˈpoʊn/",
+      "partOfSpeech": "Động từ",
+      "meaning": "hoãn lại",
+      "example": "We may postpone the launch until Monday."
+    },
+    {
+      "term": "confirm",
+      "ipa": "/kənˈfɝːm/",
+      "partOfSpeech": "Động từ",
+      "meaning": "xác nhận",
+      "example": "Please confirm the meeting time by email."
+    },
+    {
+      "term": "coordinate",
+      "ipa": "/koʊˈɔːrdəneɪt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "điều phối",
+      "example": "Two assistants coordinate the weekly deliveries."
+    },
+    {
+      "term": "reimburse",
+      "ipa": "/ˌriːɪmˈbɝːs/",
+      "partOfSpeech": "Động từ",
+      "meaning": "hoàn lại tiền đã chi",
+      "example": "The company will reimburse you for the taxi fare."
+    },
+    {
+      "term": "collaborate",
+      "ipa": "/kəˈlæbəreɪt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "cộng tác",
+      "example": "Our two teams collaborate on customer research."
+    },
+    {
+      "term": "confidential",
+      "ipa": "/ˌkɑːnfəˈdenʃəl/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "bảo mật",
+      "example": "Keep the client's contact details confidential."
+    },
+    {
+      "term": "urgent",
+      "ipa": "/ˈɝːdʒənt/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "khẩn cấp",
+      "example": "An urgent request from the warehouse needs a reply."
+    },
+    {
+      "term": "permanent",
+      "ipa": "/ˈpɝːmənənt/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "lâu dài",
+      "example": "They offered me a permanent position after the summer."
+    },
+    {
+      "term": "temporary",
+      "ipa": "/ˈtempəreri/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "tạm thời",
+      "example": "A temporary assistant will cover the busy season."
+    }
+  ]
+}

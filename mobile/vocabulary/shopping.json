@@ -1,0 +1,371 @@
+{
+  "id": "shopping",
+  "title": "Mua sắm và đổi hàng",
+  "words": [
+    {
+      "term": "discount",
+      "ipa": "/ˈdɪskaʊnt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khoản giảm giá",
+      "example": "Is there a discount?",
+      "usage": "Get a discount là được giảm giá. Danh từ discount nhấn âm đầu.",
+      "credit": {
+        "author": "carlosalberto",
+        "url": "https://tatoeba.org/en/sentences/show/13743953",
+        "license": "CC BY 2.0 FR",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+      }
+    },
+    {
+      "term": "receipt",
+      "ipa": "/rɪˈsiːt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "biên lai",
+      "example": "I kept the receipt.",
+      "usage": "Giữ receipt để chứng minh đã thanh toán. Chữ p trong receipt là âm câm.",
+      "credit": {
+        "author": "CK",
+        "url": "https://tatoeba.org/en/sentences/show/13622312",
+        "license": "CC BY 2.0 FR",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+      }
+    },
+    {
+      "term": "refund",
+      "ipa": "/ˈriːfʌnd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khoản tiền hoàn lại",
+      "example": "Can I get a refund for this shirt?",
+      "usage": "Get a refund dùng khi nhận lại tiền sau khi trả hàng."
+    },
+    {
+      "term": "price",
+      "ipa": "/praɪs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "giá bán",
+      "example": "The price on the shelf includes tax."
+    },
+    {
+      "term": "fitting",
+      "ipa": "/ˈfɪtɪŋ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "buổi thử đồ để điều chỉnh kích cỡ",
+      "example": "My final fitting for the suit is on Friday."
+    },
+    {
+      "term": "size",
+      "ipa": "/saɪz/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cỡ, kích thước",
+      "example": "The label tells you the size of the shirt."
+    },
+    {
+      "term": "loyalty",
+      "ipa": "/ˈlɔɪəlti/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sự trung thành của khách hàng",
+      "example": "The shop rewards customer loyalty with a birthday discount."
+    },
+    {
+      "term": "cashier",
+      "ipa": "/kæˈʃɪr/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thu ngân",
+      "example": "The cashier counted my change."
+    },
+    {
+      "term": "storefront",
+      "ipa": "/ˈstɔrfrʌnt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "mặt tiền cửa hàng",
+      "example": "The bakery painted its storefront blue."
+    },
+    {
+      "term": "cart",
+      "ipa": "/kɑrt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "xe đẩy mua hàng",
+      "example": "I put the heavy box in my cart."
+    },
+    {
+      "term": "basket",
+      "ipa": "/ˈbæskɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "giỏ mua hàng",
+      "example": "A basket is enough for these three items."
+    },
+    {
+      "term": "shelf",
+      "ipa": "/ʃɛlf/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "kệ hàng",
+      "example": "The batteries are on the top shelf."
+    },
+    {
+      "term": "stock",
+      "ipa": "/stɑk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hàng có sẵn để bán",
+      "example": "The shop has new stock for the weekend."
+    },
+    {
+      "term": "brand",
+      "ipa": "/brænd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thương hiệu",
+      "example": "Which brand of soap do you prefer?"
+    },
+    {
+      "term": "label",
+      "ipa": "/ˈleɪbəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhãn sản phẩm",
+      "example": "Check the label for the ingredients."
+    },
+    {
+      "term": "barcode",
+      "ipa": "/ˈbɑrˌkoʊd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "mã vạch",
+      "example": "The cashier scanned the barcode on the box."
+    },
+    {
+      "term": "coupon",
+      "ipa": "/ˈkuːpɑn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phiếu giảm giá",
+      "example": "This coupon saves me two dollars."
+    },
+    {
+      "term": "voucher",
+      "ipa": "/ˈvaʊtʃɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phiếu có giá trị đổi lấy hàng hoặc dịch vụ",
+      "example": "I used a gift voucher to buy a book."
+    },
+    {
+      "term": "sale",
+      "ipa": "/seɪl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đợt bán giảm giá",
+      "example": "The shoe sale ends on Sunday."
+    },
+    {
+      "term": "clearance",
+      "ipa": "/ˈklɪrəns/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đợt xả hàng",
+      "example": "The store held a clearance to empty its shelves."
+    },
+    {
+      "term": "bargain",
+      "ipa": "/ˈbɑrɡən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "món hàng được mua với giá hời",
+      "example": "At half the usual price, this bag is a bargain."
+    },
+    {
+      "term": "cash",
+      "ipa": "/kæʃ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tiền mặt",
+      "example": "The stall only accepts cash."
+    },
+    {
+      "term": "coin",
+      "ipa": "/kɔɪn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đồng xu",
+      "example": "I found a coin for the shopping cart."
+    },
+    {
+      "term": "change",
+      "ipa": "/tʃeɪndʒ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tiền thừa trả lại cho khách",
+      "example": "I gave her ten dollars and waited for my change."
+    },
+    {
+      "term": "wallet",
+      "ipa": "/ˈwɑlɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ví tiền",
+      "example": "My membership card is in my wallet."
+    },
+    {
+      "term": "purchase",
+      "ipa": "/ˈpɝtʃəs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "món hàng đã mua",
+      "example": "The shop packed my purchase in a paper bag."
+    },
+    {
+      "term": "exchange",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "partOfSpeech": "Động từ",
+      "meaning": "đổi hàng",
+      "example": "Can I exchange this lamp for a smaller one?"
+    },
+    {
+      "term": "return",
+      "ipa": "/rɪˈtɝn/",
+      "partOfSpeech": "Động từ",
+      "meaning": "trả lại hàng",
+      "example": "You can return the kettle within thirty days."
+    },
+    {
+      "term": "browse",
+      "ipa": "/braʊz/",
+      "partOfSpeech": "Động từ",
+      "meaning": "xem hàng",
+      "example": "I like to browse before I decide what to buy."
+    },
+    {
+      "term": "redeem",
+      "ipa": "/rɪˈdiːm/",
+      "partOfSpeech": "Động từ",
+      "meaning": "đổi phiếu hoặc điểm để nhận ưu đãi",
+      "example": "You can redeem this coupon at any branch."
+    },
+    {
+      "term": "afford",
+      "ipa": "/əˈfɔrd/",
+      "partOfSpeech": "Động từ",
+      "meaning": "có đủ tiền mua",
+      "example": "I can afford the smaller speaker."
+    },
+    {
+      "term": "spend",
+      "ipa": "/spɛnd/",
+      "partOfSpeech": "Động từ",
+      "meaning": "tiêu tiền",
+      "example": "I spend less when I shop with a list."
+    },
+    {
+      "term": "save",
+      "ipa": "/seɪv/",
+      "partOfSpeech": "Động từ",
+      "meaning": "tiết kiệm tiền",
+      "example": "We save money by buying larger packs."
+    },
+    {
+      "term": "scan",
+      "ipa": "/skæn/",
+      "partOfSpeech": "Động từ",
+      "meaning": "quét mã",
+      "example": "Please scan the code to see the price."
+    },
+    {
+      "term": "wrap",
+      "ipa": "/ræp/",
+      "partOfSpeech": "Động từ",
+      "meaning": "gói hàng",
+      "example": "Could you wrap the gift in blue paper?"
+    },
+    {
+      "term": "weigh",
+      "ipa": "/weɪ/",
+      "partOfSpeech": "Động từ",
+      "meaning": "cân để xác định khối lượng",
+      "example": "We weigh the apples before paying."
+    },
+    {
+      "term": "cheap",
+      "ipa": "/tʃiːp/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "rẻ tiền",
+      "example": "These pens are cheap when you buy a dozen."
+    },
+    {
+      "term": "expensive",
+      "ipa": "/ɪkˈspɛnsɪv/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "đắt tiền",
+      "example": "The leather bag is too expensive for me."
+    },
+    {
+      "term": "affordable",
+      "ipa": "/əˈfɔrdəbəl/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "vừa túi tiền",
+      "example": "The shop sells affordable lamps for students."
+    },
+    {
+      "term": "faulty",
+      "ipa": "/ˈfɔlti/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "bị lỗi, không hoạt động đúng",
+      "example": "The shop exchanged my faulty charger."
+    },
+    {
+      "term": "used",
+      "ipa": "/juːzd/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "đã qua sử dụng",
+      "example": "This shop sells used bicycles."
+    },
+    {
+      "term": "retailer",
+      "ipa": "/ˈriːˌteɪlɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhà bán lẻ",
+      "example": "The retailer sells directly to families."
+    },
+    {
+      "term": "merchant",
+      "ipa": "/ˈmɝtʃənt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thương nhân, người buôn bán",
+      "example": "The merchant sells handmade bowls at the market."
+    },
+    {
+      "term": "shopper",
+      "ipa": "/ˈʃɑpɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "người đi mua sắm",
+      "example": "Each shopper can buy two bags of rice."
+    },
+    {
+      "term": "stall",
+      "ipa": "/stɔl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sạp, quầy bán hàng",
+      "example": "This stall sells handmade bowls."
+    },
+    {
+      "term": "mall",
+      "ipa": "/mɔl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "trung tâm mua sắm",
+      "example": "The mall opens at ten on Sundays."
+    },
+    {
+      "term": "outlet",
+      "ipa": "/ˈaʊtˌlɛt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cửa hàng bán hàng của hãng, thường với giá giảm",
+      "example": "We found last season's shoes at the outlet."
+    },
+    {
+      "term": "deposit",
+      "ipa": "/dɪˈpɑzɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tiền đặt cọc",
+      "example": "I paid a deposit to reserve the sofa."
+    },
+    {
+      "term": "warranty",
+      "ipa": "/ˈwɔrənti/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cam kết bảo hành",
+      "example": "The blender comes with a one-year warranty."
+    },
+    {
+      "term": "wholesale",
+      "ipa": "/ˈhoʊlˌseɪl/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "thuộc về bán buôn, bán sỉ",
+      "example": "The shop gets a wholesale price when it buys a hundred boxes."
+    }
+  ]
+}

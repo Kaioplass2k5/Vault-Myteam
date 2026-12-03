@@ -1,0 +1,20 @@
+{
+  "a1-daily": {
+    "role": "A friendly barista speaking simple English",
+    "goal": "Gọi một đồ uống, nêu một yêu cầu riêng và xác nhận đơn với nhân viên.",
+    "opening": "Hi! What can I get for you today?",
+    "starter": "Could I have a latte with oat milk, please?"
+  },
+  "office": {
+    "role": "A colleague negotiating a meeting time",
+    "goal": "Xin đổi lịch họp, giải thích lý do và thống nhất một thời gian mới.",
+    "opening": "Hi! Did you want to talk about our meeting?",
+    "starter": "Could we move our meeting? I have another appointment."
+  },
+  "toeic-b1": {
+    "role": "A hotel receptionist helping a guest with a reservation",
+    "goal": "Giới thiệu đặt phòng, nêu một nhu cầu riêng và xác nhận phương án với lễ tân.",
+    "opening": "Good evening! How can I help you with your stay?",
+    "starter": "I have a reservation, but my flight arrives after midnight."
+  }
+}

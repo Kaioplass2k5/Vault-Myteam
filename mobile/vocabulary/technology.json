@@ -1,0 +1,356 @@
+{
+  "id": "technology",
+  "title": "Máy tính và công nghệ",
+  "words": [
+    {
+      "term": "computer",
+      "ipa": "/kəmˈpjuːtɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "máy tính",
+      "example": "This computer stores the school's collection of photographs."
+    },
+    {
+      "term": "laptop",
+      "ipa": "/ˈlæptɑːp/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "máy tính xách tay",
+      "example": "My laptop fits inside this small backpack."
+    },
+    {
+      "term": "tablet",
+      "ipa": "/ˈtæblət/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "máy tính bảng",
+      "example": "I read the magazine on my tablet."
+    },
+    {
+      "term": "keyboard",
+      "ipa": "/ˈkiːbɔːrd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bàn phím",
+      "example": "This keyboard has large letters on the keys."
+    },
+    {
+      "term": "mouse",
+      "ipa": "/maʊs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "chuột máy tính",
+      "example": "Move the mouse to place the pointer over the picture."
+    },
+    {
+      "term": "monitor",
+      "ipa": "/ˈmɑːnətɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "màn hình máy tính",
+      "example": "I connected a larger monitor to my laptop."
+    },
+    {
+      "term": "printer",
+      "ipa": "/ˈprɪntɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "máy in",
+      "example": "The printer needs more paper."
+    },
+    {
+      "term": "stylus",
+      "ipa": "/ˈstaɪləs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bút cảm ứng",
+      "example": "I use a stylus to draw on my tablet."
+    },
+    {
+      "term": "router",
+      "ipa": "/ˈraʊtɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bộ định tuyến",
+      "example": "The new router sends a stronger signal upstairs."
+    },
+    {
+      "term": "cable",
+      "ipa": "/ˈkeɪbəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "dây cáp",
+      "example": "This cable connects the camera to the computer."
+    },
+    {
+      "term": "battery",
+      "ipa": "/ˈbætəri/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "pin",
+      "example": "The battery lasts a full day on one charge."
+    },
+    {
+      "term": "charger",
+      "ipa": "/ˈtʃɑːrdʒɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bộ sạc",
+      "example": "I left my phone charger in the kitchen."
+    },
+    {
+      "term": "socket",
+      "ipa": "/ˈsɑːkət/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ổ cắm",
+      "example": "Plug the screen into the socket by the window."
+    },
+    {
+      "term": "microphone",
+      "ipa": "/ˈmaɪkrəfoʊn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "micrô",
+      "example": "Speak into the microphone after the tone."
+    },
+    {
+      "term": "speaker",
+      "ipa": "/ˈspiːkɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "loa",
+      "example": "The small speaker fills the room with music."
+    },
+    {
+      "term": "headphones",
+      "ipa": "/ˈhedfoʊnz/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tai nghe chụp tai",
+      "example": "These headphones have soft pads around both ears."
+    },
+    {
+      "term": "webcam",
+      "ipa": "/ˈwebkæm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "camera dùng cho máy tính",
+      "example": "My webcam sits above the monitor."
+    },
+    {
+      "term": "device",
+      "ipa": "/dɪˈvaɪs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thiết bị",
+      "example": "You can pair one device with the speaker at a time."
+    },
+    {
+      "term": "sensor",
+      "ipa": "/ˈsensɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cảm biến",
+      "example": "A sensor turns on the light when the door opens."
+    },
+    {
+      "term": "processor",
+      "ipa": "/ˈprɑːsesɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bộ xử lý",
+      "example": "A faster processor makes the video easier to edit."
+    },
+    {
+      "term": "memory",
+      "ipa": "/ˈmeməri/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bộ nhớ",
+      "example": "Close a few programs to free up memory."
+    },
+    {
+      "term": "storage",
+      "ipa": "/ˈstɔːrɪdʒ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "dung lượng lưu trữ",
+      "example": "My phone has enough storage for another video."
+    },
+    {
+      "term": "software",
+      "ipa": "/ˈsɔːftwer/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phần mềm",
+      "example": "This software lets you add captions to videos."
+    },
+    {
+      "term": "hardware",
+      "ipa": "/ˈhɑːrdwer/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phần cứng",
+      "example": "The technician checked the hardware inside the computer."
+    },
+    {
+      "term": "browser",
+      "ipa": "/ˈbraʊzɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "trình duyệt",
+      "example": "Open the address in your browser."
+    },
+    {
+      "term": "website",
+      "ipa": "/ˈwebsaɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "trang web",
+      "example": "The library lists its opening hours on its website."
+    },
+    {
+      "term": "link",
+      "ipa": "/lɪŋk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đường liên kết",
+      "example": "Follow the link to view the photo album."
+    },
+    {
+      "term": "cursor",
+      "ipa": "/ˈkɝːsɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "con trỏ",
+      "example": "Place the cursor at the end of the sentence."
+    },
+    {
+      "term": "icon",
+      "ipa": "/ˈaɪkɑːn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "biểu tượng",
+      "example": "Tap the camera icon to take a picture."
+    },
+    {
+      "term": "password",
+      "ipa": "/ˈpæswɝːd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "mật khẩu",
+      "example": "I use a different password for each account."
+    },
+    {
+      "term": "username",
+      "ipa": "/ˈjuːzɚneɪm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tên đăng nhập",
+      "example": "Your username appears above your profile picture."
+    },
+    {
+      "term": "folder",
+      "ipa": "/ˈfoʊldɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thư mục",
+      "example": "I created a folder for my holiday photos."
+    },
+    {
+      "term": "file",
+      "ipa": "/faɪl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tệp dữ liệu",
+      "example": "Save the file before you close the program."
+    },
+    {
+      "term": "backup",
+      "ipa": "/ˈbækʌp/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bản sao lưu",
+      "example": "We keep a backup of the family photos on a separate drive."
+    },
+    {
+      "term": "network",
+      "ipa": "/ˈnetwɝːk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "mạng máy tính",
+      "example": "All the printers share the same network."
+    },
+    {
+      "term": "server",
+      "ipa": "/ˈsɝːvɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "máy chủ",
+      "example": "The server stores our shared files."
+    },
+    {
+      "term": "database",
+      "ipa": "/ˈdeɪtəbeɪs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cơ sở dữ liệu",
+      "example": "The museum uses a database to organize its collection."
+    },
+    {
+      "term": "pixel",
+      "ipa": "/ˈpɪksəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "điểm ảnh",
+      "example": "One pixel on my screen stays bright green."
+    },
+    {
+      "term": "download",
+      "ipa": "/ˈdaʊnloʊd/",
+      "partOfSpeech": "Động từ",
+      "meaning": "tải xuống",
+      "example": "You can download the map before your trip."
+    },
+    {
+      "term": "upload",
+      "ipa": "/ˈʌploʊd/",
+      "partOfSpeech": "Động từ",
+      "meaning": "tải lên",
+      "example": "Please upload your profile photo here."
+    },
+    {
+      "term": "install",
+      "ipa": "/ɪnˈstɔːl/",
+      "partOfSpeech": "Động từ",
+      "meaning": "cài đặt",
+      "example": "You can install the app on your phone."
+    },
+    {
+      "term": "restart",
+      "ipa": "/ˌriːˈstɑːrt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "khởi động lại",
+      "example": "Please restart the computer after changing the settings."
+    },
+    {
+      "term": "delete",
+      "ipa": "/dɪˈliːt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "xóa",
+      "example": "I need to delete the duplicate photos."
+    },
+    {
+      "term": "paste",
+      "ipa": "/peɪst/",
+      "partOfSpeech": "Động từ",
+      "meaning": "dán nội dung đã sao chép",
+      "example": "Copy the address and paste it into the search box."
+    },
+    {
+      "term": "scroll",
+      "ipa": "/skroʊl/",
+      "partOfSpeech": "Động từ",
+      "meaning": "cuộn trang",
+      "example": "Use two fingers to scroll through the article."
+    },
+    {
+      "term": "swipe",
+      "ipa": "/swaɪp/",
+      "partOfSpeech": "Động từ",
+      "meaning": "vuốt màn hình",
+      "example": "To see the next picture, swipe left."
+    },
+    {
+      "term": "mute",
+      "ipa": "/mjuːt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "tắt tiếng",
+      "example": "Please mute your microphone during the presentation."
+    },
+    {
+      "term": "wireless",
+      "ipa": "/ˈwaɪrləs/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "không dây",
+      "example": "My wireless mouse connects without a cable."
+    },
+    {
+      "term": "offline",
+      "ipa": "/ˌɔːfˈlaɪn/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "ngoại tuyến",
+      "example": "An offline map works even without a signal."
+    },
+    {
+      "term": "digital",
+      "ipa": "/ˈdɪdʒətəl/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "kỹ thuật số",
+      "example": "The guide includes a digital map of the town."
+    }
+  ]
+}

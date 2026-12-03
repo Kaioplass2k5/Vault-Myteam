@@ -1,0 +1,224 @@
+{
+  "chapter-1": {
+    "prompt": "Which ending in “needed, baked” adds a syllable?",
+    "answer": "needed",
+    "distractor": "baked",
+    "why": "Need kết thúc bằng /d/, nên needed có thêm âm tiết /ɪd/."
+  },
+  "chapter-2": {
+    "prompt": "You ordered rice, not noodles. Trong “I ordered rice”, từ nào cần nhấn để sửa món?",
+    "answer": "rice",
+    "distractor": "ordered",
+    "why": "Điểm khác nhau là món ăn; nhấn rice."
+  },
+  "chapter-3": {
+    "prompt": "The show had started before we sat down. Việc nào xảy ra trước?",
+    "answer": "Chương trình bắt đầu",
+    "distractor": "Chúng tôi ngồi xuống",
+    "why": "Had started nhìn từ thời điểm ngồi xuống về sự việc đã xảy ra."
+  },
+  "chapter-4": {
+    "prompt": "When the rain stops tomorrow, we ___ the equipment outside.",
+    "answer": "will take",
+    "distractor": "took",
+    "why": "Mệnh đề thời gian dùng hiện tại, còn mệnh đề chính nói việc sắp làm."
+  },
+  "chapter-5": {
+    "prompt": "A shelf of old photographs ___ beside the window.",
+    "answer": "stands",
+    "distractor": "stand",
+    "why": "Chủ ngữ trung tâm shelf là số ít."
+  },
+  "chapter-6": {
+    "prompt": "Visitors ___ touch the paintings. This is strictly forbidden.",
+    "answer": "must not",
+    "distractor": "need not",
+    "why": "Must not là lệnh cấm; need not nghĩa là không bắt buộc."
+  },
+  "chapter-7": {
+    "prompt": "Please put the lamp back. Với “it”, chọn vị trí phù hợp.",
+    "answer": "Put it back.",
+    "distractor": "Put back it.",
+    "why": "Put back là cụm tách được; đại từ đứng giữa."
+  },
+  "chapter-8": {
+    "prompt": "The rules require that each parcel ___ sealed before shipping.",
+    "answer": "be",
+    "distractor": "is to being",
+    "why": "Sau require that, giả định bị động dùng be + phân từ."
+  },
+  "chapter-9": {
+    "prompt": "Do you mind ___ the door behind you?",
+    "answer": "closing",
+    "distractor": "to close",
+    "why": "Mind đi với động từ ở dạng -ing."
+  },
+  "chapter-10": {
+    "prompt": "These keys belong to Minh, ___?",
+    "answer": "don’t they",
+    "distractor": "aren’t they",
+    "why": "Belong là động từ thường; câu chính khẳng định nên đuôi là don’t they."
+  },
+  "chapter-11": {
+    "prompt": "This model is a little ___ than the one in the shop.",
+    "answer": "lighter",
+    "distractor": "lightest",
+    "why": "Than dẫn đối tượng so sánh; dùng lighter."
+  },
+  "chapter-12": {
+    "prompt": "Which phrase describes a small box made of steel?",
+    "answer": "a small steel box",
+    "distractor": "a steel small box",
+    "why": "Kích thước small thường đứng trước chất liệu steel."
+  },
+  "chapter-13": {
+    "prompt": "I bought ___ umbrella because it was raining.",
+    "answer": "an",
+    "distractor": "a",
+    "why": "Umbrella có âm đầu là nguyên âm."
+  },
+  "chapter-14": {
+    "prompt": "The instructions were easy to ___.",
+    "answer": "understand",
+    "distractor": "understandingly",
+    "why": "Sau easy to dùng động từ ở dạng nguyên mẫu."
+  },
+  "chapter-15": {
+    "prompt": "There isn’t ___ luggage in the car.",
+    "answer": "much",
+    "distractor": "many",
+    "why": "Luggage không đếm được nên dùng much."
+  },
+  "chapter-16": {
+    "prompt": "We have been here ___ sunrise.",
+    "answer": "since",
+    "distractor": "for",
+    "why": "Sunrise là mốc bắt đầu. For đi với thời lượng."
+  },
+  "chapter-17": {
+    "prompt": "We took the stairs ___ the lift was broken.",
+    "answer": "because",
+    "distractor": "despite",
+    "why": "The lift was broken là mệnh đề chỉ lý do."
+  },
+  "chapter-18": {
+    "prompt": "The missing bags ___ returned to the owner yesterday.",
+    "answer": "were",
+    "distractor": "have being",
+    "why": "Bags số nhiều, quá khứ đơn bị động là were returned."
+  },
+  "chapter-19": {
+    "prompt": "If the kettle boils, ___ it off.",
+    "answer": "turn",
+    "distractor": "turned",
+    "why": "Mệnh đề chính có thể là một lời hướng dẫn dùng nguyên mẫu."
+  },
+  "chapter-20": {
+    "prompt": "“Can you help me?” → The tourist asked ___ we could help.",
+    "answer": "if",
+    "distractor": "what",
+    "why": "Câu hỏi gốc có thể đáp yes/no nên dùng if hoặc whether."
+  },
+  "chapter-21": {
+    "prompt": "Only when the fog lifted ___ the island.",
+    "answer": "could we see",
+    "distractor": "we could see",
+    "why": "Sau trạng ngữ Only when đứng đầu, đảo trợ động từ ở mệnh đề chính."
+  },
+  "chapter-22": {
+    "prompt": "The clinic ___ my sister works has moved.",
+    "answer": "where",
+    "distractor": "whose",
+    "why": "Where chỉ nơi làm việc; my sister works đã có chủ ngữ và động từ."
+  },
+  "chapter-23": {
+    "prompt": "“This puzzle is a piece of cake for you.” The speaker thinks it is ___.",
+    "answer": "easy",
+    "distractor": "expensive",
+    "why": "A piece of cake là việc dễ làm."
+  },
+  "chapter-24": {
+    "prompt": "Please ___ a note of the new address.",
+    "answer": "make",
+    "distractor": "do",
+    "why": "Make a note of something nghĩa là ghi lại thông tin."
+  },
+  "chapter-25": {
+    "prompt": "The music was too loud ___ us to hear the announcement.",
+    "answer": "for",
+    "distractor": "so",
+    "why": "Dùng too + tính từ + for + người + to + động từ."
+  },
+  "Present simple": {
+    "prompt": "My train usually ___ from platform three.",
+    "answer": "leaves",
+    "distractor": "leave",
+    "why": "Train số ít, hiện tại đơn cần leaves."
+  },
+  "Present continuous": {
+    "prompt": "Be quiet! The guide ___ to the group at this moment.",
+    "answer": "is speaking",
+    "distractor": "speak",
+    "why": "At this moment nêu việc đang diễn ra, cần is speaking."
+  },
+  "Present perfect": {
+    "prompt": "Have you ever ___ a night train?",
+    "answer": "taken",
+    "distractor": "took",
+    "why": "Sau have dùng phân từ taken; câu hỏi xét trải nghiệm tới hiện tại."
+  },
+  "Present perfect continuous": {
+    "prompt": "I started queuing at nine and I’m still here. I ___ for an hour now.",
+    "answer": "have been queuing",
+    "distractor": "was queuing yesterday",
+    "why": "Quá trình bắt đầu trước và tiếp tục đến nay."
+  },
+  "Past simple": {
+    "prompt": "We ___ this camera on holiday last month.",
+    "answer": "bought",
+    "distractor": "have bought",
+    "why": "Last month là thời điểm quá khứ đã kết thúc."
+  },
+  "Past continuous": {
+    "prompt": "At midnight, the engineers ___ the engine when the alarm rang.",
+    "answer": "were checking",
+    "distractor": "will check",
+    "why": "Hoạt động đang diễn ra ở mốc quá khứ dùng were checking."
+  },
+  "Past perfect": {
+    "prompt": "When the café opened, I realised I ___ my wallet at home.",
+    "answer": "had left",
+    "distractor": "will leave",
+    "why": "Để quên ví xảy ra trước lúc nhận ra trong quá khứ."
+  },
+  "Past perfect continuous": {
+    "prompt": "Their clothes were dusty because they ___ the attic all morning.",
+    "answer": "had been cleaning",
+    "distractor": "will be cleaning",
+    "why": "Quá trình trước đó giải thích tình trạng quần áo trong quá khứ."
+  },
+  "Future simple": {
+    "prompt": "“Someone is at the door.” — “I ___ get it.”",
+    "answer": "will",
+    "distractor": "have",
+    "why": "Will dùng cho lời nhận làm vừa đưa ra."
+  },
+  "Future continuous": {
+    "prompt": "At this time on Saturday I will be ___ my driving test.",
+    "answer": "taking",
+    "distractor": "take",
+    "why": "Will be + V-ing đặt hành động tại mốc tương lai."
+  },
+  "Future perfect": {
+    "prompt": "By the end of the month, she will have ___ her training.",
+    "answer": "completed",
+    "distractor": "complete",
+    "why": "Will have + V3 chỉ kết quả tính đến hạn tương lai."
+  },
+  "Future perfect continuous": {
+    "prompt": "By 2030 I will have been ___ in this lab for nine years.",
+    "answer": "working",
+    "distractor": "worked",
+    "why": "Will have been + V-ing đo thời lượng công việc tính đến mốc tương lai."
+  }
+}

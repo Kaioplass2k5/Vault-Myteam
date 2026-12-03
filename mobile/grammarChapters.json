@@ -1,0 +1,2543 @@
+[
+  {
+    "id": "chapter-1",
+    "number": 1,
+    "title": "Phát âm",
+    "english": "Pronunciation",
+    "sections": [
+      {
+        "heading": "Âm và chữ viết",
+        "body": "Một chữ có thể biểu thị nhiều âm. Trong seat /siːt/ và sit /sɪt/, nguyên âm khác nhau cả về vị trí lưỡi lẫn độ dài. Giữ nguyên /s/ và /t/, đổi riêng nguyên âm rồi nghe xem nghĩa có chuyển từ “ghế” sang “ngồi” không."
+      },
+      {
+        "heading": "Đuôi số nhiều và ngôi thứ ba",
+        "body": "Xét âm cuối của từ gốc. Sau /s, z, ʃ, ʒ, tʃ, dʒ/ đọc /ɪz/ như watches. Sau âm vô thanh còn lại đọc /s/ như maps. Sau nguyên âm và phụ âm hữu thanh còn lại đọc /z/ như plays."
+      },
+      {
+        "heading": "Đuôi quá khứ -ed",
+        "body": "Sau /t/ hoặc /d/, thêm âm tiết /ɪd/ như wanted và needed. Sau các âm vô thanh khác đọc /t/ như washed. Sau các âm hữu thanh khác đọc /d/ như played. Hãy đọc cả cụm played well để giữ phụ âm cuối."
+      },
+      {
+        "heading": "Phụ âm vô thanh và hữu thanh",
+        "body": "Đặt nhẹ tay lên cổ khi đọc /f/ rồi /v/. Hai âm có vị trí môi và răng gần giống nhau nhưng /v/ làm dây thanh rung. Tương tự, /θ/ trong thin và /ð/ trong this đều đặt đầu lưỡi sát hoặc hơi ra giữa hai hàm răng; chỉ /ð/ có rung. Khi chọn cách đọc đuôi, xét âm cuối của từ gốc thay vì chữ cái cuối."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Từ nào có đuôi -ed tạo thêm một âm tiết?",
+        "answer": "wanted",
+        "distractor": "washed",
+        "why": "Want kết thúc bằng /t/, nên wanted có thêm /ɪd/. Wash kết thúc bằng /ʃ/, nên -ed đọc /t/."
+      },
+      {
+        "prompt": "Đuôi của plays được đọc thế nào?",
+        "answer": "/z/",
+        "distractor": "/s/",
+        "why": "Play kết thúc bằng nguyên âm hữu thanh; đuôi -s đọc /z/."
+      },
+      {
+        "prompt": "Đuôi -s trong books có âm nào?",
+        "answer": "/s/",
+        "distractor": "/z/",
+        "why": "Book kết thúc bằng âm vô thanh /k/, nên đuôi đọc /s/."
+      },
+      {
+        "prompt": "Cặp nào có cùng cách đọc đuôi -ed?",
+        "answer": "played và called",
+        "distractor": "played và watched",
+        "why": "Play kết thúc bằng nguyên âm, call bằng /l/. Cả hai đều hữu thanh nên đuôi đọc /d/."
+      },
+      {
+        "prompt": "Âm đầu của từ nào có rung dây thanh?",
+        "answer": "this",
+        "distractor": "thin",
+        "why": "This bắt đầu bằng /ð/ hữu thanh; thin bắt đầu bằng /θ/ vô thanh."
+      },
+      {
+        "prompt": "Từ nào có hai âm tiết sau khi thêm -es?",
+        "answer": "wishes",
+        "distractor": "hopes",
+        "why": "Wish kết thúc bằng /ʃ/ nên thêm /ɪz/. Hopes kết thúc bằng /ps/ và vẫn chỉ có một âm tiết."
+      },
+      {
+        "prompt": "Trong cặp fan và van, điều gì phân biệt hai âm đầu?",
+        "answer": "Độ rung của dây thanh",
+        "distractor": "Số âm tiết",
+        "why": "Fan và van đều một âm tiết. /f/ vô thanh, còn /v/ hữu thanh."
+      },
+      {
+        "prompt": "Chọn từ có âm cuối khác với hai từ “asked” và “laughed”.",
+        "answer": "cleaned",
+        "distractor": "helped",
+        "why": "Asked và laughed kết thúc bằng /t/. Cleaned có đuôi /d/ vì /n/ hữu thanh."
+      },
+      {
+        "prompt": "Trong “She misses her friends”, misses có mấy âm tiết?",
+        "answer": "Hai",
+        "distractor": "Một",
+        "why": "Miss kết thúc bằng /s/ nên đuôi -es thêm một âm tiết /ɪz/."
+      },
+      {
+        "prompt": "Chọn cặp có cùng âm đầu dù cách viết khác nhau.",
+        "answer": "phone – fish",
+        "distractor": "phone – pen",
+        "why": "Ph trong phone và f trong fish cùng biểu thị /f/. Pen bắt đầu bằng /p/."
+      }
+    ],
+    "lessons": []
+  },
+  {
+    "id": "chapter-2",
+    "number": 2,
+    "title": "Trọng âm",
+    "english": "Stress",
+    "sections": [
+      {
+        "heading": "Nhận ra âm tiết nổi bật",
+        "body": "Một từ nhiều âm tiết thường có một trọng âm chính. Trong phiên âm, dấu ˈ đứng trước âm tiết được nhấn. Với banana /bəˈnænə/, nhịp rơi vào âm tiết thứ hai; hai âm còn lại nhẹ và ngắn hơn."
+      },
+      {
+        "heading": "Trọng âm và từ loại",
+        "body": "Một số cặp hai âm tiết đổi trọng âm khi đổi từ loại. A REcord là một bản ghi, còn to reCORD là ghi lại. Đây là khuynh hướng của một số cặp, không thể áp dụng cho mọi danh từ và động từ."
+      },
+      {
+        "heading": "Hậu tố và trọng âm câu",
+        "body": "Trong education và electric, âm tiết ngay trước -tion và -ic mang trọng âm chính. Khi đọc cả câu, từ mang thông tin mới thường được nhấn. Trong “I ordered TEA”, nhấn tea để sửa lại thông tin về đồ uống."
+      },
+      {
+        "heading": "Âm yếu và hậu tố mang trọng âm",
+        "body": "Âm tiết không nhấn có thể chứa âm yếu /ə/, như âm đầu của about. Một số hậu tố hút trọng âm về chính chúng: employEE, JapanESE. Một số hậu tố như -ness thường giữ trọng âm của từ gốc: HAPpy → HAPpiness. Khi nghĩa của câu cần làm nổi bật một thông tin khác, trọng âm câu có thể chuyển sang đại từ hoặc từ chỉ số lượng."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Trong “Please record the meeting”, nhấn âm nào của record?",
+        "answer": "Âm thứ hai",
+        "distractor": "Âm thứ nhất",
+        "why": "Record là động từ trong lời yêu cầu, đọc reCORD."
+      },
+      {
+        "prompt": "Trong education, âm tiết nào mang trọng âm chính?",
+        "answer": "Âm chứa âm /keɪ/",
+        "distractor": "Âm cuối /ʃən/",
+        "why": "Đọc eduCAtion, nhấn âm tiết ngay trước -tion."
+      },
+      {
+        "prompt": "Trong employee, phần nào thường mang trọng âm chính?",
+        "answer": "Phần cuối -ee",
+        "distractor": "Âm đầu em-",
+        "why": "Đọc employEE; hậu tố -ee thường hút trọng âm."
+      },
+      {
+        "prompt": "Trong about /əˈbaʊt/, âm tiết đầu có đặc điểm gì?",
+        "answer": "Chứa âm yếu /ə/",
+        "distractor": "Mang trọng âm chính",
+        "why": "Dấu ˈ đứng trước âm tiết thứ hai /baʊt/."
+      },
+      {
+        "prompt": "Ai đó tưởng bạn mua hai vé, thực tế bạn mua ba vé. Nên nhấn từ nào trong “I bought three tickets”?",
+        "answer": "three",
+        "distractor": "tickets",
+        "why": "Số lượng là thông tin cần đính chính."
+      },
+      {
+        "prompt": "Khi chuyển happy thành happiness, trọng âm chính ở đâu?",
+        "answer": "Vẫn ở âm tiết đầu",
+        "distractor": "Chuyển sang -ness",
+        "why": "Hậu tố -ness thường không làm thay đổi trọng âm của từ gốc."
+      },
+      {
+        "prompt": "Trong “a new record”, record được đọc theo mẫu nào?",
+        "answer": "REcord",
+        "distractor": "reCORD",
+        "why": "Ở đây record là danh từ. Cặp danh từ–động từ này phân biệt bằng trọng âm."
+      },
+      {
+        "prompt": "Dấu trọng âm trong /rɪˈlæks/ cho biết cần nhấn vào đâu?",
+        "answer": "Âm tiết cuối",
+        "distractor": "Âm tiết đầu",
+        "why": "Dấu ˈ đặt ngay trước âm tiết mang trọng âm, ở đây là /læks/."
+      },
+      {
+        "prompt": "Trong câu “We need a permit”, permit thường được nhấn thế nào?",
+        "answer": "PERmit",
+        "distractor": "perMIT",
+        "why": "Sau a là danh từ chỉ giấy phép. Động từ permit thường nhấn âm thứ hai."
+      },
+      {
+        "prompt": "Bạn nói “SHE booked the room” để sửa hiểu nhầm nào?",
+        "answer": "Người đặt phòng là ai",
+        "distractor": "Phòng được đặt lúc nào",
+        "why": "Nhấn đại từ she làm nổi bật người thực hiện hành động."
+      }
+    ],
+    "lessons": []
+  },
+  {
+    "id": "chapter-3",
+    "number": 3,
+    "title": "Thì động từ",
+    "english": "Verb tenses",
+    "tenses": [
+      {
+        "title": "Hiện tại đơn",
+        "english": "Present simple",
+        "group": "Hiện tại",
+        "usage": "Thói quen, sự thật hoặc lịch cố định. Với động từ thường, thêm -s/-es ở ngôi thứ ba số ít. Với be, dùng am/is/are; phủ định bằng not và đảo be lên trước chủ ngữ để hỏi.",
+        "positive": "S + V/V-s(es)",
+        "negative": "S + do/does not + V",
+        "question": "Do/Does + S + V?",
+        "example": "The library closes at six every weekday. → Thư viện đóng cửa lúc sáu giờ mỗi ngày trong tuần.",
+        "note": "Sau does, động từ trở về nguyên mẫu: Does the library close at six?",
+        "exercises": [
+          {
+            "prompt": "Our lesson ___ at nine every Monday.",
+            "answer": "starts",
+            "distractor": "is start",
+            "why": "Đây là lịch cố định. Lesson là chủ ngữ số ít nên dùng starts."
+          },
+          {
+            "prompt": "Does your sister ___ the early train on Fridays?",
+            "answer": "catch",
+            "distractor": "catches",
+            "why": "Does đã mang dấu hiệu ngôi thứ ba; động từ chính giữ nguyên mẫu."
+          },
+          {
+            "prompt": "Our neighbours ___ a car. Họ thường đi làm bằng xe buýt.",
+            "answer": "don’t own",
+            "distractor": "doesn’t own",
+            "why": "Chủ ngữ số nhiều neighbours dùng don’t trong câu phủ định hiện tại đơn."
+          }
+        ]
+      },
+      {
+        "title": "Hiện tại tiếp diễn",
+        "english": "Present continuous",
+        "group": "Hiện tại",
+        "usage": "Hành động đang diễn ra hoặc tình huống tạm thời quanh hiện tại. Thì này cũng dùng cho một sắp xếp tương lai đã cụ thể, như We’re meeting at six.",
+        "positive": "S + am/is/are + V-ing",
+        "negative": "S + am/is/are not + V-ing",
+        "question": "Am/Is/Are + S + V-ing?",
+        "example": "We are staying with my aunt this week. → Tuần này chúng tôi đang ở nhờ nhà dì.",
+        "note": "This week nêu một giai đoạn tạm thời. Người nói không nhất thiết đang có mặt ở nhà dì đúng lúc nói.",
+        "exercises": [
+          {
+            "prompt": "Look! The children ___ across the field.",
+            "answer": "are running",
+            "distractor": "runs",
+            "why": "Look hướng chú ý vào hành động đang diễn ra; children đi với are."
+          },
+          {
+            "prompt": "Why ___ you wearing a coat indoors right now?",
+            "answer": "are",
+            "distractor": "do",
+            "why": "Câu hỏi về việc đang diễn ra dùng are + you + wearing."
+          },
+          {
+            "prompt": "This month I’m sharing a flat with my cousin. Ý nào được nhấn mạnh?",
+            "answer": "Tình trạng tạm thời trong tháng này",
+            "distractor": "Một sự kiện đã kết thúc năm ngoái",
+            "why": "Hiện tại tiếp diễn mô tả giai đoạn tạm thời quanh hiện tại."
+          }
+        ]
+      },
+      {
+        "title": "Hiện tại hoàn thành",
+        "english": "Present perfect",
+        "group": "Hiện tại",
+        "usage": "Nhìn lại từ hiện tại để nói về trải nghiệm, kết quả còn liên quan hoặc trạng thái kéo dài đến nay. Dùng since với mốc bắt đầu và for với khoảng thời gian.",
+        "positive": "S + have/has + V3",
+        "negative": "S + have/has not + V3",
+        "question": "Have/Has + S + V3?",
+        "example": "I have known Kim since 2020. → Tôi quen Kim từ năm 2020 đến nay.",
+        "note": "I met Kim in 2020 kể sự kiện gặp mặt đã kết thúc. I have known Kim since 2020 nhấn mạnh mối quen biết vẫn tiếp tục.",
+        "exercises": [
+          {
+            "prompt": "So far this term, Mia ___ three reports.",
+            "answer": "has written",
+            "distractor": "has wrote",
+            "why": "So far tính đến hiện tại. Sau has cần phân từ written; wrote là dạng quá khứ đơn."
+          },
+          {
+            "prompt": "___ the guests checked in yet?",
+            "answer": "Have",
+            "distractor": "Did",
+            "why": "Checked là phân từ sau have. Nếu dùng did, động từ chính phải là check."
+          },
+          {
+            "prompt": "“Sam has lost his key, so he can’t get in.” Kết quả ở hiện tại là gì?",
+            "answer": "Sam hiện không vào được",
+            "distractor": "Sam vừa làm thêm chìa khóa",
+            "why": "Has lost liên kết việc mất chìa khóa với tình trạng ở ngoài cửa hiện tại."
+          }
+        ]
+      },
+      {
+        "title": "Hiện tại hoàn thành tiếp diễn",
+        "english": "Present perfect continuous",
+        "group": "Hiện tại",
+        "usage": "Nhấn mạnh quá trình bắt đầu trước hiện tại, vẫn tiếp tục hoặc vừa kết thúc và còn dấu hiệu thấy được.",
+        "positive": "S + have/has been + V-ing",
+        "negative": "S + have/has not been + V-ing",
+        "question": "Have/Has + S + been + V-ing?",
+        "example": "My hands are covered in paint. I’ve been painting the kitchen. → Tay tôi dính đầy sơn. Tôi vừa sơn nhà bếp.",
+        "note": "I’ve painted the kitchen nhấn vào kết quả. I’ve been painting the kitchen cho biết vì sao tay dính sơn, chưa khẳng định bếp đã sơn xong.",
+        "exercises": [
+          {
+            "prompt": "She is still on the phone. She ___ to the airline for an hour.",
+            "answer": "has been talking",
+            "distractor": "is talking since",
+            "why": "Cuộc gọi bắt đầu trước hiện tại và vẫn tiếp tục; for an hour đo thời lượng."
+          },
+          {
+            "prompt": "How long ___ it been raining? Ngoài trời vẫn đang mưa.",
+            "answer": "has",
+            "distractor": "does",
+            "why": "Câu hỏi hiện tại hoàn thành tiếp diễn dùng has + it + been + raining."
+          },
+          {
+            "prompt": "Chọn câu nhấn vào quá trình luyện đàn vẫn đang tiếp tục.",
+            "answer": "I’ve been practising since lunch.",
+            "distractor": "I practised after lunch yesterday.",
+            "why": "Have been practising nhìn lại quá trình từ bữa trưa đến hiện tại."
+          }
+        ]
+      },
+      {
+        "title": "Quá khứ đơn",
+        "english": "Past simple",
+        "group": "Quá khứ",
+        "usage": "Kể sự việc, trạng thái hoặc chuỗi hành động ở một giai đoạn quá khứ đã kết thúc. Động từ thường dùng V2; với be, dùng was/were, thêm not để phủ định và đảo was/were để hỏi.",
+        "positive": "S + V2",
+        "negative": "S + did not + V",
+        "question": "Did + S + V?",
+        "example": "We bought the tickets yesterday. → Hôm qua chúng tôi đã mua vé.",
+        "note": "Did you buy the tickets? dùng buy vì did đã mang dấu hiệu quá khứ.",
+        "exercises": [
+          {
+            "prompt": "We ___ the museum last Saturday.",
+            "answer": "visited",
+            "distractor": "have visited",
+            "why": "Last Saturday xác định thời điểm đã kết thúc nên dùng quá khứ đơn."
+          },
+          {
+            "prompt": "Did the courier ___ the package yesterday?",
+            "answer": "bring",
+            "distractor": "brought",
+            "why": "Did đã chỉ quá khứ, nên dùng bring ở nguyên mẫu."
+          },
+          {
+            "prompt": "I ___ at home when you called last Sunday.",
+            "answer": "was",
+            "distractor": "am",
+            "why": "Mốc last Sunday thuộc quá khứ. Dạng quá khứ của be đi với I là was."
+          }
+        ]
+      },
+      {
+        "title": "Quá khứ tiếp diễn",
+        "english": "Past continuous",
+        "group": "Quá khứ",
+        "usage": "Đặt người nghe vào giữa một hành động tại mốc quá khứ. Có thể dùng để dựng bối cảnh cho một sự kiện ngắn xen vào.",
+        "positive": "S + was/were + V-ing",
+        "negative": "S + was/were not + V-ing",
+        "question": "Was/Were + S + V-ing?",
+        "example": "I was crossing the street when my phone rang. → Tôi đang băng qua đường thì điện thoại reo.",
+        "note": "Was crossing là việc đang diễn ra; rang là sự kiện mới xuất hiện. Không chọn thì chỉ vì thấy từ when.",
+        "exercises": [
+          {
+            "prompt": "What ___ you doing when the lights went out?",
+            "answer": "were",
+            "distractor": "did",
+            "why": "Dạng câu hỏi cho hành động đang diễn ra là were you doing."
+          },
+          {
+            "prompt": "At seven last night, we ___ packing for the trip.",
+            "answer": "were",
+            "distractor": "are",
+            "why": "Mốc ở tối qua, chủ ngữ we đi với were; packing tạo dạng tiếp diễn."
+          },
+          {
+            "prompt": "Was the printer working when you left? Câu hỏi tập trung vào điều gì?",
+            "answer": "Máy có đang chạy lúc bạn rời đi không",
+            "distractor": "Máy sẽ được sửa vào ngày nào",
+            "why": "Was working đặt hoạt động đang diễn ra tại một thời điểm quá khứ."
+          }
+        ]
+      },
+      {
+        "title": "Quá khứ hoàn thành",
+        "english": "Past perfect",
+        "group": "Quá khứ",
+        "usage": "Nhìn ngược từ một mốc quá khứ để nói việc đã xảy ra trước mốc ấy. Mốc có thể nằm ở câu trước hoặc ở một mệnh đề cùng câu.",
+        "positive": "S + had + V3",
+        "negative": "S + had not + V3",
+        "question": "Had + S + V3?",
+        "example": "When we reached the gate, the plane had left. → Khi chúng tôi tới cửa khởi hành, máy bay đã đi rồi.",
+        "note": "So với The plane left when we reached the gate, had left cho biết máy bay đi trước lúc chúng tôi đến.",
+        "exercises": [
+          {
+            "prompt": "By the time I unlocked the shop yesterday, a queue ___ already formed.",
+            "answer": "had",
+            "distractor": "has",
+            "why": "Hàng người đã hình thành trước mốc mở cửa trong quá khứ."
+          },
+          {
+            "prompt": "She couldn’t unlock the file because she ___ forgotten the password.",
+            "answer": "had",
+            "distractor": "will have",
+            "why": "Quên mật khẩu xảy ra trước lúc cô ấy không mở được tệp trong quá khứ."
+          },
+          {
+            "prompt": "Had you ever ___ snow before that trip in 2010?",
+            "answer": "seen",
+            "distractor": "saw",
+            "why": "Sau had dùng phân từ seen; câu hỏi xét trải nghiệm trước chuyến đi quá khứ."
+          }
+        ]
+      },
+      {
+        "title": "Quá khứ hoàn thành tiếp diễn",
+        "english": "Past perfect continuous",
+        "group": "Quá khứ",
+        "usage": "Diễn tả quá trình kéo dài đến hoặc ngay trước một mốc quá khứ, thường dùng để giải thích một kết quả tại mốc đó.",
+        "positive": "S + had been + V-ing",
+        "negative": "S + had not been + V-ing",
+        "question": "Had + S + been + V-ing?",
+        "example": "Her shoes were muddy because she had been walking in the fields. → Giày cô ấy dính bùn vì trước đó cô ấy đã đi bộ ngoài đồng.",
+        "note": "Was walking cho thấy việc đang xảy ra tại một mốc. Had been walking nhìn lại quá trình trước lúc người kể nhận ra đôi giày dính bùn.",
+        "exercises": [
+          {
+            "prompt": "By the time help arrived, we ___ waiting for two hours.",
+            "answer": "had been",
+            "distractor": "have been",
+            "why": "Mốc tham chiếu là lúc người đến giúp trong quá khứ; nhấn thời gian chờ trước đó."
+          },
+          {
+            "prompt": "Before the rescue boat reached them, how long had they been ___?",
+            "answer": "waiting",
+            "distractor": "waited",
+            "why": "Sau had been trong quá khứ hoàn thành tiếp diễn dùng V-ing."
+          },
+          {
+            "prompt": "When I met Ana in 2019, she had been studying law for two years. Hai năm đó được tính đến lúc nào?",
+            "answer": "Lúc tôi gặp Ana năm 2019",
+            "distractor": "Lúc tôi kể chuyện ở hiện tại",
+            "why": "Had been studying nhìn lại thời lượng từ một mốc trong quá khứ."
+          }
+        ]
+      },
+      {
+        "title": "Tương lai đơn",
+        "english": "Future simple",
+        "group": "Tương lai",
+        "usage": "Will + nguyên mẫu thường dùng khi đưa ra quyết định ngay lúc nói, lời hứa, lời đề nghị giúp hoặc dự đoán. Dạng rút gọn là ’ll và won’t.",
+        "positive": "S + will + V",
+        "negative": "S + will not + V",
+        "question": "Will + S + V?",
+        "example": "That bag looks heavy. I’ll carry it for you. → Túi đó có vẻ nặng. Để tôi xách giúp bạn.",
+        "note": "I’m going to pack tonight nói về dự định đã có. I’ll carry it trong tình huống trên là lời nhận giúp ngay lúc nói.",
+        "exercises": [
+          {
+            "prompt": "I promise I ___ tell anyone your secret.",
+            "answer": "won’t",
+            "distractor": "didn’t",
+            "why": "Lời hứa giữ bí mật nói về hành động tương lai; won’t là will not."
+          },
+          {
+            "prompt": "“The phone is ringing.” — “I ___ answer it.” Chọn lời nhận việc ngay lúc nói.",
+            "answer": "will",
+            "distractor": "was",
+            "why": "Will diễn tả quyết định vừa đưa ra."
+          },
+          {
+            "prompt": "Will the guests ___ a parking permit tomorrow?",
+            "answer": "need",
+            "distractor": "needed",
+            "why": "Sau will dùng nguyên mẫu need trong cả câu hỏi lẫn câu kể."
+          }
+        ]
+      },
+      {
+        "title": "Tương lai tiếp diễn",
+        "english": "Future continuous",
+        "group": "Tương lai",
+        "usage": "Hình dung một hành động sẽ đang diễn ra tại một thời điểm tương lai. Người nghe được đặt vào giữa hoạt động đó.",
+        "positive": "S + will be + V-ing",
+        "negative": "S + will not be + V-ing",
+        "question": "Will + S + be + V-ing?",
+        "example": "At ten tomorrow, I’ll be taking my exam. → Lúc mười giờ ngày mai, tôi sẽ đang làm bài thi.",
+        "note": "I’ll take the exam tomorrow thông báo sự kiện. I’ll be taking it at ten giải thích vì sao lúc mười giờ tôi không thể nghe máy.",
+        "exercises": [
+          {
+            "prompt": "Don’t call at eight tomorrow. We ___ dinner then.",
+            "answer": "will be having",
+            "distractor": "were having",
+            "why": "Then chỉ mốc tám giờ ngày mai; bữa tối dự kiến đang diễn ra."
+          },
+          {
+            "prompt": "Will you be ___ the conference at ten tomorrow morning?",
+            "answer": "attending",
+            "distractor": "attended",
+            "why": "Will + chủ ngữ + be + V-ing hỏi về hoạt động sẽ đang diễn ra."
+          },
+          {
+            "prompt": "“Don’t schedule the call for noon; I’ll be driving.” Vì sao người nói chọn thì này?",
+            "answer": "Họ dự kiến đang lái xe đúng lúc trưa",
+            "distractor": "Cuộc lái xe đã xong trước buổi trưa",
+            "why": "Will be driving đặt người nghe vào giữa hoạt động tại mốc tương lai."
+          }
+        ]
+      },
+      {
+        "title": "Tương lai hoàn thành",
+        "english": "Future perfect",
+        "group": "Tương lai",
+        "usage": "Nhìn lại từ một hạn hoặc mốc tương lai để nói kết quả dự kiến đã đạt được vào lúc đó. By Friday nghĩa là chậm nhất vào thứ Sáu.",
+        "positive": "S + will have + V3",
+        "negative": "S + will not have + V3",
+        "question": "Will + S + have + V3?",
+        "example": "By Friday, we will have sent all the invitations. → Đến thứ Sáu, chúng tôi sẽ gửi xong tất cả thư mời.",
+        "note": "Will be sending mô tả quá trình đang gửi. Will have sent đặt trọng tâm vào kết quả đã gửi xong trước hoặc đúng hạn.",
+        "exercises": [
+          {
+            "prompt": "By the time you arrive tomorrow, I will have ___ dinner.",
+            "answer": "prepared",
+            "distractor": "preparing",
+            "why": "Sau will have cần V3 để diễn tả bữa tối đã chuẩn bị xong lúc khách đến."
+          },
+          {
+            "prompt": "Will the technician have ___ the update by Monday?",
+            "answer": "installed",
+            "distractor": "installing",
+            "why": "Will have + V3 hỏi liệu việc cài đặt đã xong trước hạn hay chưa."
+          },
+          {
+            "prompt": "“By December, we’ll have opened three shops.” Người nói nhấn mạnh điều gì?",
+            "answer": "Số cửa hàng dự kiến mở xong tính đến tháng Mười Hai",
+            "distractor": "Một hành động đang diễn ra đúng lúc nói",
+            "why": "Tương lai hoàn thành nhìn vào kết quả tích lũy tính đến mốc tương lai."
+          }
+        ]
+      },
+      {
+        "title": "Tương lai hoàn thành tiếp diễn",
+        "english": "Future perfect continuous",
+        "group": "Tương lai",
+        "usage": "Đo thời lượng của một quá trình tính đến một mốc tương lai. Xác định cả điểm nhìn tương lai và khoảng thời gian đã tích lũy tính tới điểm đó.",
+        "positive": "S + will have been + V-ing",
+        "negative": "S + will not have been + V-ing",
+        "question": "Will + S + have been + V-ing?",
+        "example": "At noon, I’ll have been teaching for three hours. → Đến trưa, tôi sẽ dạy được tròn ba tiếng.",
+        "note": "At noon I’ll be teaching chỉ nói lúc trưa đang dạy. Will have been teaching for three hours còn cho biết quá trình đã kéo dài bao lâu tính đến trưa.",
+        "exercises": [
+          {
+            "prompt": "By July, she will ___ here for ten years. Hãy chọn dạng nhấn vào quá trình làm việc.",
+            "answer": "have been working",
+            "distractor": "be worked",
+            "why": "Mốc nhìn là tháng Bảy, thời lượng là mười năm; dùng will have been + V-ing."
+          },
+          {
+            "prompt": "By next spring, we will have been ___ this garden for a decade.",
+            "answer": "tending",
+            "distractor": "tended",
+            "why": "Quá trình chăm sóc và thời lượng một thập kỷ cần dạng will have been tending."
+          },
+          {
+            "prompt": "The race starts at six. By eight, the runners will have been running for ___. Giả sử họ chạy liên tục.",
+            "answer": "two hours",
+            "distractor": "eight hours",
+            "why": "Từ sáu đến tám giờ là hai tiếng; thì này đo thời lượng tích lũy đến mốc tám giờ."
+          }
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Chọn mốc rồi chọn cách nhìn",
+        "body": "Xác định mốc hiện tại, quá khứ hay tương lai. Dạng đơn kể sự việc hoặc thói quen; dạng tiếp diễn đặt người nghe vào giữa hành động. I read at night mô tả thói quen, còn I am reading now mô tả việc đang làm."
+      },
+      {
+        "heading": "Nhìn lại từ một mốc",
+        "body": "Perfect nối một việc với mốc tham chiếu. I have finished nói kết quả đến hiện tại; I had finished before noon yesterday nhìn từ trưa hôm qua; By Friday I will have finished đặt mốc ở tương lai."
+      },
+      {
+        "heading": "Nhấn thời lượng",
+        "body": "Perfect continuous có dạng have/has/had been + V-ing; ở tương lai dùng will have been + V-ing. I’ve been waiting for an hour nhấn quá trình chờ. Với know, thường chọn I’ve known her for years vì know chỉ trạng thái."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "By the time I arrived yesterday, the train ___ already left.",
+        "answer": "had",
+        "distractor": "has",
+        "why": "Việc tàu rời ga xảy ra trước một mốc quá khứ."
+      },
+      {
+        "prompt": "At this time tomorrow, we ___ over the ocean.",
+        "answer": "will be flying",
+        "distractor": "were flying",
+        "why": "Điểm nhìn là một thời điểm trong tương lai, khi chuyến bay đang diễn ra."
+      }
+    ],
+    "lessons": [
+      "present",
+      "continuous",
+      "past",
+      "past-cont",
+      "perfect",
+      "future",
+      "frequency",
+      "used-to"
+    ]
+  },
+  {
+    "id": "chapter-4",
+    "number": 4,
+    "title": "Sự phối hợp thì",
+    "english": "Sequence of tenses",
+    "sections": [
+      {
+        "heading": "Dựng trục thời gian",
+        "body": "Gạch dưới hành động làm mốc rồi đánh dấu việc xảy ra trước, sau hoặc đồng thời. When I reached the platform, the train had left nghĩa là đến nơi mới biết tàu đã rời ga. When I reached the platform, the train left đặt hai sự kiện sát nhau."
+      },
+      {
+        "heading": "Mệnh đề chỉ thời gian tương lai",
+        "body": "Sau when, until, as soon as trong mệnh đề thời gian, dùng dạng hiện tại để nói tương lai. I’ll call when I arrive. Dùng hiện tại hoàn thành nếu muốn nhấn mạnh hoàn tất: I’ll send it after I’ve checked the figures."
+      },
+      {
+        "heading": "Phân biệt hai vai trò của when",
+        "body": "I’ll tell you when he arrives có thể dùng when để đặt mốc báo tin. Trong I wonder when he will arrive, when mở câu hỏi gián tiếp về giờ đến; will dùng được. Hãy xét mệnh đề trả lời “lúc nào làm việc chính?” hay “muốn biết điều gì?”."
+      },
+      {
+        "heading": "Since, by the time và hai việc song song",
+        "body": "I have lived here since I graduated nối trạng thái kéo dài đến nay với sự kiện bắt đầu trong quá khứ. By the time we arrived, the show had started nhìn lại từ một mốc quá khứ; By the time we arrive, the show will have started nhìn từ tương lai. Hai hành động cùng đang diễn ra trong quá khứ có thể đều dùng tiếp diễn: I was cooking while Sam was washing up."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "I’ll text you as soon as the bus ___.",
+        "answer": "arrives",
+        "distractor": "will arrive",
+        "why": "As soon as mở mệnh đề thời gian nói về tương lai."
+      },
+      {
+        "prompt": "The lights went out while we ___ dinner.",
+        "answer": "were cooking",
+        "distractor": "will cook",
+        "why": "Việc nấu đang diễn ra khi sự kiện mất điện xen vào."
+      },
+      {
+        "prompt": "I have worked here since I ___ school in 2018.",
+        "answer": "left",
+        "distractor": "will leave",
+        "why": "Việc rời trường xảy ra và kết thúc ở mốc quá khứ xác định."
+      },
+      {
+        "prompt": "By the time we arrive tomorrow, the guests ___ home. Chọn dạng diễn tả việc đã hoàn tất.",
+        "answer": "will have gone",
+        "distractor": "had gone",
+        "why": "Mốc arrive ở tương lai. Việc khách về dự kiến hoàn tất trước mốc đó."
+      },
+      {
+        "prompt": "I won’t leave until the doctor ___.",
+        "answer": "calls",
+        "distractor": "will call",
+        "why": "Mệnh đề thời gian sau until dùng hiện tại đơn để nói về tương lai."
+      },
+      {
+        "prompt": "Trong “I wonder when she will call”, tại sao dùng được will?",
+        "answer": "When mở câu hỏi gián tiếp",
+        "distractor": "When luôn yêu cầu will",
+        "why": "Điều chưa biết là giờ cô ấy gọi. Đây không phải mệnh đề xác định lúc thực hiện hành động chính."
+      },
+      {
+        "prompt": "Yesterday I was writing while Kim ___ the slides. Cả hai đang làm cùng lúc.",
+        "answer": "was editing",
+        "distractor": "will edit",
+        "why": "Hai hành động cùng diễn ra ở một khoảng thời gian quá khứ."
+      },
+      {
+        "prompt": "By the time the film started, we ___ our seats.",
+        "answer": "had found",
+        "distractor": "will find",
+        "why": "Tìm chỗ xảy ra trước mốc phim bắt đầu, cả hai đều ở quá khứ."
+      },
+      {
+        "prompt": "Please wait here while I ___ the booking.",
+        "answer": "check",
+        "distractor": "checked yesterday",
+        "why": "Lời yêu cầu ở hiện tại và việc kiểm tra sắp diễn ra. While I check diễn tả hai việc song song."
+      },
+      {
+        "prompt": "When I opened the door, the dog ran outside. Trình tự nào phù hợp nhất?",
+        "answer": "Tôi mở cửa rồi chó chạy ra",
+        "distractor": "Chó đã chạy ra trước khi tôi mở cửa",
+        "why": "Hai động từ quá khứ đơn kể chuỗi sự kiện; had run out mới nhấn mạnh việc chạy ra trước."
+      }
+    ],
+    "lessons": []
+  },
+  {
+    "id": "chapter-5",
+    "number": 5,
+    "title": "Sự hòa hợp giữa chủ ngữ và động từ",
+    "english": "Subject–verb agreement",
+    "sections": [
+      {
+        "heading": "Tìm danh từ trung tâm",
+        "body": "Trong The list of names is on my desk, chủ ngữ trung tâm là list. Cụm of names bổ nghĩa cho list. Thử bỏ cụm bổ nghĩa để thấy rõ vì sao động từ chia số ít."
+      },
+      {
+        "heading": "Từng cá thể và cả nhóm",
+        "body": "Everyone, each và neither khi làm chủ ngữ độc lập thường đi với động từ số ít trong văn viết chuẩn. Hai chủ ngữ nối bằng and thường dùng số nhiều: My brother and his friend are here."
+      },
+      {
+        "heading": "Số lượng và đơn vị",
+        "body": "A number of students are waiting nghĩa là một số sinh viên đang chờ. The number of students is rising nói về một con số. Ten dollars is enough coi khoản tiền là một đơn vị."
+      },
+      {
+        "heading": "Liên từ và những danh từ dễ nhầm",
+        "body": "Với either…or và neither…nor có hai chủ ngữ khác số, động từ thường hòa hợp với chủ ngữ gần nhất. The teacher, along with two students, is waiting vẫn có chủ ngữ chính là teacher. News có hình thức tận cùng bằng -s nhưng dùng số ít; scissors dùng số nhiều, còn a pair of scissors dùng số ít."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Each of the tickets ___ a barcode.",
+        "answer": "has",
+        "distractor": "have",
+        "why": "Each là chủ ngữ trung tâm, không phải tickets."
+      },
+      {
+        "prompt": "A number of rooms ___ available.",
+        "answer": "are",
+        "distractor": "is",
+        "why": "A number of mang nghĩa “một số”; rooms chi phối động từ số nhiều."
+      },
+      {
+        "prompt": "Either the manager or the assistants ___ the keys.",
+        "answer": "have",
+        "distractor": "has",
+        "why": "Assistants đứng sát động từ và là chủ ngữ số nhiều."
+      },
+      {
+        "prompt": "The captain, along with two players, ___ arrived.",
+        "answer": "has",
+        "distractor": "have",
+        "why": "Along with thêm thông tin; chủ ngữ chính vẫn là the captain."
+      },
+      {
+        "prompt": "The news ___ encouraging.",
+        "answer": "is",
+        "distractor": "are",
+        "why": "News là danh từ không đếm được, đi với động từ số ít."
+      },
+      {
+        "prompt": "A pair of scissors ___ on the shelf.",
+        "answer": "is",
+        "distractor": "are",
+        "why": "Danh từ trung tâm là pair ở số ít."
+      },
+      {
+        "prompt": "The number of applicants ___ risen this year.",
+        "answer": "has",
+        "distractor": "have",
+        "why": "The number chỉ một con số. Phân biệt với a number of applicants have applied."
+      },
+      {
+        "prompt": "One of my neighbours ___ a bakery.",
+        "answer": "owns",
+        "distractor": "own",
+        "why": "Chủ ngữ trung tâm là one; of my neighbours xác định nhóm người."
+      },
+      {
+        "prompt": "Both the oven and the fridge ___ working now.",
+        "answer": "are",
+        "distractor": "is",
+        "why": "Both…and nối hai thiết bị riêng nên chủ ngữ số nhiều."
+      },
+      {
+        "prompt": "Twenty minutes ___ enough for a short walk.",
+        "answer": "is",
+        "distractor": "are being",
+        "why": "Khoảng hai mươi phút được xem là một đơn vị thời gian khi đánh giá có đủ hay không."
+      }
+    ],
+    "lessons": [
+      "be",
+      "there"
+    ]
+  },
+  {
+    "id": "chapter-6",
+    "number": 6,
+    "title": "Động từ khuyết thiếu",
+    "english": "Modal verbs",
+    "sections": [
+      {
+        "heading": "Khả năng, lời khuyên và nghĩa vụ",
+        "body": "Can, should, must đi với nguyên mẫu không to và giữ nguyên với he/she. She can drive chỉ khả năng; She should drive more slowly là lời khuyên. Mustn’t là cấm, còn don’t have to là không bắt buộc."
+      },
+      {
+        "heading": "Suy đoán từ bằng chứng",
+        "body": "The lights are on; someone might be home diễn tả khả năng. She must be home diễn tả suy luận mạnh hơn. She can’t be home dùng khi bằng chứng khiến người nói thấy điều đó khó có thể đúng."
+      },
+      {
+        "heading": "Nhìn lại quá khứ",
+        "body": "Modal + have + phân từ cho phép đánh giá sự việc đã qua. You should have called là đáng ra bạn nên gọi. She might have missed the bus chỉ nêu một khả năng, chưa khẳng định cô ấy lỡ xe."
+      },
+      {
+        "heading": "Khả năng trong một dịp cụ thể và sự cần thiết",
+        "body": "Could nói về khả năng chung trong quá khứ. Với một lần thực sự làm được việc khó, managed to hoặc was able to diễn đạt kết quả rõ hơn. Needn’t have bought milk cho biết người đó đã mua nhưng mua là thừa; didn’t need to buy milk chỉ nói không có nhu cầu, tự nó không xác định người đó có mua hay không."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Chọn lời khuyên về việc đáng ra nên làm hôm qua.",
+        "answer": "You should have booked earlier.",
+        "distractor": "You should booking earlier.",
+        "why": "Should have + phân từ dùng để nhìn lại lựa chọn đã qua."
+      },
+      {
+        "prompt": "Visitors ___ enter this room. Biển ngoài cửa ghi “Cấm vào”.",
+        "answer": "must not",
+        "distractor": "do not have to",
+        "why": "Must not diễn tả lệnh cấm; do not have to cho phép lựa chọn."
+      },
+      {
+        "prompt": "She ___ read when she was four.",
+        "answer": "could",
+        "distractor": "must have",
+        "why": "Could diễn tả khả năng chung trong quá khứ; must have cần phân từ theo sau."
+      },
+      {
+        "prompt": "After six attempts, he finally ___ unlock the door.",
+        "answer": "managed to",
+        "distractor": "can to",
+        "why": "Managed to diễn tả việc đã thành công trong lần cụ thể."
+      },
+      {
+        "prompt": "We have plenty of bread. You needn’t have bought more. Điều gì đã xảy ra?",
+        "answer": "Người nghe đã mua thêm bánh",
+        "distractor": "Người nghe chắc chắn chưa mua",
+        "why": "Needn’t have + V3 đánh giá việc đã làm là không cần thiết."
+      },
+      {
+        "prompt": "He ___ have taken this train. It was cancelled before departure.",
+        "answer": "can’t",
+        "distractor": "should to",
+        "why": "Can’t have + V3 diễn tả suy luận rằng việc đó không thể đã xảy ra."
+      },
+      {
+        "prompt": "She may ___ late because of the storm.",
+        "answer": "arrive",
+        "distractor": "arrives",
+        "why": "Sau may dùng nguyên mẫu, dù chủ ngữ là she."
+      },
+      {
+        "prompt": "You ___ bring a laptop; the school provides one. Việc mang theo là tùy chọn.",
+        "answer": "don’t have to",
+        "distractor": "mustn’t",
+        "why": "Don’t have to nghĩa là không bắt buộc; mustn’t sẽ biến lời nhắc thành lệnh cấm."
+      },
+      {
+        "prompt": "The parcel might have arrived. Người nói chắc chắn đến mức nào?",
+        "answer": "Cho rằng có khả năng bưu kiện đã đến",
+        "distractor": "Biết chắc bưu kiện đã đến",
+        "why": "Might have + phân từ diễn tả suy đoán về quá khứ."
+      },
+      {
+        "prompt": "Chọn lời khuyên nhẹ khi bạn mình bị mệt.",
+        "answer": "You should take a break.",
+        "distractor": "You must have taken a break.",
+        "why": "Should đưa lời khuyên. Must have taken là suy luận về việc đã xảy ra."
+      }
+    ],
+    "lessons": [
+      "modals"
+    ]
+  },
+  {
+    "id": "chapter-7",
+    "number": 7,
+    "title": "Cụm động từ",
+    "english": "Phrasal verbs",
+    "sections": [
+      {
+        "heading": "Học cả cụm trong tình huống",
+        "body": "Look up a word là tra một từ; look after a child là chăm sóc trẻ. Nghĩa phụ thuộc cả tiểu từ. Khi ghi chép, lưu một câu thật ngắn và ghi rõ cụm có cần tân ngữ hay không. The plane took off là mẫu không cần tân ngữ."
+      },
+      {
+        "heading": "Cụm có thể tách",
+        "body": "Với turn off, danh từ có thể đứng giữa hoặc sau cụm: turn the light off / turn off the light. Đại từ tân ngữ phải đứng giữa: turn it off. Quy tắc này chỉ áp dụng cho cụm có thể tách."
+      },
+      {
+        "heading": "Cụm không tách",
+        "body": "Look after her và run out of milk giữ các thành phần cạnh nhau. Trong run out of milk, milk đứng sau of. Tránh suy từ turn it off sang look her after."
+      },
+      {
+        "heading": "Một cụm có thể có nhiều nghĩa",
+        "body": "Take off the coat nghĩa là cởi áo, có tân ngữ và tách được: take it off. The plane took off nghĩa là máy bay cất cánh và không cần tân ngữ. Put off the trip là hoãn chuyến đi; put up with the noise là chịu đựng tiếng ồn, tân ngữ đứng sau toàn bộ cụm."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Thay “the radio” bằng it trong “Turn off the radio”.",
+        "answer": "Turn it off.",
+        "distractor": "Turn off it.",
+        "why": "Đại từ đứng giữa turn và off."
+      },
+      {
+        "prompt": "We ran ___ sugar while baking.",
+        "answer": "out of",
+        "distractor": "away from",
+        "why": "Run out of something nghĩa là dùng hết thứ đó."
+      },
+      {
+        "prompt": "The plane took off at noon. Cụm took off có nghĩa gì?",
+        "answer": "Cất cánh",
+        "distractor": "Cởi ra",
+        "why": "Chủ ngữ là máy bay và cụm không có tân ngữ."
+      },
+      {
+        "prompt": "Thay the trip bằng it trong “We put off the trip”.",
+        "answer": "We put it off.",
+        "distractor": "We put off it.",
+        "why": "Put off mang nghĩa hoãn và tách được; đại từ đứng giữa."
+      },
+      {
+        "prompt": "Who will look ___ your cat while you are away?",
+        "answer": "after",
+        "distractor": "up to",
+        "why": "Look after là chăm sóc. Look up to là kính trọng."
+      },
+      {
+        "prompt": "I can’t put ___ this noise any longer.",
+        "answer": "up with",
+        "distractor": "off to",
+        "why": "Put up with là chịu đựng; sau with là đối tượng phải chịu."
+      },
+      {
+        "prompt": "I didn’t know the word, so I looked it ___ in a dictionary.",
+        "answer": "up",
+        "distractor": "after",
+        "why": "Look up a word là tra từ; đại từ it đứng trước up."
+      },
+      {
+        "prompt": "When the alarm went off, everyone left the building. Went off nghĩa là gì?",
+        "answer": "Chuông báo vang lên",
+        "distractor": "Tòa nhà mất điện",
+        "why": "Khi chủ ngữ là alarm, go off có thể mang nghĩa phát tín hiệu báo động."
+      },
+      {
+        "prompt": "The form is incomplete. Please fill it ___.",
+        "answer": "in",
+        "distractor": "over",
+        "why": "Fill in a form là điền mẫu. Với it, đại từ nằm giữa fill và in."
+      },
+      {
+        "prompt": "We need to find ___ why the printer stopped.",
+        "answer": "out",
+        "distractor": "after",
+        "why": "Find out là tìm ra thông tin; why mở nội dung cần tìm hiểu."
+      }
+    ],
+    "lessons": []
+  },
+  {
+    "id": "chapter-8",
+    "number": 8,
+    "title": "Thức giả định",
+    "english": "The subjunctive mood",
+    "sections": [
+      {
+        "heading": "Yêu cầu và đề xuất",
+        "body": "Sau suggest, insist hoặc recommend mang nghĩa đề xuất/yêu cầu, có thể dùng that + chủ ngữ + động từ nguyên mẫu. They recommend that she apply early. Nguyên mẫu apply giữ nguyên với she. Trong tiếng Anh Anh cũng thường gặp should apply."
+      },
+      {
+        "heading": "Giả định với be và phủ định",
+        "body": "It is essential that he be present dùng be cho mọi ngôi. Để phủ định dùng not + nguyên mẫu: They requested that the file not be shared. Động từ chính requested ở quá khứ vẫn không làm đổi dạng be."
+      },
+      {
+        "heading": "Giả định trái thực tế",
+        "body": "If I were you, I would wait dùng were để đặt người nói vào vị trí tưởng tượng. I wish I were closer thể hiện thực tế hiện tại đang ở xa. Với điều hối tiếc đã qua, dùng wish + had + phân từ."
+      },
+      {
+        "heading": "Wish, if only và would rather",
+        "body": "Wish + dạng quá khứ diễn tả mong ước trái với hiện tại; wish + had + V3 diễn tả tiếc nuối chuyện đã qua. Sau would rather, nếu người thực hiện khác chủ ngữ đầu và việc được mong muốn ở hiện tại/tương lai, dùng dạng quá khứ: I’d rather you stayed here tonight. If only có thể nhấn mạnh một mong ước tương tự wish."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "The doctor suggested that he ___ a break.",
+        "answer": "take",
+        "distractor": "taking",
+        "why": "Trong mẫu giả định sau suggested that, động từ chính ở nguyên mẫu."
+      },
+      {
+        "prompt": "It is vital that the door ___ kept closed.",
+        "answer": "be",
+        "distractor": "being",
+        "why": "Dùng be + kept vì cánh cửa nhận tác động."
+      },
+      {
+        "prompt": "I wish I ___ the answer now.",
+        "answer": "knew",
+        "distractor": "have known",
+        "why": "Now đặt mong ước ở hiện tại; dạng quá khứ knew diễn tả sự trái thực tế."
+      },
+      {
+        "prompt": "If only I ___ saved a copy before the computer crashed!",
+        "answer": "had",
+        "distractor": "have",
+        "why": "Đây là tiếc nuối về quá khứ; dùng had saved."
+      },
+      {
+        "prompt": "I’d rather you ___ me before visiting tomorrow.",
+        "answer": "called",
+        "distractor": "calling",
+        "why": "Hai chủ ngữ khác nhau; called diễn tả điều mong muốn cho ngày mai."
+      },
+      {
+        "prompt": "They requested that the names ___ published. Họ muốn giữ bí mật.",
+        "answer": "not be",
+        "distractor": "are always",
+        "why": "Giả định phủ định bị động dùng not be + V3."
+      },
+      {
+        "prompt": "If I ___ in your position, I would ask for advice. Chọn dạng giả định trang trọng.",
+        "answer": "were",
+        "distractor": "am",
+        "why": "Were dùng cho giả định trái thực tế, kể cả với I."
+      },
+      {
+        "prompt": "The board insists that every applicant ___ interviewed twice. Chọn dạng giả định bị động.",
+        "answer": "be",
+        "distractor": "was being",
+        "why": "Mẫu yêu cầu là that + chủ ngữ + be + phân từ, kể cả với chủ ngữ số ít."
+      },
+      {
+        "prompt": "I wish I hadn’t sent that email. Điều nào đã xảy ra?",
+        "answer": "Tôi đã gửi và giờ thấy tiếc",
+        "distractor": "Tôi chưa gửi và đang muốn gửi",
+        "why": "Wish + quá khứ hoàn thành phủ định diễn tả tiếc nuối về hành động đã làm."
+      },
+      {
+        "prompt": "I’d rather you didn’t share this photo. Người nói muốn gì?",
+        "answer": "Người nghe giữ ảnh riêng tư",
+        "distractor": "Người nghe đã chia sẻ ảnh trước đó",
+        "why": "Didn’t share sau I’d rather you diễn đạt mong muốn về hành vi hiện tại hoặc sắp tới."
+      }
+    ],
+    "lessons": []
+  },
+  {
+    "id": "chapter-9",
+    "number": 9,
+    "title": "Danh động từ và động từ nguyên mẫu",
+    "english": "Gerunds and infinitives",
+    "sections": [
+      {
+        "heading": "Danh động từ làm thành phần danh từ",
+        "body": "Swimming helps me relax đặt V-ing làm chủ ngữ. Sau giới từ cũng dùng V-ing: She is interested in learning Spanish. Trong look forward to meeting you, to là giới từ chứ không phải dấu hiệu nguyên mẫu."
+      },
+      {
+        "heading": "Chọn mẫu theo động từ trước",
+        "body": "Enjoy, avoid và finish thường chọn V-ing. Decide, hope và plan thường chọn to + V. Một số cấu trúc có người nhận: ask someone to wait nhưng let someone leave. Ghi cả mẫu thay vì chỉ ghi nghĩa tiếng Việt."
+      },
+      {
+        "heading": "Đổi mẫu, đổi nghĩa",
+        "body": "Remember locking the door là nhớ lại việc đã khóa. Remember to lock the door là nhớ phải khóa. Với stop cũng có khác biệt: stop smoking là bỏ hút, stop to smoke là dừng việc khác để hút."
+      },
+      {
+        "heading": "Chủ động, bị động và ý nghĩa của try",
+        "body": "Ask someone to help khác với let someone help. Ở bị động, make có to trở lại: They made us wait → We were made to wait. Try to open the window nhấn nỗ lực mở; try opening the window nêu việc mở cửa như một phương án thử nghiệm, chẳng hạn để làm phòng mát hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "I look forward to ___ you.",
+        "answer": "meeting",
+        "distractor": "meet",
+        "why": "To trong cụm look forward to là giới từ."
+      },
+      {
+        "prompt": "Please remember ___ the keys before leaving. Bạn vẫn chưa mang chìa khóa.",
+        "answer": "to take",
+        "distractor": "taking",
+        "why": "Remember to do nhắc thực hiện một việc còn ở phía trước."
+      },
+      {
+        "prompt": "They let us ___ early.",
+        "answer": "leave",
+        "distractor": "to leave",
+        "why": "Let + tân ngữ + nguyên mẫu không to."
+      },
+      {
+        "prompt": "We were made ___ outside.",
+        "answer": "to wait",
+        "distractor": "wait",
+        "why": "Ở bị động dùng be made to do something."
+      },
+      {
+        "prompt": "“Try restarting the router.” Người nói muốn gì?",
+        "answer": "Thử khởi động lại như một giải pháp",
+        "distractor": "Khẳng định bộ định tuyến đã hỏng",
+        "why": "Try + V-ing đề xuất một phương pháp để xem có hiệu quả hay không."
+      },
+      {
+        "prompt": "Please avoid ___ your password in an email.",
+        "answer": "sending",
+        "distractor": "to send",
+        "why": "Avoid thường đi với danh động từ."
+      },
+      {
+        "prompt": "I remember ___ that painting years ago. Tôi nhớ rõ trải nghiệm ấy.",
+        "answer": "seeing",
+        "distractor": "to see",
+        "why": "Remember + V-ing nhìn lại một việc đã xảy ra."
+      },
+      {
+        "prompt": "Before ___ the contract, read the last page.",
+        "answer": "signing",
+        "distractor": "to sign",
+        "why": "Khi before là giới từ và theo sau bằng động từ, dùng V-ing."
+      },
+      {
+        "prompt": "The guide offered ___ our photo.",
+        "answer": "to take",
+        "distractor": "taking to",
+        "why": "Offer đi với to + nguyên mẫu để diễn tả đề nghị làm việc gì."
+      },
+      {
+        "prompt": "They stopped to buy water. Điều gì được hiểu?",
+        "answer": "Họ ngừng việc đang làm để mua nước",
+        "distractor": "Họ từ bỏ thói quen mua nước",
+        "why": "To buy nêu mục đích của việc dừng lại. Stopped buying mới là ngừng mua."
+      }
+    ],
+    "lessons": [
+      "infinitive"
+    ]
+  },
+  {
+    "id": "chapter-10",
+    "number": 10,
+    "title": "Câu hỏi đuôi",
+    "english": "Tag questions",
+    "sections": [
+      {
+        "heading": "Chọn trợ động từ",
+        "body": "Lặp lại trợ động từ của mệnh đề chính rồi thay chủ ngữ bằng đại từ: She has finished, hasn’t she? Nếu động từ thường ở hiện tại đơn hoặc quá khứ đơn, dùng do/does/did: Minh called, didn’t he?"
+      },
+      {
+        "heading": "Đảo cực khẳng định và phủ định",
+        "body": "Trong câu hỏi đuôi xác nhận thông thường, câu chính khẳng định đi với đuôi phủ định và ngược lại. Never, hardly và nobody đã có nghĩa phủ định: He never complains, does he?"
+      },
+      {
+        "heading": "Trường hợp riêng và cách đáp",
+        "body": "I’m early, aren’t I? và Let’s go, shall we? là hai mẫu thường gặp. Với You don’t drive, do you?, trả lời Yes, I do nếu bạn có lái xe. Câu trả lời xác nhận sự thật về hành động."
+      },
+      {
+        "heading": "Đại từ bất định và ngữ điệu",
+        "body": "Với everyone/someone/nobody chỉ người, phần đuôi thường dùng they. Something/nothing chỉ vật dùng it. Nobody called, did they? có đuôi khẳng định vì nobody đã mang nghĩa phủ định. Với câu hỏi đuôi xác nhận, lên giọng thường thể hiện chưa chắc; xuống giọng thường cho thấy người nói chờ sự đồng tình."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Mai didn’t call, ___?",
+        "answer": "did she",
+        "distractor": "didn’t she",
+        "why": "Mệnh đề chính phủ định ở quá khứ nên đuôi là did she."
+      },
+      {
+        "prompt": "Let’s take a break, ___?",
+        "answer": "shall we",
+        "distractor": "do they",
+        "why": "Lời rủ bằng let’s thường đi với shall we."
+      },
+      {
+        "prompt": "Nobody noticed the change, ___?",
+        "answer": "did they",
+        "distractor": "didn’t they",
+        "why": "Nobody mang nghĩa phủ định; đuôi dùng did và đại từ they."
+      },
+      {
+        "prompt": "Something is wrong, ___?",
+        "answer": "isn’t it",
+        "distractor": "aren’t they",
+        "why": "Something chỉ một sự việc và được thay bằng it."
+      },
+      {
+        "prompt": "You can swim, ___?",
+        "answer": "can’t you",
+        "distractor": "don’t you",
+        "why": "Giữ động từ khuyết thiếu can ở phần đuôi và đổi sang phủ định."
+      },
+      {
+        "prompt": "“I’m on the list, ___?”",
+        "answer": "aren’t I",
+        "distractor": "isn’t it",
+        "why": "Aren’t I là dạng đuôi thường dùng sau I am khẳng định."
+      },
+      {
+        "prompt": "“You don’t eat meat, do you?” Bạn thực sự ăn thịt. Chọn câu trả lời.",
+        "answer": "Yes, I do.",
+        "distractor": "No, I don’t.",
+        "why": "Yes, I do xác nhận sự thật là bạn có ăn."
+      },
+      {
+        "prompt": "The tickets have arrived, ___?",
+        "answer": "haven’t they",
+        "distractor": "didn’t they",
+        "why": "Hiện tại hoàn thành có trợ động từ have; tickets được thay bằng they."
+      },
+      {
+        "prompt": "Nothing has changed, ___?",
+        "answer": "has it",
+        "distractor": "hasn’t it",
+        "why": "Nothing đã mang nghĩa phủ định nên phần đuôi khẳng định và dùng it."
+      },
+      {
+        "prompt": "We should leave soon, ___?",
+        "answer": "shouldn’t we",
+        "distractor": "aren’t we",
+        "why": "Câu chính dùng should nên câu hỏi đuôi lặp lại trợ động từ này."
+      }
+    ],
+    "lessons": [
+      "questions"
+    ]
+  },
+  {
+    "id": "chapter-11",
+    "number": 11,
+    "title": "So sánh",
+    "english": "Comparison",
+    "sections": [
+      {
+        "heading": "Bằng, hơn và nhất",
+        "body": "As tall as so sánh ngang bằng. Taller than so sánh hai đối tượng. The tallest in the class chọn người cao nhất trong lớp. Tính từ dài thường dùng more/most; dạng bất quy tắc có good → better → best."
+      },
+      {
+        "heading": "Điều chỉnh mức chênh lệch",
+        "body": "Dùng much, far hoặc a little trước so sánh hơn: This route is much shorter. Với danh từ đếm được dùng fewer mistakes; với danh từ không đếm được dùng less traffic."
+      },
+      {
+        "heading": "Hai đại lượng cùng thay đổi",
+        "body": "The earlier we leave, the less traffic we meet nghĩa là càng đi sớm, càng ít gặp xe. Mỗi nửa câu có the + dạng so sánh hơn. Với một đại lượng tăng dần, dùng warmer and warmer."
+      },
+      {
+        "heading": "So sánh với bội số và thay thế danh từ",
+        "body": "Twice as long as là dài gấp đôi; half as expensive as là có giá bằng một nửa. Để so cùng loại đối tượng, dùng that/those thay danh từ đã rõ: The rent here is higher than that in my old building. Với hai người, the taller of the two chọn người cao hơn trong cặp."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "This test is ___ harder than the last one.",
+        "answer": "much",
+        "distractor": "very",
+        "why": "Much bổ nghĩa cho dạng so sánh hơn harder."
+      },
+      {
+        "prompt": "We made ___ mistakes this time.",
+        "answer": "fewer",
+        "distractor": "little",
+        "why": "Mistakes là danh từ đếm được số nhiều."
+      },
+      {
+        "prompt": "This rope is twice ___ long as that one.",
+        "answer": "as",
+        "distractor": "more",
+        "why": "Mẫu so sánh bội số là twice as + tính từ + as."
+      },
+      {
+        "prompt": "Of the two routes, this is the ___ one.",
+        "answer": "shorter",
+        "distractor": "shortestly",
+        "why": "So sánh hai tuyến bằng dạng so sánh hơn shorter."
+      },
+      {
+        "prompt": "The more carefully you check, the ___ mistakes you make.",
+        "answer": "fewer",
+        "distractor": "fewest",
+        "why": "Hai vế cùng dùng so sánh hơn. Mistakes đếm được nên dùng fewer."
+      },
+      {
+        "prompt": "My new flat is not as bright ___ my old one.",
+        "answer": "as",
+        "distractor": "than",
+        "why": "So sánh ngang bằng hoặc phủ định của nó dùng as…as."
+      },
+      {
+        "prompt": "The rent here is higher than ___ in my old building.",
+        "answer": "that",
+        "distractor": "those",
+        "why": "That thay cho danh từ số ít rent để so hai mức tiền thuê."
+      },
+      {
+        "prompt": "Of all the rooms in the hotel, this one has the ___ view. Chọn dạng so sánh nhất của good.",
+        "answer": "best",
+        "distractor": "better",
+        "why": "So cả nhóm và chọn cực trị nên dùng best. Better là dạng so sánh hơn."
+      },
+      {
+        "prompt": "My bag weighs 4 kg and yours weighs 2 kg. My bag is ___ yours.",
+        "answer": "twice as heavy as",
+        "distractor": "twice as light as",
+        "why": "Bốn ki-lô-gam gấp đôi hai ki-lô-gam, nên túi của tôi nặng gấp đôi."
+      },
+      {
+        "prompt": "The new bus uses ___ fuel than the old one.",
+        "answer": "less",
+        "distractor": "fewer",
+        "why": "Fuel chỉ lượng nhiên liệu, dùng less khi so sánh lượng giảm."
+      }
+    ],
+    "lessons": [
+      "comparatives"
+    ]
+  },
+  {
+    "id": "chapter-12",
+    "number": 12,
+    "title": "Trật tự của tính từ",
+    "english": "Adjective order",
+    "sections": [
+      {
+        "heading": "Nhóm ý nghĩa",
+        "body": "Trật tự thường gặp trước danh từ là nhận xét, kích thước, tuổi, hình dạng, màu sắc, xuất xứ, chất liệu, công dụng. A lovely small wooden box đi từ nhận xét lovely đến kích thước small rồi chất liệu wooden."
+      },
+      {
+        "heading": "Xây cụm từ từ danh từ chính",
+        "body": "Bắt đầu từ table. Thêm công dụng thành dining table, thêm chất liệu thành a wooden dining table, thêm kích thước thành a large wooden dining table. Công dụng thường nằm sát danh từ vì hai từ tạo tên gọi cho đồ vật."
+      },
+      {
+        "heading": "Khi hai tính từ ngang hàng",
+        "body": "Trong a calm, patient teacher, cả hai tính từ nhận xét về người dạy; có thể nối bằng and. Trong a small leather bag, small và leather thuộc hai nhóm khác nhau, thường không có dấu phẩy. Ngữ cảnh nhấn mạnh có thể làm thay đổi trật tự quen thuộc."
+      },
+      {
+        "heading": "Tính từ sau động từ nối và các từ chỉ mức độ",
+        "body": "Sau look, seem và become, tính từ có thể mô tả chủ ngữ: The room looks bright and spacious. Khi nhiều tính từ cùng làm vị ngữ, thường nối tính từ cuối bằng and. Trước danh từ, từ chỉ mức độ thường đứng ngay trước tính từ nó bổ nghĩa: a remarkably small metal box."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Chọn cụm tự nhiên cho “một chiếc túi da nhỏ”.",
+        "answer": "a small leather bag",
+        "distractor": "a leather small bag",
+        "why": "Kích thước thường đứng trước chất liệu."
+      },
+      {
+        "prompt": "Chọn cụm có dining chỉ công dụng của bàn.",
+        "answer": "an old dining table",
+        "distractor": "a dining old table",
+        "why": "Dining nằm sát table để tạo cụm dining table."
+      },
+      {
+        "prompt": "Chọn cụm tự nhiên cho “một chiếc bình thủy tinh màu xanh”.",
+        "answer": "a blue glass vase",
+        "distractor": "a glass blue vase",
+        "why": "Màu sắc blue thường đứng trước chất liệu glass."
+      },
+      {
+        "prompt": "Which phrase describes a round table made of wood?",
+        "answer": "a round wooden table",
+        "distractor": "a wooden round table",
+        "why": "Hình dạng thường đứng trước chất liệu."
+      },
+      {
+        "prompt": "The room seems ___.",
+        "answer": "bright and spacious",
+        "distractor": "a bright and",
+        "why": "Sau seem có thể dùng các tính từ làm vị ngữ, nối bằng and."
+      },
+      {
+        "prompt": "Trong “a remarkably small metal box”, remarkably bổ nghĩa cho từ nào?",
+        "answer": "small",
+        "distractor": "box",
+        "why": "Trạng từ mức độ đứng ngay trước tính từ small."
+      },
+      {
+        "prompt": "Chọn cụm tự nhiên để tả xuất xứ và chất liệu của túi.",
+        "answer": "an Italian leather bag",
+        "distractor": "a leather Italian bag",
+        "why": "Italian chỉ xuất xứ thường đứng trước leather chỉ chất liệu."
+      },
+      {
+        "prompt": "Chọn cách gọi tự nhiên cho một chiếc ghế nhựa đỏ cỡ lớn.",
+        "answer": "a large red plastic chair",
+        "distractor": "a plastic large red chair",
+        "why": "Thứ tự thường là kích thước, màu sắc rồi chất liệu."
+      },
+      {
+        "prompt": "Trong “a beautiful old stone bridge”, từ nào nêu nhận xét của người nói?",
+        "answer": "beautiful",
+        "distractor": "stone",
+        "why": "Beautiful thể hiện đánh giá; stone chỉ chất liệu xây cầu."
+      },
+      {
+        "prompt": "Chọn cụm tự nhiên cho “một túi ngủ mới”.",
+        "answer": "a new sleeping bag",
+        "distractor": "a sleeping new bag",
+        "why": "Sleeping bag là tên đồ vật; new bổ nghĩa cho cả cụm."
+      }
+    ],
+    "lessons": []
+  },
+  {
+    "id": "chapter-13",
+    "number": 13,
+    "title": "Mạo từ",
+    "english": "Articles",
+    "sections": [
+      {
+        "heading": "Xác định người nghe đã biết đối tượng chưa",
+        "body": "I saw a dog giới thiệu một con chó. The dog followed me nhắc lại chính con đó. Cũng dùng the ở lần đầu nếu tình huống xác định rõ vật nào: Please close the door khi cả hai cùng thấy cửa phòng."
+      },
+      {
+        "heading": "Chọn a/an theo âm",
+        "body": "A/an đi với danh từ đếm được số ít. An honest answer bắt đầu bằng âm nguyên âm vì h câm, còn a useful tool bắt đầu bằng /j/. Nếu có tính từ xen vào, xét âm của tính từ ngay sau mạo từ."
+      },
+      {
+        "heading": "Mạo từ rỗng",
+        "body": "Books can be expensive nói chung về sách. The books on this shelf giới hạn vào một nhóm cụ thể. Với danh từ không đếm được cũng tương tự: Water is essential nhưng The water in this bottle is cold."
+      },
+      {
+        "heading": "Tên riêng, bữa ăn và chức năng của địa điểm",
+        "body": "Tên một số địa điểm có the theo quy ước, như the United States và the Nile; nhiều tên nước như Vietnam đứng một mình. Have breakfast diễn tả hoạt động ăn sáng nói chung; the breakfast we ordered chỉ bữa cụ thể. Go to school thường nói đi học; go to the school có thể chỉ đến tòa nhà trường vì một mục đích khác."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "She gave me ___ useful tip.",
+        "answer": "a",
+        "distractor": "an",
+        "why": "Useful bắt đầu bằng âm /j/, nên dùng a."
+      },
+      {
+        "prompt": "___ milk in this glass tastes sour.",
+        "answer": "The",
+        "distractor": "A",
+        "why": "Cụm in this glass xác định phần sữa cụ thể."
+      },
+      {
+        "prompt": "We usually have ___ breakfast at seven.",
+        "answer": "không dùng mạo từ",
+        "distractor": "an",
+        "why": "Have breakfast nói về bữa ăn thường lệ."
+      },
+      {
+        "prompt": "___ breakfast we ordered has not arrived.",
+        "answer": "The",
+        "distractor": "An",
+        "why": "Mệnh đề we ordered xác định bữa sáng cụ thể."
+      },
+      {
+        "prompt": "She waited for ___ hour.",
+        "answer": "an",
+        "distractor": "a",
+        "why": "Hour bắt đầu bằng âm nguyên âm vì h câm."
+      },
+      {
+        "prompt": "He lives in ___ United States.",
+        "answer": "the",
+        "distractor": "a",
+        "why": "The là một phần trong cách dùng thông thường của tên nước này."
+      },
+      {
+        "prompt": "Parents went to the school to meet the principal. The school nhấn mạnh điều gì?",
+        "answer": "Ngôi trường cụ thể mà họ đến",
+        "distractor": "Việc họ đang là học sinh",
+        "why": "The school chỉ địa điểm đã xác định. Mục đích là gặp hiệu trưởng."
+      },
+      {
+        "prompt": "I saw ___ owl in the garden last night.",
+        "answer": "an",
+        "distractor": "a",
+        "why": "Owl là danh từ đếm được số ít bắt đầu bằng âm nguyên âm."
+      },
+      {
+        "prompt": "We crossed ___ Nile during the trip.",
+        "answer": "the",
+        "distractor": "an",
+        "why": "Tên sông trong tiếng Anh thường đi với the, như the Nile."
+      },
+      {
+        "prompt": "Chọn cách nói khái quát về loài mèo, không chỉ một nhóm mèo cụ thể.",
+        "answer": "Cats need clean water.",
+        "distractor": "The cats in this room need clean water.",
+        "why": "Danh từ số nhiều không có mạo từ có thể chỉ cả loài; in this room giới hạn đối tượng."
+      }
+    ],
+    "lessons": [
+      "articles"
+    ]
+  },
+  {
+    "id": "chapter-14",
+    "number": 14,
+    "title": "Cấu tạo từ",
+    "english": "Word formation",
+    "sections": [
+      {
+        "heading": "Xác định vị trí trước khi thêm hậu tố",
+        "body": "Trong The decision was final, sau the là danh từ; trong They decided quickly, sau chủ ngữ cần động từ. Từ một họ decide, decision, decisive, decisively, chọn theo vai trò trong câu rồi mới xét chính tả."
+      },
+      {
+        "heading": "Tiền tố thay đổi nghĩa",
+        "body": "Unhappy phủ định happy, rewrite là viết lại, misunderstand là hiểu sai. Không thể tự do ghép mọi tiền tố vào mọi từ. Chẳng hạn dùng impossible và irregular; lưu nguyên từ khi ghi chép."
+      },
+      {
+        "heading": "Hậu tố và biến đổi chính tả",
+        "body": "Happiness đổi y của happy thành i trước -ness. Careful là tính từ, carefully là trạng từ, carelessness là danh từ chỉ sự bất cẩn. Sau động từ nối như seem, dùng tính từ mô tả chủ ngữ: She seems careful."
+      },
+      {
+        "heading": "Từ ghép và chuyển loại",
+        "body": "Một từ có thể đổi từ loại mà không thêm hậu tố. Trong Please email the file, email là động từ; trong an email, nó là danh từ. Từ ghép cũng có thể tạo nghĩa mới: a greenhouse là nhà kính, còn a green house là một ngôi nhà màu xanh. Xác định chức năng của từ trong cả cụm trước khi dịch."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "The team reached a final ___.",
+        "answer": "decision",
+        "distractor": "decisive",
+        "why": "Sau a final cần danh từ đếm được số ít."
+      },
+      {
+        "prompt": "The driver checked the mirrors ___.",
+        "answer": "carefully",
+        "distractor": "carefulness",
+        "why": "Cần trạng từ chỉ cách người lái kiểm tra gương."
+      },
+      {
+        "prompt": "Trong “Please water the plants”, water thuộc từ loại nào?",
+        "answer": "Động từ",
+        "distractor": "Danh từ",
+        "why": "Water đứng đầu câu mệnh lệnh, mang nghĩa tưới."
+      },
+      {
+        "prompt": "The instructions were ___. Chọn tính từ mang nghĩa “hữu ích”.",
+        "answer": "helpful",
+        "distractor": "helpfully",
+        "why": "Sau were cần tính từ mô tả instructions."
+      },
+      {
+        "prompt": "We need a clearer ___ of the rule.",
+        "answer": "explanation",
+        "distractor": "explain",
+        "why": "Sau a clearer cần danh từ. Explain là động từ."
+      },
+      {
+        "prompt": "Chọn từ chỉ nhà kính dùng để trồng cây.",
+        "answer": "greenhouse",
+        "distractor": "green house",
+        "why": "Từ ghép greenhouse chỉ công trình; green house có thể chỉ ngôi nhà màu xanh."
+      },
+      {
+        "prompt": "They had to rewrite the letter. Tiền tố re- có nghĩa gì ở đây?",
+        "answer": "Làm lại",
+        "distractor": "Làm sai",
+        "why": "Rewrite là viết lại. Mis- thường mang ý sai hoặc nhầm."
+      },
+      {
+        "prompt": "The company hopes to ___ its delivery service. Chọn động từ nghĩa là “cải thiện”.",
+        "answer": "improve",
+        "distractor": "improvement",
+        "why": "Sau hopes to cần nguyên mẫu. Improvement là danh từ chỉ sự cải thiện."
+      },
+      {
+        "prompt": "His answer was accurate, but he spoke too ___.",
+        "answer": "quietly",
+        "distractor": "quietness",
+        "why": "Quietly là trạng từ bổ nghĩa cho spoke; quietness là danh từ."
+      },
+      {
+        "prompt": "Which word means “read incorrectly”?",
+        "answer": "misread",
+        "distractor": "reread",
+        "why": "Mis- chỉ sự sai lệch; re- chỉ lặp lại hành động đọc."
+      }
+    ],
+    "lessons": [
+      "adj-adv"
+    ]
+  },
+  {
+    "id": "chapter-15",
+    "number": 15,
+    "title": "Từ chỉ số lượng",
+    "english": "Expressions of quantity",
+    "sections": [
+      {
+        "heading": "Đếm vật hay đo lượng",
+        "body": "Many và a few đi với danh từ đếm được số nhiều. Much và a little đi với danh từ không đếm được. A lot of dùng được cho cả hai. A few chairs nói về số ghế; a little furniture nói về một lượng đồ nội thất."
+      },
+      {
+        "heading": "Sắc thái của few và little",
+        "body": "We have a few minutes gợi ý vẫn còn chút thời gian. We have few minutes left nhấn mạnh thời gian còn rất ít. Phân biệt tương tự giữa a little money và little money."
+      },
+      {
+        "heading": "Nhóm đã xác định",
+        "body": "Most students nói chung về phần lớn sinh viên. Most of the students in this class nói về một nhóm xác định. All of them đúng vì them là đại từ. Tránh most of students khi không có từ xác định trước students."
+      },
+      {
+        "heading": "Each, every, both, either và neither",
+        "body": "Each và every đứng trước danh từ đếm được số ít: each ticket, every seat. Both chỉ cả hai và đi với danh từ số nhiều. Either of the two routes nói một trong hai tuyến; neither of them nghĩa là không bên nào. Sau both of hoặc neither of có thể dùng đại từ tân ngữ như them."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "We have ___ information, enough to begin.",
+        "answer": "a little",
+        "distractor": "a few",
+        "why": "Information không đếm được; a little diễn tả vẫn có một ít."
+      },
+      {
+        "prompt": "Chọn cụm chỉ phần lớn thành viên của đội này.",
+        "answer": "most of the players on this team",
+        "distractor": "most of players on this team",
+        "why": "Sau most of cần cụm xác định như the players."
+      },
+      {
+        "prompt": "Every ___ has a number.",
+        "answer": "seat",
+        "distractor": "seats",
+        "why": "Every đi với danh từ đếm được số ít."
+      },
+      {
+        "prompt": "We can take either of the two buses. Có bao nhiêu lựa chọn đang xét?",
+        "answer": "Hai",
+        "distractor": "Ít nhất ba",
+        "why": "Either of the two nêu một trong hai lựa chọn."
+      },
+      {
+        "prompt": "Both ___ were locked.",
+        "answer": "doors",
+        "distractor": "door",
+        "why": "Both bổ nghĩa cho danh từ đếm được số nhiều."
+      },
+      {
+        "prompt": "“There is little water left.” Người nói nhấn mạnh điều gì?",
+        "answer": "Còn rất ít nước",
+        "distractor": "Còn nhiều nước",
+        "why": "Little không có a thường nhấn mạnh sự thiếu hụt."
+      },
+      {
+        "prompt": "___ of them knew the answer. Cả hai đều không biết.",
+        "answer": "Neither",
+        "distractor": "Both",
+        "why": "Neither of them phủ định cả hai người."
+      },
+      {
+        "prompt": "We have only ___ eggs, so let’s make a small cake.",
+        "answer": "a few",
+        "distractor": "a little",
+        "why": "Eggs là danh từ đếm được số nhiều nên dùng a few."
+      },
+      {
+        "prompt": "I checked both drawers. ___ drawer contained my keys. Cả hai ngăn đều trống.",
+        "answer": "Neither",
+        "distractor": "Every",
+        "why": "Neither + danh từ số ít phủ định từng thành viên của nhóm hai."
+      },
+      {
+        "prompt": "There are too ___ people in the lift.",
+        "answer": "many",
+        "distractor": "much",
+        "why": "People đếm được và ở số nhiều; too many diễn tả vượt quá số lượng phù hợp."
+      }
+    ],
+    "lessons": [
+      "quantity"
+    ]
+  },
+  {
+    "id": "chapter-16",
+    "number": 16,
+    "title": "Giới từ",
+    "english": "Prepositions",
+    "sections": [
+      {
+        "heading": "Thời gian và ranh giới",
+        "body": "At đi với mốc giờ, on với ngày cụ thể, in với tháng/năm. By Friday nghĩa là chậm nhất vào thứ Sáu; until Friday diễn tả một trạng thái hoặc hoạt động kéo dài đến thứ Sáu."
+      },
+      {
+        "heading": "Vị trí và chuyển động",
+        "body": "In the room là ở trong phòng. Into the room là di chuyển từ ngoài vào trong. Walk across the road là đi từ bên này sang bên kia; walk along the road là đi dọc con đường."
+      },
+      {
+        "heading": "Cụm phụ thuộc",
+        "body": "Học giới từ cùng từ đứng trước: interested in art, responsible for bookings, depend on the weather. Nếu có động từ theo sau giới từ, dùng dạng -ing: She is good at explaining things."
+      },
+      {
+        "heading": "Since, for, during và các chuyển động",
+        "body": "Since + mốc bắt đầu, for + khoảng thời gian, during + sự kiện hoặc giai đoạn được gọi tên. We met during the break nói gặp nhau trong giờ nghỉ; we talked for ten minutes đo độ dài cuộc trò chuyện. Through thường gợi chuyển động trong một không gian bao quanh như tunnel; over có thể chỉ chuyển động vượt phía trên vật cản."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Please submit your form ___ noon. Buổi trưa là hạn cuối.",
+        "answer": "by",
+        "distractor": "until",
+        "why": "Submit là hành động cần hoàn tất trước hoặc đúng hạn."
+      },
+      {
+        "prompt": "The child jumped ___ the pool from the edge.",
+        "answer": "into",
+        "distractor": "along",
+        "why": "Into diễn tả chuyển động từ ngoài vào trong bể."
+      },
+      {
+        "prompt": "We have lived here ___ 2019.",
+        "answer": "since",
+        "distractor": "for",
+        "why": "2019 là mốc bắt đầu."
+      },
+      {
+        "prompt": "We talked ___ twenty minutes.",
+        "answer": "for",
+        "distractor": "during",
+        "why": "Twenty minutes đo khoảng thời gian."
+      },
+      {
+        "prompt": "The alarm rang ___ the lesson.",
+        "answer": "during",
+        "distractor": "since",
+        "why": "The lesson là sự kiện trong đó chuông vang lên."
+      },
+      {
+        "prompt": "The train passed ___ a long tunnel.",
+        "answer": "through",
+        "distractor": "onto",
+        "why": "Đoàn tàu đi xuyên qua không gian bên trong đường hầm."
+      },
+      {
+        "prompt": "She is responsible ___ booking the tickets.",
+        "answer": "for",
+        "distractor": "of",
+        "why": "Học cả cụm be responsible for + danh từ hoặc V-ing."
+      },
+      {
+        "prompt": "Walk ___ the river until you reach the bridge. Hãy đi dọc bờ sông.",
+        "answer": "along",
+        "distractor": "across",
+        "why": "Along chỉ chuyển động dọc theo; across là sang phía đối diện."
+      },
+      {
+        "prompt": "The office stays open ___ six; at six it closes.",
+        "answer": "until",
+        "distractor": "since",
+        "why": "Until đánh dấu lúc trạng thái mở cửa kết thúc."
+      },
+      {
+        "prompt": "We arrived ___ the airport before sunrise.",
+        "answer": "at",
+        "distractor": "to",
+        "why": "Arrive at thường dùng với địa điểm như sân bay. Có thể nói get to the airport với động từ get."
+      }
+    ],
+    "lessons": [
+      "time",
+      "place"
+    ]
+  },
+  {
+    "id": "chapter-17",
+    "number": 17,
+    "title": "Liên từ",
+    "english": "Conjunctions",
+    "sections": [
+      {
+        "heading": "Nối các thành phần ngang hàng",
+        "body": "And thêm thông tin, but nêu tương phản, or đưa lựa chọn. Cấu trúc song song giúp câu dễ hiểu: She likes swimming and cycling. Both…and và either…or cũng cần hai vế tương ứng."
+      },
+      {
+        "heading": "Quan hệ giữa mệnh đề",
+        "body": "Because dẫn lý do; although dẫn ý nhượng bộ. Although it was late, we stayed không cần thêm but. Whereas hữu ích để đối chiếu hai đối tượng: Mai prefers tea, whereas Lan prefers coffee."
+      },
+      {
+        "heading": "Phân biệt liên từ và giới từ",
+        "body": "Because the road was wet có chủ ngữ và động từ. Because of the rain theo sau bằng cụm danh từ. Tương tự, dùng although it rained nhưng despite the rain."
+      },
+      {
+        "heading": "Mục đích, kết quả và trạng từ nối",
+        "body": "So that + mệnh đề nêu mục đích: I wrote it down so that I wouldn’t forget. So + tính từ + that nêu kết quả: It was so dark that we stopped. However nối ý ở cấp câu, thường đứng sau dấu chấm hoặc chấm phẩy; but có thể nối trực tiếp hai mệnh đề với dấu phẩy."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "We postponed the game ___ the heavy rain.",
+        "answer": "because of",
+        "distractor": "because",
+        "why": "The heavy rain là cụm danh từ."
+      },
+      {
+        "prompt": "Either take the bus ___ walk with us.",
+        "answer": "or",
+        "distractor": "and",
+        "why": "Either đi với or để đưa hai lựa chọn."
+      },
+      {
+        "prompt": "I whispered ___ the baby could sleep.",
+        "answer": "so that",
+        "distractor": "even though",
+        "why": "Ý sau là mục đích của việc nói khẽ."
+      },
+      {
+        "prompt": "It was ___ cold that the lake froze.",
+        "answer": "so",
+        "distractor": "so that",
+        "why": "Đặt so trước tính từ cold trong mẫu so…that."
+      },
+      {
+        "prompt": "We left early ___ we could catch the first train.",
+        "answer": "so that",
+        "distractor": "despite",
+        "why": "Sau chỗ trống là mệnh đề chỉ mục đích. Despite cần cụm danh từ hoặc V-ing."
+      },
+      {
+        "prompt": "Chọn câu có dấu câu phù hợp trong văn viết.",
+        "answer": "It rained. However, we went out.",
+        "distractor": "It rained, however we went out.",
+        "why": "However là trạng từ nối; dấu chấm tách hai mệnh đề độc lập."
+      },
+      {
+        "prompt": "She is both patient ___ practical.",
+        "answer": "and",
+        "distractor": "or",
+        "why": "Both…and nối hai tính từ song song."
+      },
+      {
+        "prompt": "___ he was tired, he finished the report.",
+        "answer": "Although",
+        "distractor": "Despite",
+        "why": "He was tired là mệnh đề đầy đủ nên dùng although; despite cần cụm danh từ hoặc V-ing."
+      },
+      {
+        "prompt": "Chọn câu giữ đúng ý “Tôi mang bản đồ vì điện thoại hết pin”.",
+        "answer": "My phone was dead, so I took a map.",
+        "distractor": "I took a map, so my phone was dead.",
+        "why": "So giới thiệu kết quả. Việc điện thoại hết pin là nguyên nhân mang bản đồ."
+      },
+      {
+        "prompt": "You can sit here ___ you can wait outside. Hai lựa chọn đều được.",
+        "answer": "or",
+        "distractor": "because",
+        "why": "Or nối hai phương án; because sẽ biến phương án sau thành lý do."
+      }
+    ],
+    "lessons": [
+      "conjunction"
+    ]
+  },
+  {
+    "id": "chapter-18",
+    "number": 18,
+    "title": "Câu bị động",
+    "english": "Passive voice",
+    "sections": [
+      {
+        "heading": "Giữ thì khi chuyển sang bị động",
+        "body": "Đưa tân ngữ lên làm chủ ngữ, chia be theo thì rồi dùng phân từ quá khứ. They are repairing the lift → The lift is being repaired. They have repaired it → It has been repaired."
+      },
+      {
+        "heading": "Động từ khuyết thiếu và hai tân ngữ",
+        "body": "You must sign the form → The form must be signed. Với give, có thể chọn người hoặc vật làm chủ ngữ: Ana was given a map / A map was given to Ana."
+      },
+      {
+        "heading": "Khi nào giữ tác nhân",
+        "body": "Giữ by + tác nhân khi thông tin đó quan trọng: The mural was painted by local students. Trong The door was opened with a key, with giới thiệu công cụ. Động từ nội động như arrive không có tân ngữ để đưa lên làm chủ ngữ."
+      },
+      {
+        "heading": "Bị động tường thuật và động từ theo sau",
+        "body": "People believe the painting is genuine có thể viết It is believed that the painting is genuine hoặc The painting is believed to be genuine. Khi hành động xảy ra trước việc tường thuật, dùng to have + V3: He is said to have left yesterday. Với modal hoàn thành bị động, dùng modal + have been + V3: The file may have been deleted."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "The bridge is closed because it ___ repaired right now.",
+        "answer": "is being",
+        "distractor": "has being",
+        "why": "Hành động sửa đang diễn ra, dùng is being + phân từ."
+      },
+      {
+        "prompt": "All bags must ___ checked at the entrance.",
+        "answer": "be",
+        "distractor": "been",
+        "why": "Sau must dùng be ở nguyên mẫu trong cấu trúc bị động."
+      },
+      {
+        "prompt": "The road ___ repaired last summer.",
+        "answer": "was",
+        "distractor": "is being",
+        "why": "Last summer chỉ quá khứ đã kết thúc; road nhận hành động."
+      },
+      {
+        "prompt": "The documents have already ___ signed.",
+        "answer": "been",
+        "distractor": "being",
+        "why": "Hiện tại hoàn thành bị động là have been + V3."
+      },
+      {
+        "prompt": "The file may have ___ deleted by mistake.",
+        "answer": "been",
+        "distractor": "being",
+        "why": "Sau modal + have, bị động dùng been + V3."
+      },
+      {
+        "prompt": "The artist is believed ___ abroad now.",
+        "answer": "to live",
+        "distractor": "live to",
+        "why": "Bị động tường thuật dùng is believed to + nguyên mẫu cho trạng thái hiện tại."
+      },
+      {
+        "prompt": "The box was opened ___ a screwdriver. Chọn giới từ chỉ dụng cụ.",
+        "answer": "with",
+        "distractor": "by means",
+        "why": "With đi trực tiếp với dụng cụ. By means cần thêm of."
+      },
+      {
+        "prompt": "Which sentence keeps the meaning of “A local chef designed the menu”?",
+        "answer": "The menu was designed by a local chef.",
+        "distractor": "A local chef was designed by the menu.",
+        "why": "Đưa menu, vật nhận tác động, lên làm chủ ngữ và giữ thì quá khứ ở was."
+      },
+      {
+        "prompt": "Passengers ___ asked to show their tickets every morning.",
+        "answer": "are",
+        "distractor": "is",
+        "why": "Passengers số nhiều nhận yêu cầu. Every morning diễn tả quy trình định kỳ."
+      },
+      {
+        "prompt": "The actor is said ___ left the city last week.",
+        "answer": "to have",
+        "distractor": "to be",
+        "why": "Việc rời thành phố xảy ra trước lời tường thuật hiện tại nên dùng to have left."
+      }
+    ],
+    "lessons": [
+      "passive"
+    ]
+  },
+  {
+    "id": "chapter-19",
+    "number": 19,
+    "title": "Câu điều kiện",
+    "english": "Conditional sentences",
+    "sections": [
+      {
+        "heading": "Quy luật và khả năng thật",
+        "body": "If metal gets hot, it expands là quy luật thường đúng. If the weather improves tomorrow, we’ll leave là một khả năng tương lai. Trong mẫu thứ hai, mệnh đề if dùng hiện tại, mệnh đề kết quả có thể dùng will hoặc can."
+      },
+      {
+        "heading": "Giả định hiện tại và quá khứ",
+        "body": "If I lived closer, I would walk to work đặt giả định khác thực tế hiện tại. If I had left earlier, I would have caught the bus nhìn lại việc đã lỡ. Phân biệt would + nguyên mẫu với would have + phân từ."
+      },
+      {
+        "heading": "Điều kiện hỗn hợp",
+        "body": "If I had taken that job, I would live in Hue now nối quyết định quá khứ với kết quả hiện tại. Khoanh mốc thời gian ở từng vế trước khi chọn dạng động từ. Unless mang nghĩa if…not nên không tự động thêm phủ định."
+      },
+      {
+        "heading": "Provided that, as long as và in case",
+        "body": "Provided that và as long as có thể nêu điều kiện cần: You may enter as long as you have a ticket. In case thường nêu biện pháp phòng ngừa: Take an umbrella in case it rains nghĩa là mang ô từ trước. Take an umbrella if it rains đặt hành động mang ô phụ thuộc vào điều kiện trời mưa."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "If I had seen your message last night, I ___ replied.",
+        "answer": "would have",
+        "distractor": "will have",
+        "why": "Giả định không xảy ra trong quá khứ cần would have + phân từ."
+      },
+      {
+        "prompt": "If she knew the address, she ___ tell us now.",
+        "answer": "could",
+        "distractor": "had",
+        "why": "Knew đặt giả định hiện tại; could tell chỉ kết quả có thể có."
+      },
+      {
+        "prompt": "Take a spare battery ___ the first one fails. Hãy chuẩn bị sẵn.",
+        "answer": "in case",
+        "distractor": "unless",
+        "why": "In case giải thích lý do chuẩn bị trước khi biết có sự cố hay không."
+      },
+      {
+        "prompt": "Unless you hurry, you’ll miss the bus. Câu nào cùng nghĩa?",
+        "answer": "If you don’t hurry, you’ll miss the bus.",
+        "distractor": "If you hurry, you’ll miss the bus.",
+        "why": "Unless tương đương if…not trong tình huống này."
+      },
+      {
+        "prompt": "You can borrow my bike ___ you return it tonight.",
+        "answer": "provided that",
+        "distractor": "in spite of",
+        "why": "Provided that mở mệnh đề nêu điều kiện cho mượn."
+      },
+      {
+        "prompt": "If I had studied medicine, I ___ a doctor now. Chọn hệ quả giả định hiện tại.",
+        "answer": "might be",
+        "distractor": "had been",
+        "why": "Quyết định học ở quá khứ, hệ quả được xét ở hiện tại nên dùng might be."
+      },
+      {
+        "prompt": "If you heat ice enough, it ___.",
+        "answer": "melts",
+        "distractor": "will melted",
+        "why": "Câu điều kiện loại 0 nêu quy luật bằng hiện tại đơn."
+      },
+      {
+        "prompt": "I would lend you my bike if I ___ one.",
+        "answer": "had",
+        "distractor": "have had yesterday",
+        "why": "Đây là giả định trái với hiện tại; had là quá khứ đơn của have trong mệnh đề if."
+      },
+      {
+        "prompt": "If you see Linh tomorrow, ___ her to call me.",
+        "answer": "ask",
+        "distractor": "asked",
+        "why": "Mệnh đề chính có thể là lời yêu cầu, dùng nguyên mẫu ask."
+      },
+      {
+        "prompt": "If the driver had slowed down, the accident might not have happened. Câu này nói về điều gì?",
+        "answer": "Một khả năng khác của sự việc đã qua",
+        "distractor": "Một nội quy lái xe áp dụng hằng ngày",
+        "why": "Had slowed và might not have happened đặt cả điều kiện lẫn kết quả trong quá khứ giả định."
+      }
+    ],
+    "lessons": [
+      "condition"
+    ]
+  },
+  {
+    "id": "chapter-20",
+    "number": 20,
+    "title": "Câu tường thuật",
+    "english": "Reported speech",
+    "sections": [
+      {
+        "heading": "Kể lại lời nói",
+        "body": "Ana said, “I am tired.” → Ana said that she was tired. Khi thuật lại từ điểm nhìn quá khứ, thì thường lùi. Nếu thông tin vẫn đúng, người nói có thể giữ hiện tại. Said không cần người nghe; told thường cần tân ngữ chỉ người."
+      },
+      {
+        "heading": "Đổi điểm nhìn",
+        "body": "Đổi đại từ, thời gian và nơi chốn theo hoàn cảnh thật. “I’ll call you tomorrow,” Mai said to Nam → Mai told Nam she would call him the next day, khi kể lại sau đó. Không đổi tomorrow một cách máy móc nếu vẫn đang cùng ngày."
+      },
+      {
+        "heading": "Câu hỏi và mệnh lệnh",
+        "body": "He asked where I lived dùng trật tự câu kể sau where. Với câu có/không, dùng if/whether. “Don’t touch it” → She told me not to touch it. Phủ định đứng trước to."
+      },
+      {
+        "heading": "Các mẫu động từ tường thuật",
+        "body": "Chọn động từ để giữ đúng ý định người nói: offer to help là đề nghị giúp, warn someone not to enter là cảnh báo, apologise for arriving late là xin lỗi. Khi thuật lại yes/no questions dùng if hoặc whether; câu hỏi có từ hỏi giữ lại từ hỏi và dùng trật tự câu kể."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "He asked me where ___.",
+        "answer": "I worked",
+        "distractor": "did I work",
+        "why": "Câu hỏi tường thuật dùng trật tự chủ ngữ rồi động từ."
+      },
+      {
+        "prompt": "“Please wait outside,” she said to us. → She asked ___.",
+        "answer": "us to wait outside",
+        "distractor": "to us wait outside",
+        "why": "Mẫu ask + người + to + động từ thuật lại lời yêu cầu."
+      },
+      {
+        "prompt": "“I can carry that for you,” he said. → He offered ___ it.",
+        "answer": "to carry",
+        "distractor": "carrying to",
+        "why": "Offer to do diễn tả lời đề nghị tự làm điều gì."
+      },
+      {
+        "prompt": "“Did you pay?” she asked. → She asked ___ I had paid.",
+        "answer": "whether",
+        "distractor": "what",
+        "why": "Câu hỏi gốc có thể đáp yes/no nên dùng whether hoặc if."
+      },
+      {
+        "prompt": "“Don’t enter,” the guard said. → The guard warned us ___.",
+        "answer": "not to enter",
+        "distractor": "to not entering",
+        "why": "Warn + tân ngữ + not to + nguyên mẫu là lời cảnh báo tránh hành động."
+      },
+      {
+        "prompt": "“Sorry I arrived late.” → She apologised for ___ late.",
+        "answer": "arriving",
+        "distractor": "arrive",
+        "why": "For là giới từ; động từ sau for có dạng -ing."
+      },
+      {
+        "prompt": "He ___ me that the office was closed.",
+        "answer": "told",
+        "distractor": "said",
+        "why": "Tell đi trực tiếp với người nghe. Với say cần said to me."
+      },
+      {
+        "prompt": "“I’ll send my notes,” Linh said to me yesterday. Chọn lời kể giữ đúng người sở hữu.",
+        "answer": "Linh said she would send me her notes.",
+        "distractor": "Linh said I would send her my notes.",
+        "why": "I và my trong lời gốc chỉ Linh; khi người khác kể lại, chúng thành she và her."
+      },
+      {
+        "prompt": "“Where are you staying?” he asked us. → He asked us where ___.",
+        "answer": "we were staying",
+        "distractor": "were we staying",
+        "why": "Câu hỏi gián tiếp dùng trật tự chủ ngữ + động từ."
+      },
+      {
+        "prompt": "“Could you close the window?” she said to Tom. Chọn lời tường thuật đúng ý nhờ.",
+        "answer": "She asked Tom to close the window.",
+        "distractor": "She offered to close the window for Tom.",
+        "why": "Người được nhờ thực hiện là Tom; dùng ask someone to do something."
+      }
+    ],
+    "lessons": [
+      "indirect"
+    ]
+  },
+  {
+    "id": "chapter-21",
+    "number": 21,
+    "title": "Đảo ngữ",
+    "english": "Inversion",
+    "sections": [
+      {
+        "heading": "Trạng ngữ phủ định đứng đầu",
+        "body": "I have never seen such a view → Never have I seen such a view. Khi never, seldom hoặc rarely đứng đầu để nhấn mạnh, chuyển trợ động từ lên trước chủ ngữ. Nếu chưa có trợ động từ, dùng do/does/did: Rarely does he complain."
+      },
+      {
+        "heading": "Only và not until",
+        "body": "Only after the meeting did I learn the news. Đảo ở mệnh đề chính, giữ nguyên phần chỉ thời gian. Nếu only bổ nghĩa ngay cho chủ ngữ như Only Lan knew the answer, thứ tự chủ ngữ–động từ không đổi."
+      },
+      {
+        "heading": "Đảo điều kiện",
+        "body": "Had I known thay cho If I had known. Were I in your position thay cho If I were in your position. Should you need help là cách trang trọng để nói If you should need help. Bỏ if khi đã đảo."
+      },
+      {
+        "heading": "Hai sự kiện nối tiếp và lời đồng tình",
+        "body": "No sooner had we sat down than the phone rang và Hardly had we sat down when the phone rang cùng nhấn hai việc diễn ra sát nhau. Giữ đúng cặp no sooner…than và hardly…when. Trong hội thoại, So do I đồng tình với câu khẳng định dùng động từ thường; Neither do I đồng tình với phủ định."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Never before ___ such a quiet city.",
+        "answer": "had we seen",
+        "distractor": "we had seen",
+        "why": "Never before đứng đầu yêu cầu đảo trợ động từ had."
+      },
+      {
+        "prompt": "___ I known the address, I would have visited.",
+        "answer": "Had",
+        "distractor": "Did",
+        "why": "Had I known tương đương If I had known."
+      },
+      {
+        "prompt": "No sooner had we arrived ___ it started to snow.",
+        "answer": "than",
+        "distractor": "when",
+        "why": "No sooner đi với than."
+      },
+      {
+        "prompt": "Hardly had I sat down ___ the bell rang.",
+        "answer": "when",
+        "distractor": "than",
+        "why": "Hardly…when diễn tả hai việc nối tiếp rất nhanh."
+      },
+      {
+        "prompt": "“I don’t drive.” — “Neither ___ I.”",
+        "answer": "do",
+        "distractor": "am",
+        "why": "Lời đồng tình dùng do theo động từ thường drive."
+      },
+      {
+        "prompt": "Only after lunch ___ the results.",
+        "answer": "did we receive",
+        "distractor": "we did receive",
+        "why": "Only after lunch được đưa lên đầu để nhấn mạnh; đảo did ở mệnh đề chính."
+      },
+      {
+        "prompt": "Only Mai ___ the answer yesterday.",
+        "answer": "knew",
+        "distractor": "did she know",
+        "why": "Only bổ nghĩa cho chủ ngữ Mai nên không đảo."
+      },
+      {
+        "prompt": "Seldom ___ such a peaceful beach in summer.",
+        "answer": "do we find",
+        "distractor": "we find",
+        "why": "Khi seldom đứng đầu, thêm do trước chủ ngữ với động từ thường ở hiện tại đơn."
+      },
+      {
+        "prompt": "Not until the lights came on ___ the missing key.",
+        "answer": "did I see",
+        "distractor": "I saw",
+        "why": "Giữ nguyên trật tự trong mệnh đề until, đảo ở mệnh đề chính."
+      },
+      {
+        "prompt": "“I’m ready.” — “So ___ I.”",
+        "answer": "am",
+        "distractor": "do",
+        "why": "Lời đồng tình dùng cùng động từ be với câu trước: So am I."
+      }
+    ],
+    "lessons": []
+  },
+  {
+    "id": "chapter-22",
+    "number": 22,
+    "title": "Mệnh đề quan hệ",
+    "english": "Relative clauses",
+    "sections": [
+      {
+        "heading": "Xác định đối tượng hay thêm nhận xét",
+        "body": "The students who passed can leave chỉ nhóm đã đỗ. My sister, who lives in Hue, is visiting thêm nhận xét về người đã xác định. Mệnh đề bổ sung được ngăn bằng dấu phẩy và không dùng that thay who/which."
+      },
+      {
+        "heading": "Vai trò của đại từ",
+        "body": "Who chỉ người, which chỉ vật, whose chỉ sở hữu. Trong The writer whose book won is here, whose book là chủ ngữ của won. Chỉ có thể bỏ đại từ làm tân ngữ trong mệnh đề xác định: the book I bought."
+      },
+      {
+        "heading": "Rút gọn có điều kiện",
+        "body": "People waiting outside tương ứng với people who are waiting outside. The forms signed yesterday tương ứng với the forms that were signed yesterday. Dạng -ing mang nghĩa chủ động; phân từ quá khứ trong ví dụ mang nghĩa bị động."
+      },
+      {
+        "heading": "Where, when và giới từ trong mệnh đề quan hệ",
+        "body": "Where thay cho cụm chỉ nơi trong the town where I grew up. Trong the town that I visited, visit cần tân ngữ nên chọn that/which. When thay cho thời gian trong the day when we met. Sau giới từ đặt trước đại từ, dùng whom cho người hoặc which cho vật: the colleague to whom I wrote."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "My aunt, ___ teaches English, lives nearby.",
+        "answer": "who",
+        "distractor": "that",
+        "why": "Mệnh đề bổ sung sau dấu phẩy dùng who cho người."
+      },
+      {
+        "prompt": "The man ___ bike was stolen called the police.",
+        "answer": "whose",
+        "distractor": "who",
+        "why": "Whose nối người sở hữu với bike."
+      },
+      {
+        "prompt": "That is the café ___ we first met.",
+        "answer": "where",
+        "distractor": "whose",
+        "why": "Mệnh đề we first met đã đủ thành phần; where bổ sung địa điểm."
+      },
+      {
+        "prompt": "The town ___ we visited is on the coast.",
+        "answer": "which",
+        "distractor": "where",
+        "why": "Visit cần tân ngữ chỉ thị trấn; which đảm nhiệm vai trò đó."
+      },
+      {
+        "prompt": "The colleague to ___ I wrote has replied.",
+        "answer": "whom",
+        "distractor": "that",
+        "why": "Sau giới từ to đặt trước đại từ quan hệ chỉ người, dùng whom."
+      },
+      {
+        "prompt": "The letters posted yesterday have arrived. Posted rút gọn phần nào?",
+        "answer": "that were posted",
+        "distractor": "that posted themselves",
+        "why": "Thư nhận hành động gửi nên mệnh đề gốc ở bị động."
+      },
+      {
+        "prompt": "The day ___ we met was a Sunday.",
+        "answer": "when",
+        "distractor": "who",
+        "why": "When liên kết day với thời điểm hai người gặp nhau."
+      },
+      {
+        "prompt": "The jacket ___ I bought yesterday is already torn.",
+        "answer": "that",
+        "distractor": "who",
+        "why": "Jacket là vật; that làm tân ngữ của bought trong mệnh đề xác định."
+      },
+      {
+        "prompt": "Chọn câu đúng khi bỏ đại từ quan hệ làm tân ngữ.",
+        "answer": "The teacher I met was helpful.",
+        "distractor": "The teacher I met her was helpful.",
+        "why": "I met đã có teacher làm đối tượng qua mệnh đề quan hệ; không thêm her."
+      },
+      {
+        "prompt": "Passengers waiting at gate four should board now. Ai cần lên máy bay?",
+        "answer": "Những hành khách đang đợi ở cửa số bốn",
+        "distractor": "Tất cả nhân viên phụ trách cửa số bốn",
+        "why": "Waiting at gate four rút gọn mệnh đề who are waiting at gate four, bổ nghĩa cho passengers."
+      }
+    ],
+    "lessons": [
+      "relative"
+    ]
+  },
+  {
+    "id": "chapter-23",
+    "number": 23,
+    "title": "Thành ngữ",
+    "english": "Idioms",
+    "sections": [
+      {
+        "heading": "Hiểu nghĩa trong ngữ cảnh",
+        "body": "Khi một người nói I’m under the weather nên xin nghỉ, họ muốn nói mình không khỏe. Nghĩa của cả cụm vượt ra ngoài nghĩa đen của weather. Học cùng một tình huống đủ rõ để biết khi nào nên dùng."
+      },
+      {
+        "heading": "Hình ảnh và mức trang trọng",
+        "body": "Break the ice là làm không khí ban đầu bớt ngượng: A quick game helped break the ice. Trong thư hành chính, có thể diễn đạt trực tiếp bằng help people feel comfortable. Thành ngữ hợp với ngữ cảnh và quan hệ giữa người nói."
+      },
+      {
+        "heading": "Phần cố định và phần có thể đổi",
+        "body": "Trong spill the beans (tiết lộ bí mật), động từ có thể chia theo thì: Leo spilled the beans. Phần the beans thường giữ nguyên. A piece of cake mô tả việc dễ với người nói, nên cân nhắc cảm xúc của người vừa gặp khó khăn."
+      },
+      {
+        "heading": "Thành ngữ về chi phí, tần suất và quyết định",
+        "body": "Cost an arm and a leg diễn tả giá rất đắt. Once in a blue moon nghĩa là rất hiếm khi. Be on the fence chỉ việc còn phân vân giữa các lựa chọn. Nghe cả ngữ cảnh: I’m on the fence about moving là chưa quyết định chuyển nhà, còn The cat is on the fence có thể mang nghĩa đen."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Before the strangers started talking, a joke helped ___.",
+        "answer": "break the ice",
+        "distractor": "spill the beans",
+        "why": "Ngữ cảnh nói về làm quen và giảm ngượng ngùng."
+      },
+      {
+        "prompt": "“Don’t spill the beans about the party.” Người nói muốn gì?",
+        "answer": "Giữ bí mật về bữa tiệc",
+        "distractor": "Chuẩn bị thêm món ăn",
+        "why": "Spill the beans trong tình huống này là tiết lộ điều đang giữ kín."
+      },
+      {
+        "prompt": "“I eat out once in a blue moon.” Người nói ăn ngoài bao lâu một lần?",
+        "answer": "Rất hiếm khi",
+        "distractor": "Mỗi tối",
+        "why": "Once in a blue moon diễn đạt tần suất rất thấp."
+      },
+      {
+        "prompt": "“This watch cost an arm and a leg.” Người nói nhận xét điều gì?",
+        "answer": "Giá rất cao",
+        "distractor": "Đồng hồ khó sửa",
+        "why": "Cụm cost an arm and a leg nhấn mạnh chi phí."
+      },
+      {
+        "prompt": "“I’m on the fence about accepting the job.” Người nói đang làm gì?",
+        "answer": "Cân nhắc và chưa quyết định",
+        "distractor": "Đã ký hợp đồng",
+        "why": "On the fence diễn tả sự lưỡng lự giữa các phương án."
+      },
+      {
+        "prompt": "“The test was a piece of cake for Linh.” Linh thấy bài thi thế nào?",
+        "answer": "Dễ",
+        "distractor": "Dài",
+        "why": "A piece of cake là việc người nói cho là dễ làm."
+      },
+      {
+        "prompt": "Chọn tình huống phù hợp với “under the weather”.",
+        "answer": "Xin nghỉ vì cảm thấy không khỏe",
+        "distractor": "Mời bạn đến ngắm mưa",
+        "why": "Under the weather là cách nói thân mật về sức khỏe."
+      },
+      {
+        "prompt": "“Dinner is on me tonight.” Người nói đang đề nghị gì?",
+        "answer": "Trả tiền bữa tối",
+        "distractor": "Nấu mọi món trong thực đơn",
+        "why": "Trong ngữ cảnh ăn ngoài, on me có nghĩa là người nói mời và chịu chi phí."
+      },
+      {
+        "prompt": "“I learned the lines by heart.” Người nói có thể làm gì?",
+        "answer": "Nhớ và đọc lại lời thoại",
+        "distractor": "Chỉ đoán được nội dung chung",
+        "why": "Learn by heart nghĩa là học thuộc."
+      },
+      {
+        "prompt": "“We finally see eye to eye on the plan.” Hai người đã làm được gì?",
+        "answer": "Đồng ý với nhau về kế hoạch",
+        "distractor": "Tình cờ gặp nhau trực tiếp",
+        "why": "See eye to eye on something diễn tả sự đồng thuận về một vấn đề."
+      }
+    ],
+    "lessons": []
+  },
+  {
+    "id": "chapter-24",
+    "number": 24,
+    "title": "Cụm từ cố định",
+    "english": "Collocations",
+    "sections": [
+      {
+        "heading": "Chọn từ thường đi với nhau",
+        "body": "Tiếng Anh thường nói make a decision, do homework và take a break. Ý nghĩa có thể đoán được nhưng động từ đi kèm cần học cùng danh từ. Khi ghi thẻ, để trống chính thành phần dễ nhầm: ___ a decision."
+      },
+      {
+        "heading": "Mẫu ngoài động từ–danh từ",
+        "body": "Heavy rain là mưa to, strong evidence là bằng chứng thuyết phục, deeply disappointed là rất thất vọng. Chọn từ theo danh từ hoặc tính từ trung tâm, vì một từ tiếng Việt như “mạnh” có thể ứng với nhiều từ khác nhau."
+      },
+      {
+        "heading": "Biến đổi cụm trong câu",
+        "body": "Meet a deadline là kịp hạn. We met the deadline yesterday chia meet thành met và dùng the khi hai bên biết hạn nào. Nếu đã trễ, đổi động từ thành miss: We missed the deadline."
+      },
+      {
+        "heading": "Ghi cụm theo chức năng giao tiếp",
+        "body": "Khi kể việc học, dùng take notes, pay attention to và make progress. Notes thường ở số nhiều trong cụm take notes; progress là danh từ không đếm được. Trong công việc, raise a concern là nêu điều lo ngại, reach an agreement là đạt thỏa thuận. Khi đổi thì, chỉ chia động từ của cụm theo ngữ cảnh."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "The team needs to ___ a decision before noon.",
+        "answer": "make",
+        "distractor": "do",
+        "why": "Make a decision là kết hợp thông dụng để nói việc đưa ra quyết định."
+      },
+      {
+        "prompt": "The match was postponed because of ___ rain.",
+        "answer": "heavy",
+        "distractor": "strong",
+        "why": "Rain thường đi với heavy để diễn tả lượng mưa lớn."
+      },
+      {
+        "prompt": "Please ___ attention to the instructions.",
+        "answer": "pay",
+        "distractor": "do",
+        "why": "Pay attention to nghĩa là chú ý tới điều gì."
+      },
+      {
+        "prompt": "We are making good ___.",
+        "answer": "progress",
+        "distractor": "progresses",
+        "why": "Trong nghĩa tiến bộ, progress không đếm được."
+      },
+      {
+        "prompt": "During the lecture I took ___. Ý là tôi ghi lại những ý chính.",
+        "answer": "notes",
+        "distractor": "notices",
+        "why": "Take notes là ghi chú; take notice of là để ý đến điều gì."
+      },
+      {
+        "prompt": "After two meetings, both sides ___ an agreement.",
+        "answer": "reached",
+        "distractor": "came",
+        "why": "Reach an agreement là đạt thỏa thuận; reach không cần giới từ."
+      },
+      {
+        "prompt": "The engineer raised a concern about the design. Người kỹ sư đã làm gì?",
+        "answer": "Nêu một điểm đáng lo",
+        "distractor": "Xác nhận mọi thứ đã xong",
+        "why": "Raise a concern là đưa ra điều cần xem xét vì có rủi ro."
+      },
+      {
+        "prompt": "Could you ___ me a favour and hold the door?",
+        "answer": "do",
+        "distractor": "make",
+        "why": "Do someone a favour là giúp ai một việc."
+      },
+      {
+        "prompt": "After a long discussion, we finally ___ a solution to the problem.",
+        "answer": "found",
+        "distractor": "did",
+        "why": "Find a solution là tìm ra giải pháp; find chia quá khứ thành found."
+      },
+      {
+        "prompt": "The speaker made a point, and the audience paid attention. Cụm nào mang nghĩa “nêu một ý”?",
+        "answer": "made a point",
+        "distractor": "paid attention",
+        "why": "Make a point trong ngữ cảnh này là đưa ra một ý; pay attention nghĩa là chú ý nghe."
+      }
+    ],
+    "lessons": []
+  },
+  {
+    "id": "chapter-25",
+    "number": 25,
+    "title": "Một số cấu trúc thông dụng",
+    "english": "Common sentence structures",
+    "sections": [
+      {
+        "heading": "Chỉ kết quả và mức độ",
+        "body": "The box was so heavy that I couldn’t lift it dùng so + tính từ + that. It was such a heavy box that… dùng such + cụm danh từ. Có thể diễn đạt giới hạn bằng too heavy to lift hoặc điều kiện đủ bằng light enough to carry."
+      },
+      {
+        "heading": "Diễn đạt thời gian và công sức",
+        "body": "It takes me twenty minutes to walk there đặt thời lượng sau người thực hiện. I spend twenty minutes walking there diễn đạt cùng ý với chủ ngữ là người. Sau spend time dùng V-ing hoặc on + danh từ."
+      },
+      {
+        "heading": "Sở thích và lời đề nghị",
+        "body": "I’d rather stay home than go out dùng nguyên mẫu sau would rather. I prefer walking to driving dùng hai dạng song song quanh to. Với lời gợi ý cùng làm, có thể dùng Why don’t we leave now?"
+      },
+      {
+        "heading": "Nhờ làm việc và gợi ý hành động",
+        "body": "Have/get something done là nhờ hoặc thu xếp để người khác làm: I had my laptop repaired. Phân biệt với I repaired my laptop khi chính người nói sửa. How about + V-ing và Why don’t we + nguyên mẫu đều đưa ra gợi ý. Với It’s time we left, dạng quá khứ left nhấn rằng hiện giờ đã đến lúc đi."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "The film was ___ interesting that I watched it twice.",
+        "answer": "so",
+        "distractor": "such",
+        "why": "Interesting là tính từ đứng trực tiếp sau so."
+      },
+      {
+        "prompt": "She spends an hour ___ every evening.",
+        "answer": "reading",
+        "distractor": "to read",
+        "why": "Sau spend + thời lượng dùng V-ing để nêu hoạt động."
+      },
+      {
+        "prompt": "I had my jacket ___ yesterday. Tôi mang áo đi giặt.",
+        "answer": "cleaned",
+        "distractor": "clean",
+        "why": "Have + vật + V3 diễn tả thu xếp để dịch vụ được thực hiện."
+      },
+      {
+        "prompt": "How about ___ the earlier train?",
+        "answer": "taking",
+        "distractor": "take",
+        "why": "How about đi với danh từ hoặc V-ing."
+      },
+      {
+        "prompt": "Why don’t we ___ the tickets online?",
+        "answer": "book",
+        "distractor": "booking",
+        "why": "Sau Why don’t we dùng động từ nguyên mẫu."
+      },
+      {
+        "prompt": "It’s time we ___ home. Ý là giờ đã đến lúc về.",
+        "answer": "went",
+        "distractor": "going",
+        "why": "It’s time + chủ ngữ + dạng quá khứ có thể nói về hành động cần làm ngay."
+      },
+      {
+        "prompt": "I’d rather walk ___ wait for a taxi.",
+        "answer": "than",
+        "distractor": "to",
+        "why": "Would rather + V + than + V so sánh hai việc người nói muốn làm."
+      },
+      {
+        "prompt": "Đổi “It takes Lan an hour to cook” sang câu bắt đầu bằng Lan mà giữ nguyên nghĩa.",
+        "answer": "Lan spends an hour cooking.",
+        "distractor": "Lan takes cooking an hour.",
+        "why": "Người + spend + thời lượng + V-ing diễn đạt thời gian người đó dành cho hoạt động."
+      },
+      {
+        "prompt": "The road was ___ narrow for two buses to pass side by side.",
+        "answer": "too",
+        "distractor": "enough",
+        "why": "Too + tính từ + for someone/something + to V diễn tả mức vượt giới hạn."
+      },
+      {
+        "prompt": "We got the air conditioner ___ before the summer. Một kỹ thuật viên thực hiện công việc.",
+        "answer": "serviced",
+        "distractor": "service",
+        "why": "Get + vật + V3 là thu xếp để người khác thực hiện dịch vụ."
+      }
+    ],
+    "lessons": [
+      "too-enough",
+      "imperative",
+      "pronouns",
+      "possessives"
+    ]
+  }
+]

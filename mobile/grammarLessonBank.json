@@ -1,0 +1,758 @@
+{
+  "be": {
+    "id": "be",
+    "title": "Động từ be",
+    "rule": "Dùng am với I, is với chủ ngữ số ít và are với you, we, they. Đưa be lên trước chủ ngữ để hỏi.",
+    "structure": "Chủ ngữ + am/is/are + danh từ, tính từ hoặc cụm chỉ nơi chốn. Thêm not ngay sau be để phủ định.",
+    "analysis": "Trong She is a barista, a barista cho biết nghề. Khi hỏi Is she a barista?, is đổi vị trí với she; phần còn lại giữ nguyên.",
+    "pitfall": "Tránh Does she is tired? Hỏi trạng thái bằng Is she tired?",
+    "example": "She is a barista. → Is she a barista?",
+    "prompt": "My friends ___ at the café.",
+    "answer": "are",
+    "distractor": "is",
+    "why": "Friends là danh từ số nhiều nên dùng are.",
+    "additional": [
+      {
+        "prompt": "___ I on the right platform?",
+        "answer": "Am",
+        "distractor": "Are",
+        "why": "I đi với am. Khi đặt câu hỏi, chuyển am lên đầu."
+      },
+      {
+        "prompt": "Chọn câu phủ định đúng.",
+        "answer": "They are not ready.",
+        "distractor": "They do not be ready.",
+        "why": "Phủ định của are là are not."
+      }
+    ]
+  },
+  "present": {
+    "id": "present",
+    "title": "Hiện tại đơn",
+    "rule": "Dùng để nói về thói quen hoặc lịch cố định. Với he, she, it, động từ thường thêm -s hoặc -es.",
+    "structure": "Với I/you/we/they, dùng động từ nguyên mẫu. Với he/she/it, thêm -s; một số đuôi như -ch, -sh dùng -es; study thành studies.",
+    "analysis": "Every day cho biết hành động lặp lại. So sánh I order với Mai orders: thời điểm giống nhau, dạng động từ đổi vì chủ ngữ.",
+    "pitfall": "Sau doesn’t, dùng nguyên mẫu: Mai doesn’t order coffee.",
+    "example": "I order tea every day. / Mai orders coffee every day.",
+    "prompt": "The shop ___ at seven every day.",
+    "answer": "opens",
+    "distractor": "open",
+    "why": "The shop là chủ ngữ số ít.",
+    "additional": [
+      {
+        "prompt": "My sister ___ English on Tuesdays.",
+        "answer": "studies",
+        "distractor": "study",
+        "why": "Chủ ngữ số ít. Study đổi y thành i rồi thêm -es."
+      },
+      {
+        "prompt": "Sửa lỗi trong “He doesn’t drives.”",
+        "answer": "He doesn’t drive.",
+        "distractor": "He don’t drive.",
+        "why": "Does đánh dấu ngôi thứ ba. Drive giữ nguyên mẫu."
+      }
+    ]
+  },
+  "questions": {
+    "id": "questions",
+    "title": "Câu hỏi với do và does",
+    "rule": "Đưa do hoặc does ra trước chủ ngữ; động từ chính giữ nguyên mẫu.",
+    "structure": "Câu hỏi có/không: Do/Does + chủ ngữ + động từ? Để hỏi thông tin, đặt từ hỏi như where hoặc when ở đầu.",
+    "analysis": "Trong Where do they live?, where là thông tin cần biết, do là trợ động từ còn live mang nghĩa chính.",
+    "pitfall": "Dùng Does she work here?; tránh Does she works here?",
+    "example": "Does she work here? / Where do they live?",
+    "prompt": "Does Minh ___ coffee?",
+    "answer": "like",
+    "distractor": "likes",
+    "why": "Does đã mang dấu hiệu ngôi thứ ba số ít.",
+    "additional": [
+      {
+        "prompt": "Where ___ your parents work?",
+        "answer": "do",
+        "distractor": "does",
+        "why": "Your parents là chủ ngữ số nhiều."
+      },
+      {
+        "prompt": "Hỏi giờ Lan bắt đầu làm việc.",
+        "answer": "When does Lan start work?",
+        "distractor": "When Lan starts work?",
+        "why": "Câu hỏi trực tiếp với động từ thường cần trợ động từ."
+      }
+    ]
+  },
+  "quantity": {
+    "id": "quantity",
+    "title": "Danh từ đếm được và không đếm được",
+    "rule": "Dùng how many với danh từ đếm được số nhiều, how much với lượng không đếm được. How much is/are…? còn dùng để hỏi giá.",
+    "structure": "Đếm từng đơn vị bằng số: one cup, two cups. Chất hoặc lượng thường cần đơn vị đo: some coffee, two cups of coffee.",
+    "analysis": "How much coffee…? hỏi lượng cà phê. How many cups…? hỏi số tách. How much is this cake? hỏi giá dù cake có thể đếm được.",
+    "pitfall": "Trong quán, two coffees có thể chỉ hai suất cà phê. Hãy xác định người nói đang đếm suất hay nói về lượng đồ uống.",
+    "example": "How much coffee is left? / How many cups do we need? / How much is this cake?",
+    "prompt": "___ are these two cakes? — Six dollars.",
+    "answer": "How much",
+    "distractor": "How many",
+    "why": "Six dollars là giá tiền. Nếu hỏi số bánh, dùng How many cakes…?",
+    "additional": [
+      {
+        "prompt": "How ___ luggage do you have?",
+        "answer": "much",
+        "distractor": "many",
+        "why": "Luggage chỉ hành lý nói chung và không đếm được."
+      },
+      {
+        "prompt": "Chọn cách gọi hai chai nước.",
+        "answer": "Two bottles of water, please.",
+        "distractor": "Two bottle of water, please.",
+        "why": "Đơn vị bottle có số nhiều là bottles."
+      }
+    ]
+  },
+  "time": {
+    "id": "time",
+    "title": "Giới từ thời gian at, on, in",
+    "rule": "Dùng at trước giờ, on trước ngày cụ thể, in trước tháng, năm hoặc buổi trong ngày.",
+    "structure": "Chọn giới từ theo mốc: at + giờ, on + thứ/ngày, in + tháng/năm. Với buổi nói chung dùng in the morning; với một buổi cụ thể dùng on Monday morning.",
+    "analysis": "At seven nêu một thời điểm; on Friday morning thu hẹp vào sáng thứ Sáu; in November chỉ cả tháng.",
+    "pitfall": "Các cụm next Monday, last year và every morning thường đứng trực tiếp sau động từ, bỏ giới từ.",
+    "example": "at seven / on Friday morning / in November",
+    "prompt": "Our meeting is ___ Monday afternoon.",
+    "answer": "on",
+    "distractor": "in",
+    "why": "Monday afternoon là một buổi của ngày cụ thể.",
+    "additional": [
+      {
+        "prompt": "The train leaves ___ noon.",
+        "answer": "at",
+        "distractor": "in",
+        "why": "Noon là một mốc giờ."
+      },
+      {
+        "prompt": "The course starts ___ September.",
+        "answer": "in",
+        "distractor": "on",
+        "why": "Dùng in trước tên tháng khi chưa nêu ngày cụ thể."
+      }
+    ]
+  },
+  "articles": {
+    "id": "articles",
+    "title": "Mạo từ a, an và the",
+    "rule": "Dùng a/an cho một đối tượng đếm được chưa xác định; dùng the khi người nghe biết đối tượng nào. Chọn a/an theo âm đầu.",
+    "structure": "Danh từ đếm được số ít thường cần từ đứng trước. Chọn a/an khi giới thiệu một đối tượng; dùng the khi ngữ cảnh đã xác định đối tượng đó.",
+    "analysis": "Trong I ordered a sandwich, người nghe mới biết về chiếc bánh. The sandwich was hot nói tiếp về chính chiếc bánh ấy.",
+    "pitfall": "Chọn theo âm đầu: an hour vì h câm, nhưng a university vì từ bắt đầu bằng âm /j/.",
+    "example": "I ordered a sandwich. The sandwich was hot.",
+    "prompt": "Can I have ___ iced tea?",
+    "answer": "an",
+    "distractor": "a",
+    "why": "Iced bắt đầu bằng nguyên âm khi phát âm.",
+    "additional": [
+      {
+        "prompt": "We waited for ___ hour.",
+        "answer": "an",
+        "distractor": "a",
+        "why": "Hour bắt đầu bằng âm nguyên âm vì h câm."
+      },
+      {
+        "prompt": "I bought a pen. ___ pen writes well.",
+        "answer": "The",
+        "distractor": "An",
+        "why": "Chiếc bút đã được xác định ở câu trước."
+      }
+    ]
+  },
+  "pronouns": {
+    "id": "pronouns",
+    "title": "Đại từ chủ ngữ và tân ngữ",
+    "rule": "I, she, they làm chủ ngữ; me, her, them đứng sau động từ hoặc giới từ.",
+    "structure": "Xác định ai làm hành động và hành động hướng tới ai. Các cặp thường gặp: I/me, he/him, she/her, we/us, they/them.",
+    "analysis": "They called us nghĩa là họ gọi cho chúng tôi. Đổi vai thành We called them thì cả hai đại từ đều đổi dạng.",
+    "pitfall": "Sau giới từ cũng dùng tân ngữ: for her, with them, between you and me.",
+    "example": "They called us. We thanked them.",
+    "prompt": "Please send ___ the menu. (tôi)",
+    "answer": "me",
+    "distractor": "I",
+    "why": "Sau send cần đại từ tân ngữ.",
+    "additional": [
+      {
+        "prompt": "The clerk spoke to ___. (chúng tôi)",
+        "answer": "us",
+        "distractor": "we",
+        "why": "Sau giới từ to cần dạng tân ngữ."
+      },
+      {
+        "prompt": "___ sent me the tickets. (họ)",
+        "answer": "They",
+        "distractor": "Them",
+        "why": "Vị trí chủ ngữ trước sent cần they."
+      }
+    ]
+  },
+  "possessives": {
+    "id": "possessives",
+    "title": "Diễn đạt sở hữu",
+    "rule": "My, your, her đứng trước danh từ. Mine, yours, hers thay cho cả cụm danh từ.",
+    "structure": "My, your, his, her, our, their đi trước danh từ. Mine, yours, his, hers, ours, theirs thay cho cả cụm chỉ vật sở hữu.",
+    "analysis": "Your cup và yours cùng có thể chỉ chiếc cốc của bạn. Trong That cup is yours, danh từ đã rõ nên yours đứng độc lập.",
+    "pitfall": "Tránh This is mine bag. Chọn This is my bag hoặc This bag is mine.",
+    "example": "This is my cup. That cup is yours.",
+    "prompt": "Is this bag ___? (của bạn)",
+    "answer": "yours",
+    "distractor": "your",
+    "why": "Sau is không có danh từ đi kèm nên dùng yours.",
+    "additional": [
+      {
+        "prompt": "We left ___ bags upstairs.",
+        "answer": "our",
+        "distractor": "ours",
+        "why": "Trước danh từ bags cần tính từ sở hữu."
+      },
+      {
+        "prompt": "That notebook belongs to her. It is ___.",
+        "answer": "hers",
+        "distractor": "her",
+        "why": "Hers thay cho cả cụm her notebook."
+      }
+    ]
+  },
+  "there": {
+    "id": "there",
+    "title": "There is và there are",
+    "rule": "Dùng there is với một vật hoặc lượng không đếm được, there are với nhiều vật.",
+    "structure": "Dùng there is/are để giới thiệu thứ hiện diện ở một nơi. Câu hỏi đảo thành Is there…? hoặc Are there…?",
+    "analysis": "Milk là lượng không đếm được nên dùng is; three bottles là ba chai riêng nên dùng are.",
+    "pitfall": "Phân biệt There is a key on the desk (giới thiệu chiếc chìa khóa) với The key is on the desk (nêu vị trí chiếc chìa khóa đã biết).",
+    "example": "There is some milk. There are three bottles.",
+    "prompt": "There ___ two seats by the window.",
+    "answer": "are",
+    "distractor": "is",
+    "why": "Two seats là số nhiều.",
+    "additional": [
+      {
+        "prompt": "There ___ two towels on the shelf.",
+        "answer": "are",
+        "distractor": "is",
+        "why": "Two towels là cụm danh từ số nhiều."
+      },
+      {
+        "prompt": "___ there any milk left?",
+        "answer": "Is",
+        "distractor": "Are",
+        "why": "Milk là danh từ không đếm được, dùng is."
+      }
+    ]
+  },
+  "continuous": {
+    "id": "continuous",
+    "title": "Hiện tại tiếp diễn",
+    "rule": "Ghép am/is/are với động từ thêm -ing để tả việc đang diễn ra.",
+    "structure": "Chia be theo chủ ngữ rồi thêm V-ing. Để phủ định, đặt not sau be. Dạng này cũng tả một thay đổi tạm thời quanh hiện tại.",
+    "analysis": "She usually walks là thói quen; today she is taking the bus mô tả cách đi lại tạm thời hôm nay.",
+    "pitfall": "Giữ đủ động từ be: The bus is coming. Những động từ chỉ trạng thái như know thường dùng hiện tại đơn.",
+    "example": "She usually walks, but today she is taking the bus.",
+    "prompt": "Look! The bus ___ now.",
+    "answer": "is coming",
+    "distractor": "comes",
+    "why": "Look và now hướng tới hành động đang diễn ra.",
+    "additional": [
+      {
+        "prompt": "Listen! Someone ___ at the door.",
+        "answer": "is knocking",
+        "distractor": "is knock",
+        "why": "Hiện tại tiếp diễn cần be và động từ thêm -ing."
+      },
+      {
+        "prompt": "Chọn câu hỏi về việc đang diễn ra.",
+        "answer": "Are they boarding now?",
+        "distractor": "Do they boarding now?",
+        "why": "Đảo are lên trước they trong câu hỏi tiếp diễn."
+      }
+    ]
+  },
+  "past": {
+    "id": "past",
+    "title": "Quá khứ đơn",
+    "rule": "Dùng động từ quá khứ cho sự việc đã kết thúc. Sau did hoặc didn’t dùng nguyên mẫu.",
+    "structure": "Khẳng định dùng V-ed hoặc dạng bất quy tắc như went, bought. Mốc yesterday, last week thường đặt sự kiện vào thời gian đã kết thúc.",
+    "analysis": "We went yesterday kể lại chuyến đi. Trong We didn’t go, did đã biểu thị quá khứ, go trở về nguyên mẫu.",
+    "pitfall": "Riêng be dùng was/were: Were you at work yesterday?",
+    "example": "We went yesterday. We didn’t go today.",
+    "prompt": "Did you ___ the tickets yesterday?",
+    "answer": "buy",
+    "distractor": "bought",
+    "why": "Did đã thể hiện thì quá khứ.",
+    "additional": [
+      {
+        "prompt": "Last night we ___ the last train.",
+        "answer": "caught",
+        "distractor": "catch",
+        "why": "Caught là quá khứ bất quy tắc của catch."
+      },
+      {
+        "prompt": "I didn’t ___ my passport yesterday.",
+        "answer": "lose",
+        "distractor": "lost",
+        "why": "Sau didn’t, lose ở nguyên mẫu."
+      }
+    ]
+  },
+  "past-cont": {
+    "id": "past-cont",
+    "title": "Quá khứ tiếp diễn",
+    "rule": "Dùng was/were + V-ing cho hành động đang diễn ra tại một thời điểm trong quá khứ.",
+    "structure": "Dùng was với I/he/she/it, were với you/we/they, sau đó thêm V-ing. Thì này mô tả bối cảnh đang diễn ra tại mốc quá khứ.",
+    "analysis": "Trong I was cooking when you called, việc nấu ăn đang diễn ra lúc cuộc gọi đến. Called nêu sự kiện xen vào.",
+    "pitfall": "Dùng They were working, tránh They was working hoặc They were work.",
+    "example": "I was cooking when you called.",
+    "prompt": "At eight last night, they ___ dinner when I arrived.",
+    "answer": "were having",
+    "distractor": "are having",
+    "why": "Mốc thời gian ở quá khứ và chủ ngữ they cần were.",
+    "additional": [
+      {
+        "prompt": "At eight yesterday, we ___ dinner when the phone rang.",
+        "answer": "were having",
+        "distractor": "was having",
+        "why": "We đi với were. Bữa ăn đang diễn ra thì điện thoại reo."
+      },
+      {
+        "prompt": "What ___ she doing when you arrived?",
+        "answer": "was",
+        "distractor": "did",
+        "why": "Câu hỏi quá khứ tiếp diễn có dạng was she doing."
+      }
+    ]
+  },
+  "future": {
+    "id": "future",
+    "title": "Kế hoạch và dự đoán với going to, will",
+    "rule": "Dùng be going to cho kế hoạch đã có. Will thường dùng cho quyết định ngay lúc nói hoặc lời đề nghị giúp.",
+    "structure": "Going to theo sau am/is/are và đứng trước nguyên mẫu. Will dùng cùng một dạng cho mọi chủ ngữ; dạng rút gọn là ’ll.",
+    "analysis": "We are going to visit Hue nêu dự định đã có. I’ll carry it là lời đề nghị bật ra khi thấy túi nặng.",
+    "pitfall": "Giữ đủ be và to: She is going to travel. Sau will dùng travel trực tiếp.",
+    "example": "We are going to visit Hue. / Your bag looks heavy. I’ll carry it.",
+    "prompt": "We are going ___ take the train.",
+    "answer": "to",
+    "distractor": "for",
+    "why": "Cấu trúc là be going to + động từ nguyên mẫu.",
+    "additional": [
+      {
+        "prompt": "I will ___ the hotel tonight.",
+        "answer": "call",
+        "distractor": "calling",
+        "why": "Sau will dùng động từ nguyên mẫu."
+      },
+      {
+        "prompt": "We ___ going to stay for two nights.",
+        "answer": "are",
+        "distractor": "is",
+        "why": "Be trong be going to phải phù hợp với we."
+      }
+    ]
+  },
+  "perfect": {
+    "id": "perfect",
+    "title": "Hiện tại hoàn thành",
+    "rule": "Dùng have/has + quá khứ phân từ để nói về trải nghiệm hoặc kết quả liên quan hiện tại.",
+    "structure": "Have đi với I/you/we/they; has đi với he/she/it. Chọn phân từ quá khứ như seen, gone hoặc written.",
+    "analysis": "I have visited Hue twice đếm trải nghiệm đến hiện tại. Thêm mốc kết thúc in 2022 thì dùng I visited Hue in 2022.",
+    "pitfall": "Phân biệt động từ quá khứ và phân từ: wrote dùng trong She wrote yesterday; written dùng sau has.",
+    "example": "I have visited Hue twice. / I visited Hue in 2022.",
+    "prompt": "She has already ___ the report.",
+    "answer": "written",
+    "distractor": "wrote",
+    "why": "Sau has cần quá khứ phân từ written.",
+    "additional": [
+      {
+        "prompt": "Have you ever ___ abroad?",
+        "answer": "been",
+        "distractor": "went",
+        "why": "Sau have cần phân từ quá khứ, ở đây là been."
+      },
+      {
+        "prompt": "She has worked here ___ 2020.",
+        "answer": "since",
+        "distractor": "for",
+        "why": "Since đi với mốc bắt đầu. For đi với khoảng thời gian."
+      }
+    ]
+  },
+  "modals": {
+    "id": "modals",
+    "title": "Động từ khuyết thiếu",
+    "rule": "Can diễn tả khả năng; should dùng để khuyên; must diễn tả sự bắt buộc. Sau chúng là động từ nguyên mẫu.",
+    "structure": "Sắp xếp theo mẫu chủ ngữ + can/should/must + động từ nguyên mẫu. Để hỏi, đưa động từ khuyết thiếu lên trước chủ ngữ.",
+    "analysis": "You should rest là lời khuyên; Visitors must show ID diễn tả quy định; Can I pay by card? hỏi khả năng thanh toán.",
+    "pitfall": "He can swim giữ nguyên can và swim. Mustn’t diễn tả điều bị cấm; don’t have to diễn tả điều không bắt buộc.",
+    "example": "You should rest. / Visitors must show ID.",
+    "prompt": "You can ___ by card.",
+    "answer": "pay",
+    "distractor": "to pay",
+    "why": "Không thêm to sau can.",
+    "additional": [
+      {
+        "prompt": "You must ___ your seat belt.",
+        "answer": "fasten",
+        "distractor": "to fasten",
+        "why": "Must đi trực tiếp với nguyên mẫu."
+      },
+      {
+        "prompt": "Biển báo cấm hút thuốc. Chọn câu cùng nghĩa.",
+        "answer": "You must not smoke here.",
+        "distractor": "You do not have to smoke here.",
+        "why": "Must not là lệnh cấm. Do not have to diễn đạt việc không bắt buộc."
+      }
+    ]
+  },
+  "imperative": {
+    "id": "imperative",
+    "title": "Câu mệnh lệnh và chỉ dẫn",
+    "rule": "Bắt đầu bằng động từ nguyên mẫu. Dùng don’t để yêu cầu ai đó tránh làm một việc.",
+    "structure": "Chủ ngữ you thường được hiểu ngầm. Có thể thêm please ở đầu hoặc cuối để lời yêu cầu mềm hơn.",
+    "analysis": "Turn left at the bank cho biết hành động rồi đến mốc địa điểm. Don’t cross here yêu cầu người nghe tránh một hành động.",
+    "pitfall": "Sau don’t dùng nguyên mẫu: Don’t open the door.",
+    "example": "Turn left at the bank. / Don’t cross here.",
+    "prompt": "___ the second turning on the right.",
+    "answer": "Take",
+    "distractor": "Taking",
+    "why": "Câu chỉ dẫn bắt đầu bằng Take.",
+    "additional": [
+      {
+        "prompt": "___ your name at the top of the page.",
+        "answer": "Write",
+        "distractor": "Writes",
+        "why": "Câu mệnh lệnh bắt đầu bằng nguyên mẫu."
+      },
+      {
+        "prompt": "Nhắc bạn đừng quên vé.",
+        "answer": "Don’t forget your ticket.",
+        "distractor": "Not forget your ticket.",
+        "why": "Mệnh lệnh phủ định dùng don’t + động từ."
+      }
+    ]
+  },
+  "place": {
+    "id": "place",
+    "title": "Giới từ vị trí và chuyển động",
+    "rule": "Dùng in cho bên trong, on cho trên bề mặt, to cho hướng tới một nơi. Across from chỉ vị trí đối diện.",
+    "structure": "Trước tiên xác định câu mô tả vị trí hay hướng di chuyển. In the room là vị trí; into the room diễn tả chuyển động từ ngoài vào trong.",
+    "analysis": "Across from the bank nghĩa là đối diện ngân hàng; across the street diễn tả băng qua đường trong Walk across the street.",
+    "pitfall": "To the station chỉ đích đến; at the station là đang ở nhà ga.",
+    "example": "The key is in my bag. / Walk to the station.",
+    "prompt": "The café is ___ the bank. (đối diện)",
+    "answer": "across from",
+    "distractor": "into",
+    "why": "Across from diễn tả vị trí giữa hai địa điểm.",
+    "additional": [
+      {
+        "prompt": "The keys are ___ the drawer. Hãy mở ngăn kéo để lấy.",
+        "answer": "in",
+        "distractor": "behind",
+        "why": "In diễn tả đồ vật nằm bên trong ngăn kéo."
+      },
+      {
+        "prompt": "The clock is hanging ___ the wall.",
+        "answer": "on",
+        "distractor": "between",
+        "why": "Dùng on cho vị trí trên bề mặt tường."
+      }
+    ]
+  },
+  "adj-adv": {
+    "id": "adj-adv",
+    "title": "Tính từ và trạng từ",
+    "rule": "Tính từ mô tả người hoặc vật; trạng từ có thể mô tả cách thực hiện hành động.",
+    "structure": "Tính từ đứng trước danh từ hoặc sau động từ nối như be, seem. Trạng từ chỉ cách thức thường bổ nghĩa cho hành động.",
+    "analysis": "Careful mô tả con người trong She is careful. Carefully cho biết cô ấy kiểm tra đơn như thế nào.",
+    "pitfall": "Một số dạng đặc biệt: a good speaker nhưng speaks well; fast có thể là tính từ hoặc trạng từ.",
+    "example": "She is careful. / She checks the order carefully.",
+    "prompt": "He speaks English ___. (rõ ràng)",
+    "answer": "clearly",
+    "distractor": "clear",
+    "why": "Cần trạng từ để mô tả cách nói.",
+    "additional": [
+      {
+        "prompt": "The receptionist explained the policy very ___.",
+        "answer": "clearly",
+        "distractor": "clarity",
+        "why": "Clearly là trạng từ bổ nghĩa cho explained. Clarity là danh từ."
+      },
+      {
+        "prompt": "The soup smells ___.",
+        "answer": "delicious",
+        "distractor": "deliciously",
+        "why": "Smell ở đây là động từ nối, theo sau là tính từ tả món súp."
+      }
+    ]
+  },
+  "comparatives": {
+    "id": "comparatives",
+    "title": "So sánh hơn và so sánh nhất",
+    "rule": "Dùng -er hoặc more khi so sánh hai đối tượng; dùng the -est hoặc the most khi chọn cực trị trong nhóm.",
+    "structure": "Tính từ ngắn thường thêm -er/-est; tính từ dài thường đi với more/most. Than giới thiệu đối tượng đem ra so sánh.",
+    "analysis": "Faster than that one so hai chuyến xe; the cheapest route chọn tuyến rẻ nhất trong nhóm tuyến đang xét.",
+    "pitfall": "Tránh more cheaper. Good có hai dạng bất quy tắc là better và best.",
+    "example": "This bus is faster than that one. / It is the cheapest route.",
+    "prompt": "This ticket is ___ than mine.",
+    "answer": "cheaper",
+    "distractor": "cheapest",
+    "why": "Than báo hiệu so sánh hơn.",
+    "additional": [
+      {
+        "prompt": "This route is ___ than the old one.",
+        "answer": "shorter",
+        "distractor": "shortest",
+        "why": "Than báo hiệu so sánh hơn giữa hai tuyến."
+      },
+      {
+        "prompt": "Of the three rooms, this one is the ___.",
+        "answer": "most comfortable",
+        "distractor": "more comfortable",
+        "why": "So sánh nhất với tính từ dài dùng the most."
+      }
+    ]
+  },
+  "frequency": {
+    "id": "frequency",
+    "title": "Trạng từ chỉ tần suất",
+    "rule": "Usually, often, always thường đứng trước động từ thường và sau be.",
+    "structure": "Always, usually, often, sometimes, never diễn tả các mức độ lặp lại. Để hỏi tần suất, dùng How often…?",
+    "analysis": "I usually walk đặt usually trước động từ chính. She is always early đặt always sau be.",
+    "pitfall": "Never đã mang nghĩa phủ định. Dùng I never drive to work.",
+    "example": "I usually walk. / She is always early.",
+    "prompt": "Chọn câu tự nhiên khi nói về thói quen.",
+    "answer": "I often cycle to work.",
+    "distractor": "I cycle often to work always.",
+    "why": "Often đứng trước động từ cycle.",
+    "additional": [
+      {
+        "prompt": "Chọn trật tự tự nhiên để nói Mai thường đúng giờ.",
+        "answer": "Mai is usually on time.",
+        "distractor": "Mai is on usually time.",
+        "why": "Usually thường đứng sau be và trước cụm on time."
+      },
+      {
+        "prompt": "Hỏi tần suất đọc sách.",
+        "answer": "How often do you read?",
+        "distractor": "How long do you read?",
+        "why": "How often hỏi tần suất. How long hỏi thời lượng."
+      }
+    ]
+  },
+  "infinitive": {
+    "id": "infinitive",
+    "title": "Động từ theo sau bởi to hoặc -ing",
+    "rule": "Want, plan thường đi với to + động từ; enjoy đi với V-ing.",
+    "structure": "Học động từ cùng mẫu đi sau: plan to go, decide to leave, enjoy reading, avoid driving. Mẫu phụ thuộc vào động từ đầu.",
+    "analysis": "I plan to study diễn đạt kế hoạch; I enjoy studying diễn đạt niềm thích thú đối với hoạt động học.",
+    "pitfall": "Tránh enjoy to read. Khi ghi từ mới, ghi cả cụm enjoy reading thay vì ghi riêng enjoy.",
+    "example": "I plan to study tonight. / I enjoy studying with friends.",
+    "prompt": "She enjoys ___ new dishes.",
+    "answer": "trying",
+    "distractor": "to try",
+    "why": "Sau enjoy dùng V-ing.",
+    "additional": [
+      {
+        "prompt": "They decided ___ early.",
+        "answer": "to leave",
+        "distractor": "leaving",
+        "why": "Decide đi với to + động từ."
+      },
+      {
+        "prompt": "We avoid ___ during rush hour.",
+        "answer": "driving",
+        "distractor": "to drive",
+        "why": "Avoid đi với động từ dạng -ing."
+      }
+    ]
+  },
+  "conjunction": {
+    "id": "conjunction",
+    "title": "Liên từ nối ý",
+    "rule": "Dùng because để nêu nguyên nhân, so để nêu kết quả, although để diễn tả sự tương phản.",
+    "structure": "Tìm quan hệ giữa hai vế trước khi chọn từ nối: nguyên nhân, kết quả hoặc nhượng bộ. Mỗi vế có thể có chủ ngữ và động từ riêng.",
+    "analysis": "It rained, so we stayed home đi từ nguyên nhân đến kết quả. We stayed home because it rained nêu kết quả trước rồi giải thích lý do.",
+    "pitfall": "Trong câu Although it rained, we went out, although đã nối hai vế; bỏ but ở đầu vế sau.",
+    "example": "It rained, so we stayed home. / We stayed home because it rained.",
+    "prompt": "We took a taxi ___ the bus was late.",
+    "answer": "because",
+    "distractor": "so",
+    "why": "Vế sau giải thích lý do đi taxi.",
+    "additional": [
+      {
+        "prompt": "The lift was broken, ___ we took the stairs.",
+        "answer": "so",
+        "distractor": "although",
+        "why": "Việc đi thang bộ là kết quả của việc thang máy hỏng."
+      },
+      {
+        "prompt": "___ the room was small, it was comfortable.",
+        "answer": "Although",
+        "distractor": "So",
+        "why": "Although mở đầu mệnh đề nhượng bộ."
+      }
+    ]
+  },
+  "condition": {
+    "id": "condition",
+    "title": "Câu điều kiện loại 0 và loại 1",
+    "rule": "Loại 0 nêu quy luật. Loại 1 thường dùng if + hiện tại đơn, will + nguyên mẫu cho kết quả có thể xảy ra.",
+    "structure": "Loại 0 thường dùng hiện tại đơn ở hai vế cho điều thường đúng. Loại 1 nêu một khả năng tương lai và hệ quả của nó.",
+    "analysis": "If it rains tomorrow đặt điều kiện. We will take a taxi là việc dự kiến xảy ra nếu điều kiện đó thành hiện thực.",
+    "pitfall": "Có thể đổi trật tự: We will take a taxi if it rains. Khi mệnh đề if đứng đầu, thường đặt dấu phẩy sau nó.",
+    "example": "If it rains tomorrow, we will take a taxi.",
+    "prompt": "If she ___ early, we will have coffee.",
+    "answer": "arrives",
+    "distractor": "will arrive",
+    "why": "Mệnh đề if của câu điều kiện loại 1 dùng hiện tại đơn.",
+    "additional": [
+      {
+        "prompt": "If you heat ice enough, it ___.",
+        "answer": "melts",
+        "distractor": "melting",
+        "why": "Quy luật chung dùng hiện tại đơn ở cả hai vế."
+      },
+      {
+        "prompt": "If the shop is open tonight, I ___ some milk.",
+        "answer": "will buy",
+        "distractor": "will bought",
+        "why": "Kết quả có thể xảy ra trong tương lai dùng will + nguyên mẫu."
+      }
+    ]
+  },
+  "passive": {
+    "id": "passive",
+    "title": "Câu bị động",
+    "rule": "Dùng be + quá khứ phân từ để nhấn mạnh đối tượng nhận hành động. Chia be theo thời gian.",
+    "structure": "Đưa đối tượng nhận hành động lên làm chủ ngữ, chia be theo thì và số rồi thêm phân từ quá khứ. Có thể thêm by + người thực hiện nếu cần.",
+    "analysis": "The package was delivered dùng was vì sự việc đã qua. The rooms are cleaned every day mô tả công việc định kỳ.",
+    "pitfall": "Phân biệt The staff clean the rooms và The rooms are cleaned. Câu bị động cần cả be lẫn phân từ.",
+    "example": "They delivered the package. → The package was delivered.",
+    "prompt": "The rooms are ___ every morning.",
+    "answer": "cleaned",
+    "distractor": "clean",
+    "why": "Rooms nhận hành động; sau are cần quá khứ phân từ.",
+    "additional": [
+      {
+        "prompt": "The keys ___ found yesterday.",
+        "answer": "were",
+        "distractor": "was",
+        "why": "Chủ ngữ keys số nhiều và yesterday chỉ quá khứ."
+      },
+      {
+        "prompt": "Đổi “They make these bags here” sang bị động.",
+        "answer": "These bags are made here.",
+        "distractor": "These bags are make here.",
+        "why": "Sau are dùng phân từ quá khứ made."
+      }
+    ]
+  },
+  "relative": {
+    "id": "relative",
+    "title": "Mệnh đề quan hệ",
+    "rule": "Who thay cho người; which thay cho vật. Mệnh đề đứng sau danh từ cần mô tả.",
+    "structure": "Đặt mệnh đề mô tả ngay sau danh từ. Trong mệnh đề xác định, that cũng có thể thay cho who hoặc which.",
+    "analysis": "Trong The woman who helped me works here, who helped me cho biết người phụ nữ nào. Works là động từ chính của cả câu.",
+    "pitfall": "Khi who làm chủ ngữ, dùng who helped me; tránh lặp chủ ngữ thành who she helped me.",
+    "example": "The woman who helped me works here.",
+    "prompt": "The bus ___ stops here goes to the airport.",
+    "answer": "which",
+    "distractor": "who",
+    "why": "Danh từ được mô tả là bus.",
+    "additional": [
+      {
+        "prompt": "The teacher ___ helped us is upstairs.",
+        "answer": "who",
+        "distractor": "which",
+        "why": "Teacher là người. Who làm chủ ngữ của helped."
+      },
+      {
+        "prompt": "Chọn câu mô tả chiếc vé bị mất.",
+        "answer": "This is the ticket that I lost.",
+        "distractor": "This is the ticket that I lost it.",
+        "why": "That đã thay cho tân ngữ của lost, nên bỏ it."
+      }
+    ]
+  },
+  "indirect": {
+    "id": "indirect",
+    "title": "Hỏi thông tin một cách lịch sự",
+    "rule": "Dùng Could you tell me…? để mở đầu lời hỏi người lạ hoặc nhân viên.",
+    "structure": "Could you tell me + từ hỏi + chủ ngữ + động từ? Với câu hỏi có/không, dùng if hoặc whether.",
+    "example": "Where is the gate? → Could you tell me where the gate is?",
+    "analysis": "Phần mở đầu đã mang dạng câu hỏi. Trong phần sau, the gate đứng trước is như trong câu kể.",
+    "pitfall": "Giữ động từ chính. Where does the bus stop? trở thành where the bus stops.",
+    "prompt": "Could you tell me ___?",
+    "answer": "where the shop is",
+    "distractor": "where is the shop",
+    "why": "Trong câu hỏi gián tiếp, chủ ngữ the shop đứng trước is.",
+    "additional": [
+      {
+        "prompt": "Do you know ___?",
+        "answer": "when the train leaves",
+        "distractor": "when does the train leave",
+        "why": "Trong mệnh đề sau know, dùng trật tự chủ ngữ rồi động từ."
+      },
+      {
+        "prompt": "Hỏi lịch sự xem phòng đã sẵn sàng chưa.",
+        "answer": "Could you tell me if the room is ready?",
+        "distractor": "Could you tell me if is the room ready?",
+        "why": "If mở đầu câu hỏi gián tiếp có/không."
+      }
+    ]
+  },
+  "too-enough": {
+    "id": "too-enough",
+    "title": "Diễn tả mức độ với too và enough",
+    "rule": "Too nói một mức vượt quá giới hạn. Enough nói đã đạt mức cần thiết để làm việc gì.",
+    "structure": "Too + tính từ + to + động từ. Tính từ + enough + to + động từ. Với danh từ, đặt enough ở trước.",
+    "example": "The bag is too heavy to lift. / This shelf is low enough to reach.",
+    "analysis": "Too heavy giải thích vì sao không nhấc được túi. Low enough cho biết kệ đủ thấp để với tới.",
+    "pitfall": "Nói enough time nhưng nói warm enough. Vị trí của enough thay đổi theo loại từ.",
+    "prompt": "The suitcase is ___ to carry. Tôi có thể tự xách được.",
+    "answer": "light enough",
+    "distractor": "enough light",
+    "why": "Enough đứng sau tính từ light.",
+    "additional": [
+      {
+        "prompt": "We have ___ time to catch the bus.",
+        "answer": "enough",
+        "distractor": "too",
+        "why": "Enough đứng trước danh từ time. Nếu diễn tả quá nhiều thời gian, dùng too much time."
+      },
+      {
+        "prompt": "The soup is ___ hot to eat. Tôi phải đợi nó nguội.",
+        "answer": "too",
+        "distractor": "enough",
+        "why": "Nhiệt độ vượt quá mức ăn được nên dùng too hot."
+      }
+    ]
+  },
+  "used-to": {
+    "id": "used-to",
+    "title": "Thói quen trong quá khứ với used to",
+    "rule": "Dùng used to để nói về thói quen hoặc trạng thái trong quá khứ đã thay đổi.",
+    "structure": "Chủ ngữ + used to + nguyên mẫu. Trong câu hỏi dùng Did + chủ ngữ + use to + nguyên mẫu?",
+    "example": "I used to walk to school. Now I take the bus.",
+    "analysis": "Walk diễn tả việc đi bộ nhiều lần trong quá khứ. Câu sau cho biết hiện tại người nói đi xe buýt.",
+    "pitfall": "Phân biệt used to work (từng làm) với be used to working (quen với việc làm).",
+    "prompt": "We used to ___ near the station.",
+    "answer": "live",
+    "distractor": "living",
+    "why": "Sau used to chỉ thói quen cũ, dùng nguyên mẫu live.",
+    "additional": [
+      {
+        "prompt": "Did you ___ play football after school?",
+        "answer": "use to",
+        "distractor": "used to",
+        "why": "Trong câu hỏi, did đã mang dấu hiệu quá khứ."
+      },
+      {
+        "prompt": "Chọn câu nói về một thói quen cũ nay đã thay đổi.",
+        "answer": "I used to work nights.",
+        "distractor": "I am used to working nights.",
+        "why": "Used to work nói về quá khứ. Am used to working diễn tả hiện tại đã quen."
+      }
+    ]
+  }
+}

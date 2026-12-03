@@ -1,0 +1,734 @@
+[
+  {
+    "title": "Làm việc tại văn phòng",
+    "icon": "🏢",
+    "lessons": [
+      {
+        "title": "Đón khách và hướng dẫn đến phòng họp",
+        "questions": [
+          {
+            "prompt": "Biển ghi “Visitors, please sign in at reception.” Khách cần làm gì đầu tiên?",
+            "answer": "Ghi danh ở quầy lễ tân",
+            "options": [
+              "Đến thẳng bàn làm việc",
+              "Ghi danh ở quầy lễ tân",
+              "Gọi bảo vệ khi ra về"
+            ]
+          },
+          {
+            "prompt": "Một vị khách nói “I’m here to see Ms Tran.” Bạn cần biết họ đã hẹn chưa. Hãy hỏi.",
+            "answer": "Do you have an appointment?",
+            "options": [
+              "Did you enjoy your visit?",
+              "Would you like me to book a taxi?",
+              "Do you have an appointment?"
+            ]
+          },
+          {
+            "prompt": "Chọn cách chỉ phòng họp đối diện thang máy.",
+            "answer": "The meeting room is opposite the lift.",
+            "options": [
+              "The meeting room is opposite the lift.",
+              "The meeting room is inside the lift.",
+              "The meeting room is above the lift."
+            ]
+          },
+          {
+            "prompt": "Lễ tân nói “Please wear this badge throughout your visit.” Khách cần đeo thẻ bao lâu?",
+            "answer": "Trong suốt thời gian ở đây",
+            "options": [
+              "Chỉ khi bước vào thang máy",
+              "Đến khi ghi tên xong",
+              "Trong suốt thời gian ở đây"
+            ]
+          },
+          {
+            "prompt": "“The person you’re meeting will be with you shortly.” Khách nên hiểu thế nào?",
+            "answer": "Người họ hẹn sẽ sớm ra gặp",
+            "options": [
+              "Cuộc hẹn đã bị rút ngắn",
+              "Người họ hẹn sẽ sớm ra gặp",
+              "Khách phải tự tìm người hẹn"
+            ]
+          },
+          {
+            "prompt": "Bạn muốn tự mình đưa khách đến phòng họp. Chọn lời đề nghị phù hợp.",
+            "answer": "Let me show you to the meeting room.",
+            "options": [
+              "Let me show you to the meeting room.",
+              "Please show me where you work.",
+              "Could you leave the room now?"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Mượn thiết bị và báo sự cố",
+        "questions": [
+          {
+            "prompt": "“The projector won’t turn on.” Tình trạng của máy chiếu là gì?",
+            "answer": "Không bật được máy",
+            "options": [
+              "Không bật được máy",
+              "Không tắt được máy",
+              "Hình chiếu bị ngược"
+            ]
+          },
+          {
+            "prompt": "Bạn cần mượn dây cáp đến giờ trưa. Hãy hỏi đồng nghiệp.",
+            "answer": "Could I borrow this cable until noon?",
+            "options": [
+              "Could I lend you my cable at noon?",
+              "Could you return my cable before noon?",
+              "Could I borrow this cable until noon?"
+            ]
+          },
+          {
+            "prompt": "Tin nhắn ghi “Use the spare keyboard in the top drawer.” Bàn phím dự phòng ở đâu?",
+            "answer": "Ngăn kéo trên cùng",
+            "options": [
+              "Kệ trên màn hình",
+              "Ngăn kéo trên cùng",
+              "Tủ cạnh máy in"
+            ]
+          },
+          {
+            "prompt": "Điền vào phiếu hỗ trợ: “The screen goes blank whenever I ___ the charger.”",
+            "answer": "unplug",
+            "options": [
+              "unplugs",
+              "unplug",
+              "unplugging"
+            ]
+          },
+          {
+            "prompt": "Kỹ thuật viên hỏi “Does this happen every time or just occasionally?” Họ muốn biết gì?",
+            "answer": "Tần suất xảy ra lỗi",
+            "options": [
+              "Chi phí thay màn hình",
+              "Tên người mua thiết bị",
+              "Tần suất xảy ra lỗi"
+            ]
+          },
+          {
+            "prompt": "Bạn vừa kiểm tra lại máy quét và nó hoạt động. Phản hồi nào giúp kỹ thuật viên đóng phiếu?",
+            "answer": "I’ve tested the scanner and it’s working now.",
+            "options": [
+              "I’ve tested the scanner and it’s working now.",
+              "I’ll test the scanner when I get a chance.",
+              "Can you tell me where the scanner is?"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Đăng ký và đổi ca trực",
+        "questions": [
+          {
+            "prompt": "Bảng trực ghi “Minh covers reception from 1 p.m. to 3 p.m.” Minh phụ trách việc gì?",
+            "answer": "Trực lễ tân trong hai tiếng",
+            "options": [
+              "Đóng cửa lễ tân lúc một giờ",
+              "Đào tạo nhân viên mới cả chiều",
+              "Trực lễ tân trong hai tiếng"
+            ]
+          },
+          {
+            "prompt": "Bạn muốn đổi ca sáng thứ Sáu lấy ca chiều của Hoa. Chọn lời đề nghị.",
+            "answer": "Could we swap shifts on Friday?",
+            "options": [
+              "Could we work the same shift on Friday?",
+              "Could we swap shifts on Friday?",
+              "Could you cancel both shifts on Friday?"
+            ]
+          },
+          {
+            "prompt": "“Please find someone to cover your shift.” Trưởng nhóm muốn bạn làm gì?",
+            "answer": "Tìm người trực thay",
+            "options": [
+              "Tìm người trực thay",
+              "Đến làm thêm sau ca trực",
+              "Thay đổi giờ làm của cả nhóm"
+            ]
+          },
+          {
+            "prompt": "“Can you take over at four?” Bạn đồng ý tiếp nhận công việc. Chọn lời đáp.",
+            "answer": "Yes, I’ll take over at four.",
+            "options": [
+              "Yes, I’ll take over at four.",
+              "Yes, I took yesterday off.",
+              "Yes, I’ll finish before four and leave."
+            ]
+          },
+          {
+            "prompt": "Lịch trực ghi “No changes after Wednesday.” Hạn cuối để yêu cầu đổi lịch là khi nào?",
+            "answer": "Thứ Tư",
+            "options": [
+              "Thứ Năm",
+              "Thứ Sáu",
+              "Thứ Tư"
+            ]
+          },
+          {
+            "prompt": "Lan viết “Thanks for covering for me yesterday.” Đồng nghiệp đã giúp Lan thế nào?",
+            "answer": "Đảm nhận ca trực thay Lan",
+            "options": [
+              "Lên lịch nghỉ cho cả nhóm",
+              "Đảm nhận ca trực thay Lan",
+              "Phê duyệt phụ cấp trực"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Phối hợp và bàn giao công việc",
+    "icon": "🤝",
+    "lessons": [
+      {
+        "title": "Làm rõ yêu cầu trước khi bắt đầu",
+        "questions": [
+          {
+            "prompt": "Quản lý yêu cầu “a brief summary”. Bạn cần xác nhận độ dài mong muốn. Hỏi thế nào?",
+            "answer": "Would one paragraph be enough?",
+            "options": [
+              "Who approved the travel budget?",
+              "Would one paragraph be enough?",
+              "Where did you save the receipts?"
+            ]
+          },
+          {
+            "prompt": "“Please use figures from the last quarter only.” Nguồn số liệu phù hợp là gì?",
+            "answer": "Chỉ số liệu của quý vừa qua",
+            "options": [
+              "Tổng số liệu từ đầu năm",
+              "Dự báo của quý tiếp theo",
+              "Chỉ số liệu của quý vừa qua"
+            ]
+          },
+          {
+            "prompt": "Chọn câu xác nhận bạn đã hiểu đúng phạm vi.",
+            "answer": "Just to confirm, you only need the sales figures, right?",
+            "options": [
+              "Just to confirm, you only need the sales figures, right?",
+              "Just to confirm, I have already paid the invoice.",
+              "Just to confirm, what is your extension number?"
+            ]
+          },
+          {
+            "prompt": "“By ‘users’, do you mean active accounts?” Người hỏi đang làm rõ điều gì?",
+            "answer": "Định nghĩa thuật ngữ",
+            "options": [
+              "Thời hạn hoàn thành",
+              "Số trang tối đa",
+              "Định nghĩa thuật ngữ"
+            ]
+          },
+          {
+            "prompt": "Trong lời dặn “Send a draft rather than a final version”, quản lý cần nhận gì?",
+            "answer": "Bản để góp ý trước khi hoàn tất",
+            "options": [
+              "Tài liệu chính thức đã ký",
+              "Bản để góp ý trước khi hoàn tất",
+              "Cả bản chính và bản sao công chứng"
+            ]
+          },
+          {
+            "prompt": "Thiếu một ví dụ để hiểu định dạng báo cáo. Chọn câu hỏi sát nhu cầu nhất.",
+            "answer": "Could you share a sample report for reference?",
+            "options": [
+              "Could you share a sample report for reference?",
+              "Could you submit my final report for me?",
+              "Could you remove the report from the folder?"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Bàn giao đầu việc còn dang dở",
+        "questions": [
+          {
+            "prompt": "Ghi chú “The slides are ready; the charts still need labels.” Việc nào còn lại?",
+            "answer": "Thêm nhãn vào biểu đồ",
+            "options": [
+              "Thêm nhãn vào biểu đồ",
+              "Soạn lại toàn bộ trang chiếu",
+              "Xóa các biểu đồ"
+            ]
+          },
+          {
+            "prompt": "Bạn đã giao phần kiểm tra cho Huy. Điền từ: “Huy is responsible ___ checking the totals.”",
+            "answer": "for",
+            "options": [
+              "at",
+              "from",
+              "for"
+            ]
+          },
+          {
+            "prompt": "Bàn giao: “If the file fails to upload, contact IT before trying again.” Nếu tải lên lỗi, bước tiếp theo là gì?",
+            "answer": "Liên hệ IT trước khi thử lại",
+            "options": [
+              "Tải lại ngay cho tới khi được",
+              "Liên hệ IT trước khi thử lại",
+              "Gửi tệp vào thùng rác"
+            ]
+          },
+          {
+            "prompt": "“The latest copy is in Shared/April. The desktop copy is outdated.” Nên dùng bản nào để tiếp tục chỉnh sửa?",
+            "answer": "Bản trong Shared/April",
+            "options": [
+              "Bản trên màn hình nền",
+              "Bản trong Shared/April",
+              "Cả hai bản có cùng nội dung"
+            ]
+          },
+          {
+            "prompt": "Chọn câu hỏi xác định ai sẽ ký duyệt sau khi bạn bàn giao.",
+            "answer": "Who will sign off on the revised file?",
+            "options": [
+              "Who first created the old folder?",
+              "Who changed the font last year?",
+              "Who will sign off on the revised file?"
+            ]
+          },
+          {
+            "prompt": "Bạn muốn người nhận báo lại khi đã tiếp nhận công việc. Chọn câu phù hợp.",
+            "answer": "Please let me know once you’ve taken over.",
+            "options": [
+              "Please let me know once you’ve taken over.",
+              "Please let me know why I took a break.",
+              "Please let me know where the old printer was."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Kiểm tra phiên bản và góp ý tài liệu",
+        "questions": [
+          {
+            "prompt": "Hai tệp được ghi “proposal_v2_draft” và “proposal_v3_approved”. Bạn được yêu cầu gửi bản đã duyệt. Chọn tệp nào?",
+            "answer": "proposal_v3_approved",
+            "options": [
+              "proposal_v2_draft",
+              "Phải gửi cả hai vì đều là proposal",
+              "proposal_v3_approved"
+            ]
+          },
+          {
+            "prompt": "“Leave comments in the margin.” Nhóm mong bạn góp ý bằng cách nào?",
+            "answer": "Ghi nhận xét bên lề",
+            "options": [
+              "Thay trực tiếp toàn bộ nội dung",
+              "Ghi nhận xét bên lề",
+              "Xóa những đoạn chưa đồng ý"
+            ]
+          },
+          {
+            "prompt": "Bạn phát hiện con số ở bảng 2 không khớp phần tóm tắt. Câu nào nêu vấn đề cụ thể?",
+            "answer": "The total in Table 2 differs from the figure in the summary.",
+            "options": [
+              "The total in Table 2 differs from the figure in the summary.",
+              "There are several pages in this document.",
+              "The summary appears before Table 2."
+            ]
+          },
+          {
+            "prompt": "“Please keep track changes on.” Mục đích của yêu cầu là gì?",
+            "answer": "Để nhóm thấy những chỉnh sửa đã thực hiện",
+            "options": [
+              "Để nhóm thấy những chỉnh sửa đã thực hiện",
+              "Để mọi người mất quyền chỉnh sửa",
+              "Để tự động ký duyệt bản cuối"
+            ]
+          },
+          {
+            "prompt": "Chọn lời phản hồi xác nhận đã xử lý góp ý ở đoạn mở đầu.",
+            "answer": "I’ve shortened the introduction as you suggested.",
+            "options": [
+              "Could you shorten the introduction when you have time?",
+              "I haven’t read the introduction yet.",
+              "I’ve shortened the introduction as you suggested."
+            ]
+          },
+          {
+            "prompt": "Phiên bản hiện hành ghi “effective from 1 July”. Hướng dẫn mới bắt đầu áp dụng khi nào?",
+            "answer": "Từ ngày 1 tháng 7",
+            "options": [
+              "Hết hiệu lực vào ngày 1 tháng 7",
+              "Từ ngày 1 tháng 7",
+              "Chỉ áp dụng trong ngày 1 tháng 7"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Trao đổi với đối tác",
+    "icon": "📋",
+    "lessons": [
+      {
+        "title": "Đối chiếu báo giá và điều kiện mua",
+        "questions": [
+          {
+            "prompt": "Báo giá ghi “Valid for 14 days from issue.” Điều gì được giới hạn trong 14 ngày?",
+            "answer": "Thời gian hiệu lực của báo giá",
+            "options": [
+              "Thời gian bảo hành sản phẩm",
+              "Thời gian hiệu lực của báo giá",
+              "Thời lượng mỗi lần giao hàng"
+            ]
+          },
+          {
+            "prompt": "“Unit price excludes VAT.” Giá ghi trên mỗi đơn vị thế nào?",
+            "answer": "Chưa gồm thuế VAT",
+            "options": [
+              "Đã gồm thuế VAT",
+              "Chính là khoản thuế VAT",
+              "Chưa gồm thuế VAT"
+            ]
+          },
+          {
+            "prompt": "Bạn muốn biết có giảm giá khi mua 100 chiếc. Câu nào rõ nhất?",
+            "answer": "Is there a discount for an order of 100 units?",
+            "options": [
+              "Is there a discount for an order of 100 units?",
+              "Can you send 100 copies of the receipt?",
+              "Can we pay the discount in 100 days?"
+            ]
+          },
+          {
+            "prompt": "Nhà cung cấp viết “Payment is due on delivery.” Bạn phải thanh toán lúc nào?",
+            "answer": "Khi nhận hàng",
+            "options": [
+              "Khi hết bảo hành",
+              "Ba mươi ngày sau khi nhận hàng",
+              "Khi nhận hàng"
+            ]
+          },
+          {
+            "prompt": "Hai báo giá như nhau về giá hàng; A ghi “Shipping included”, B ghi “Shipping billed separately”. Nếu B tính thêm phí giao, nhận định nào đúng?",
+            "answer": "Tổng chi phí của B cao hơn",
+            "options": [
+              "A và B chắc chắn cùng tổng chi phí",
+              "Tổng chi phí của B cao hơn",
+              "A thu thêm phí giao"
+            ]
+          },
+          {
+            "prompt": "Bạn chưa sẵn sàng đặt hàng vì thiếu phí lắp đặt. Hãy yêu cầu làm rõ.",
+            "answer": "Could you confirm whether installation is included in the quote?",
+            "options": [
+              "Could you confirm whether installation is included in the quote?",
+              "Please proceed with installation immediately.",
+              "We have already approved all the charges."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Thông báo thay đổi và xử lý yêu cầu bổ sung",
+        "questions": [
+          {
+            "prompt": "“The venue has changed, but the start time remains the same.” Bạn cần cập nhật gì cho khách?",
+            "answer": "Địa điểm",
+            "options": [
+              "Địa điểm",
+              "Giờ bắt đầu",
+              "Cả địa điểm lẫn giờ bắt đầu"
+            ]
+          },
+          {
+            "prompt": "Khách muốn thêm bản tiếng Anh sau khi đã thống nhất phạm vi. Chọn câu xin thời gian đánh giá.",
+            "answer": "Let me check how the extra version would affect the schedule.",
+            "options": [
+              "The extra version was delivered last month.",
+              "We will cancel the original version today.",
+              "Let me check how the extra version would affect the schedule."
+            ]
+          },
+          {
+            "prompt": "Hợp đồng ghi “Changes require written approval.” Nhóm phải làm gì trước khi áp dụng thay đổi?",
+            "answer": "Xin chấp thuận bằng văn bản",
+            "options": [
+              "Gọi điện rồi tự triển khai",
+              "Xin chấp thuận bằng văn bản",
+              "Chỉ cập nhật hóa đơn"
+            ]
+          },
+          {
+            "prompt": "Điền từ: “We can add the training session, provided ___ the trainer is available.”",
+            "answer": "that",
+            "options": [
+              "than",
+              "that",
+              "which"
+            ]
+          },
+          {
+            "prompt": "Đối tác viết “We can accept the new date on condition that delivery is free.” Họ đồng ý ngày mới với điều kiện nào?",
+            "answer": "Miễn phí giao hàng",
+            "options": [
+              "Được giảm số lượng hàng",
+              "Trả đủ phí giao trước",
+              "Miễn phí giao hàng"
+            ]
+          },
+          {
+            "prompt": "Chọn cách ghi nhận quyết định giữ nguyên phạm vi đã thống nhất.",
+            "answer": "We’ll keep the original scope and revisit the extra request next month.",
+            "options": [
+              "We’ll keep the original scope and revisit the extra request next month.",
+              "We’ve added every new request to this week’s delivery.",
+              "The scope has never been discussed."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Giải quyết sai lệch và xác nhận biện pháp",
+        "questions": [
+          {
+            "prompt": "Phiếu giao ghi 30 chiếc, thực nhận 27. Câu nào mô tả đúng sai lệch?",
+            "answer": "We received three fewer units than listed.",
+            "options": [
+              "We received three extra units.",
+              "Thirty units are missing.",
+              "We received three fewer units than listed."
+            ]
+          },
+          {
+            "prompt": "Nhà cung cấp hỏi “Could you send a photo of the damaged packaging?” Họ cần gì?",
+            "answer": "Ảnh bao bì bị hư hại",
+            "options": [
+              "Bản sao thẻ thanh toán",
+              "Ảnh bao bì bị hư hại",
+              "Hình ảnh kho sau khi dọn dẹp"
+            ]
+          },
+          {
+            "prompt": "Bạn thừa nhận việc gửi nhầm mẫu nhưng chưa biết nguyên nhân. Nên viết gì?",
+            "answer": "We sent the wrong sample and are checking what happened.",
+            "options": [
+              "We sent the wrong sample and are checking what happened.",
+              "The courier definitely caused the mix-up.",
+              "You must have ordered the wrong sample."
+            ]
+          },
+          {
+            "prompt": "“We can issue a credit note or send replacements.” Đối tác đang đưa ra điều gì?",
+            "answer": "Hai phương án xử lý",
+            "options": [
+              "Hai phương án xử lý",
+              "Hai khoản phí bắt buộc",
+              "Hai bước bắt buộc thực hiện liên tiếp"
+            ]
+          },
+          {
+            "prompt": "Khách muốn nhận hàng thay thế, không cần chứng từ ghi có. Chọn lời xác nhận.",
+            "answer": "Please send replacements for the missing units.",
+            "options": [
+              "Please issue a credit note instead of replacements.",
+              "Please hold the replacements until further notice.",
+              "Please send replacements for the missing units."
+            ]
+          },
+          {
+            "prompt": "“Once the replacements arrive, we’ll close the case.” Điều kiện để đóng vụ việc là gì?",
+            "answer": "Hàng thay thế đã đến",
+            "options": [
+              "Hóa đơn đầu tiên đã in",
+              "Hàng thay thế đã đến",
+              "Kho xác nhận nhận được khiếu nại"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Ra quyết định và thống nhất hành động",
+    "icon": "📊",
+    "lessons": [
+      {
+        "title": "So sánh phương án theo tiêu chí",
+        "questions": [
+          {
+            "prompt": "Option A costs less upfront; Option B costs less to maintain. Nếu chỉ xét chi phí mua ban đầu, nên chọn gì?",
+            "answer": "Option A",
+            "options": [
+              "Option B",
+              "Option A",
+              "Hai phương án có cùng giá mua"
+            ]
+          },
+          {
+            "prompt": "Quản lý nói “Reliability matters more than speed for this job.” Tiêu chí nào được ưu tiên?",
+            "answer": "Độ tin cậy",
+            "options": [
+              "Tốc độ",
+              "Kích thước",
+              "Độ tin cậy"
+            ]
+          },
+          {
+            "prompt": "Điền từ: “This solution is twice as expensive ___ the current one.”",
+            "answer": "as",
+            "options": [
+              "as",
+              "than",
+              "that"
+            ]
+          },
+          {
+            "prompt": "“Option C meets all the requirements except offline access.” Option C thiếu khả năng nào?",
+            "answer": "Truy cập khi không có mạng",
+            "options": [
+              "Đăng nhập trực tuyến",
+              "Lưu các thông số kỹ thuật",
+              "Truy cập khi không có mạng"
+            ]
+          },
+          {
+            "prompt": "Câu nào thừa nhận sự đánh đổi khi chọn phương án rẻ hơn?",
+            "answer": "The lower price comes with a longer wait.",
+            "options": [
+              "This is the cheapest and fastest option in every case.",
+              "The lower price comes with a longer wait.",
+              "The waiting time was not discussed."
+            ]
+          },
+          {
+            "prompt": "Ngân sách tối đa là 900 đô, cần 10 ghế. A: 85 đô/ghế và 70 đô phí giao. B: 88 đô/ghế, miễn phí giao. Phương án nào nằm trong ngân sách?",
+            "answer": "Chỉ B",
+            "options": [
+              "Chỉ B",
+              "Chỉ A",
+              "Cả A và B"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Nêu rủi ro và đề xuất phương án dự phòng",
+        "questions": [
+          {
+            "prompt": "“If the supplier misses Friday’s shipment, assembly will start late.” Rủi ro trực tiếp là gì?",
+            "answer": "Công đoạn lắp ráp bắt đầu trễ",
+            "options": [
+              "Công đoạn lắp ráp bắt đầu trễ",
+              "Nhà cung cấp mất hợp đồng ngay",
+              "Mọi sản phẩm đều bị hỏng"
+            ]
+          },
+          {
+            "prompt": "Bạn muốn chuẩn bị trước khi biết có sự cố. Điền từ: “Keep a backup copy ___ the system goes down.”",
+            "answer": "in case",
+            "options": [
+              "even though",
+              "as soon as",
+              "in case"
+            ]
+          },
+          {
+            "prompt": "“The backup supplier needs two days’ notice.” Nếu cần hàng thứ Sáu, chậm nhất nên báo vào ngày nào, tính theo ngày lịch?",
+            "answer": "Thứ Tư",
+            "options": [
+              "Thứ Năm",
+              "Thứ Tư",
+              "Thứ Sáu"
+            ]
+          },
+          {
+            "prompt": "Đề xuất nào có cả hành động và người phụ trách?",
+            "answer": "If the test fails, Mai will restore the previous version.",
+            "options": [
+              "Something might go wrong during testing.",
+              "If the test fails, Mai will restore the previous version.",
+              "The test has several stages."
+            ]
+          },
+          {
+            "prompt": "“Low likelihood, high impact.” Người báo cáo đánh giá rủi ro thế nào?",
+            "answer": "Ít khả năng xảy ra nhưng hậu quả lớn",
+            "options": [
+              "Rất dễ xảy ra nhưng hậu quả nhỏ",
+              "Đã xảy ra và gây hư hại nhẹ",
+              "Ít khả năng xảy ra nhưng hậu quả lớn"
+            ]
+          },
+          {
+            "prompt": "Bạn muốn xin ý kiến trước khi kích hoạt phương án dự phòng. Chọn câu phù hợp.",
+            "answer": "Could you confirm whether we should switch to the backup plan?",
+            "options": [
+              "Could you confirm whether we should switch to the backup plan?",
+              "We switched to the backup plan without approval yesterday.",
+              "There was never a backup plan."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Tóm tắt quyết định và theo dõi cam kết",
+        "questions": [
+          {
+            "prompt": "Biên bản ghi “Decision deferred pending the pilot results.” Quyết định đang ở trạng thái nào?",
+            "answer": "Tạm hoãn để chờ kết quả thử nghiệm",
+            "options": [
+              "Đã thông qua vô điều kiện",
+              "Đã bác bỏ vĩnh viễn",
+              "Tạm hoãn để chờ kết quả thử nghiệm"
+            ]
+          },
+          {
+            "prompt": "“Action owner: Nam. Due: Thursday. Task: circulate the revised budget.” Nam cần làm gì?",
+            "answer": "Gửi ngân sách đã chỉnh sửa chậm nhất thứ Năm",
+            "options": [
+              "Phê duyệt ngân sách gốc vào thứ Sáu",
+              "Gửi ngân sách đã chỉnh sửa chậm nhất thứ Năm",
+              "Thu thập hóa đơn sau thứ Năm"
+            ]
+          },
+          {
+            "prompt": "Bạn phân biệt đề xuất đang xem xét với quyết định đã chốt. Câu nào ghi rõ việc còn bỏ ngỏ?",
+            "answer": "We have yet to agree on a launch date.",
+            "options": [
+              "We have yet to agree on a launch date.",
+              "The launch date has been approved.",
+              "We confirmed the launch date this morning."
+            ]
+          },
+          {
+            "prompt": "Điền dạng đúng: “If we had tested the form sooner, we could have ___ the error before launch.”",
+            "answer": "caught",
+            "options": [
+              "caught",
+              "catch",
+              "catching"
+            ]
+          },
+          {
+            "prompt": "Hai nhóm đồng ý thử công cụ mới trong hai tuần rồi đánh giá. Câu tóm tắt nào chính xác?",
+            "answer": "We’ll run a two-week trial before deciding whether to adopt the tool.",
+            "options": [
+              "We’ve agreed to adopt the tool permanently today.",
+              "We’ll postpone the trial until the review is complete.",
+              "We’ll run a two-week trial before deciding whether to adopt the tool."
+            ]
+          },
+          {
+            "prompt": "Đã quá hạn và bạn chưa nhận số liệu. Chọn lời nhắc vừa cụ thể vừa lịch sự.",
+            "answer": "Could you send the figures today or let me know when they’ll be ready?",
+            "options": [
+              "Did you receive my birthday invitation?",
+              "Could you send the figures today or let me know when they’ll be ready?",
+              "The figures must already have been sent, so there’s nothing to check."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

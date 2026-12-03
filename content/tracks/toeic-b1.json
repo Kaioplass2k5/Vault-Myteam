@@ -1,0 +1,734 @@
+[
+  {
+    "title": "Đọc thông tin tại nơi làm việc",
+    "icon": "📋",
+    "lessons": [
+      {
+        "title": "Chỉ dẫn an toàn và biển báo",
+        "questions": [
+          {
+            "prompt": "“Protective glasses must be worn beyond this line.” Trước khi bước qua vạch, bạn cần làm gì?",
+            "answer": "Đeo kính bảo hộ.",
+            "options": [
+              "Lau sạch kính cửa.",
+              "Đeo kính bảo hộ.",
+              "Để kính vào tủ."
+            ]
+          },
+          {
+            "prompt": "“Emergency exit. Keep clear at all times.” Which action follows the instruction?",
+            "answer": "Move the boxes away from the exit.",
+            "options": [
+              "Move the boxes away from the exit.",
+              "Store spare chairs in front of the exit.",
+              "Lock the exit during working hours."
+            ]
+          },
+          {
+            "prompt": "“Staff only beyond this point.” Ai được phép đi tiếp?",
+            "answer": "Nhân viên.",
+            "options": [
+              "Tất cả khách có vé.",
+              "Mọi người đang chờ.",
+              "Nhân viên."
+            ]
+          },
+          {
+            "prompt": "“Caution: wet floor near the lifts. Use the stairs by reception.” Which route is recommended?",
+            "answer": "The stairs next to reception.",
+            "options": [
+              "The corridor beside the lifts.",
+              "The lift at the end of the hall.",
+              "The stairs next to reception."
+            ]
+          },
+          {
+            "prompt": "“Visitors must sign in at the desk before entering the lab.” Trong thông báo này, “sign in” nghĩa là gì?",
+            "answer": "Ghi nhận việc mình đã đến.",
+            "options": [
+              "Đăng ký một tài khoản trực tuyến.",
+              "Ghi nhận việc mình đã đến.",
+              "Ký duyệt một hợp đồng."
+            ]
+          },
+          {
+            "prompt": "Một nhãn ghi “Unplug before cleaning.” What should happen first?",
+            "answer": "Disconnect the device from the power supply.",
+            "options": [
+              "Disconnect the device from the power supply.",
+              "Wipe the surface with a cloth.",
+              "Connect the device to a new socket."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Đọc thực đơn và giờ phục vụ",
+        "questions": [
+          {
+            "prompt": "“The breakfast counter closes at 10:15. Hot lunches start at 11:30.” Which service is available at 10:05?",
+            "answer": "Breakfast.",
+            "options": [
+              "Hot lunch.",
+              "Both breakfast and hot lunch.",
+              "Breakfast."
+            ]
+          },
+          {
+            "prompt": "“Soup comes with a roll. Add a salad for £2.” Món nào đã bao gồm trong giá súp?",
+            "answer": "Một ổ bánh mì nhỏ.",
+            "options": [
+              "Một ổ bánh mì nhỏ.",
+              "Một phần rau trộn.",
+              "Một cốc nước ép."
+            ]
+          },
+          {
+            "prompt": "“Today's special contains nuts. Please ask staff about ingredients.” What should a customer with a nut allergy do before ordering?",
+            "answer": "Ask a staff member about the ingredients.",
+            "options": [
+              "Assume that all daily specials are nut-free.",
+              "Ask a staff member about the ingredients.",
+              "Order first and ask for the ingredients tomorrow."
+            ]
+          },
+          {
+            "prompt": "“Takeaway orders may be collected at the side window.” Where should you pick up food ordered to go?",
+            "answer": "At the side window.",
+            "options": [
+              "At the main dining table.",
+              "At the side window.",
+              "At the supplier entrance."
+            ]
+          },
+          {
+            "prompt": "“You may choose either rice or potatoes with your fish.” Khách được chọn gì theo đề nghị này?",
+            "answer": "Một trong hai món ăn kèm.",
+            "options": [
+              "Cả hai món ăn kèm cùng lúc.",
+              "Một món cá khác thay cơm.",
+              "Một trong hai món ăn kèm."
+            ]
+          },
+          {
+            "prompt": "“Lunch vouchers are valid on weekdays only.” Which day can a guest use a voucher?",
+            "answer": "Wednesday.",
+            "options": [
+              "Wednesday.",
+              "Saturday.",
+              "Sunday."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Quy trình mượn và trả thiết bị",
+        "questions": [
+          {
+            "prompt": "“Projectors can be borrowed for up to three working days.” Thời hạn mượn tối đa là bao lâu?",
+            "answer": "Ba ngày làm việc.",
+            "options": [
+              "Ba tuần làm việc.",
+              "Ba ngày làm việc.",
+              "Một tháng."
+            ]
+          },
+          {
+            "prompt": "“Return the charger along with the tablet.” Which items must be returned together?",
+            "answer": "The tablet and its charger.",
+            "options": [
+              "The tablet and its charger.",
+              "The charger and a spare keyboard.",
+              "The tablet and a paper manual only."
+            ]
+          },
+          {
+            "prompt": "“No equipment will be issued without a staff card.” What must a borrower show?",
+            "answer": "A staff card.",
+            "options": [
+              "A train ticket.",
+              "A personal shopping receipt.",
+              "A staff card."
+            ]
+          },
+          {
+            "prompt": "“You can renew your loan online unless another team has reserved the laptop.” Khi nào việc gia hạn bị chặn?",
+            "answer": "Khi nhóm khác đã đặt chiếc laptop.",
+            "options": [
+              "Khi người mượn đăng nhập trực tuyến.",
+              "Khi người mượn vẫn giữ bộ sạc.",
+              "Khi nhóm khác đã đặt chiếc laptop."
+            ]
+          },
+          {
+            "prompt": "“Report any damage on collection.” When should you report a crack already on the screen?",
+            "answer": "When you pick up the device.",
+            "options": [
+              "After your next annual review.",
+              "When you pick up the device.",
+              "Only after replacing the device yourself."
+            ]
+          },
+          {
+            "prompt": "“Borrowers are responsible for returning cables to the correct drawer.” Trong câu này, “borrowers” chỉ ai?",
+            "answer": "Những người mượn thiết bị.",
+            "options": [
+              "Những người mượn thiết bị.",
+              "Những người sản xuất dây cáp.",
+              "Những người sửa ngăn kéo."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Xử lý trao đổi dịch vụ",
+    "icon": "☎️",
+    "lessons": [
+      {
+        "title": "Tin nhắn thoại và yêu cầu gọi lại",
+        "questions": [
+          {
+            "prompt": "Tin nhắn: “This is Rae from North Print. Please call me back about the poster size.” Why is Rae calling?",
+            "answer": "To discuss the dimensions of a poster.",
+            "options": [
+              "To cancel a room booking.",
+              "To confirm a printing invoice was paid.",
+              "To discuss the dimensions of a poster."
+            ]
+          },
+          {
+            "prompt": "“I’m away from my desk until two. Please leave your extension.” Người gọi nên để lại thông tin gì?",
+            "answer": "Số máy nhánh.",
+            "options": [
+              "Số máy nhánh.",
+              "Địa chỉ nhà riêng.",
+              "Mức lương."
+            ]
+          },
+          {
+            "prompt": "“Call me on my mobile after 4; our office line is being repaired.” Which number should you use after four?",
+            "answer": "The speaker’s mobile number.",
+            "options": [
+              "The office switchboard.",
+              "The speaker’s mobile number.",
+              "The repair company’s number."
+            ]
+          },
+          {
+            "prompt": "“I’ve sent the draft by email. Could you confirm that it arrived?” What response does the speaker want?",
+            "answer": "Confirmation that the email was received.",
+            "options": [
+              "A signed copy of the final contract.",
+              "Confirmation that the email was received.",
+              "The original file on a memory stick."
+            ]
+          },
+          {
+            "prompt": "Đọc bản chép lời: “I said thirteen boxes, not thirty. That’s one-three.” How many boxes does the caller need?",
+            "answer": "13.",
+            "options": [
+              "30.",
+              "33.",
+              "13."
+            ]
+          },
+          {
+            "prompt": "“I can’t hear you clearly. Would you mind speaking a little more slowly?” Chọn lời đáp phù hợp nhất.",
+            "answer": "“Of course. I’ll repeat the number slowly.”",
+            "options": [
+              "“Of course. I’ll repeat the number slowly.”",
+              "“The room is on the second floor.”",
+              "“I paid for the order yesterday.”"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Đổi lịch dịch vụ và xác nhận khung giờ",
+        "questions": [
+          {
+            "prompt": "Agent: “The technician is free between nine and eleven.” Customer: “I won’t be home until ten.” Which time suits both?",
+            "answer": "10:30.",
+            "options": [
+              "9:15.",
+              "10:30.",
+              "11:45."
+            ]
+          },
+          {
+            "prompt": "“Your repair has been brought forward from Friday to Wednesday of the same week.” Việc sửa chữa thay đổi ra sao?",
+            "answer": "Sớm hơn hai ngày.",
+            "options": [
+              "Sớm hơn hai ngày.",
+              "Muộn hơn hai ngày.",
+              "Vẫn vào thứ Sáu."
+            ]
+          },
+          {
+            "prompt": "“Please allow forty minutes for the installation.” If work starts at 2:10 p.m., when should it finish after forty minutes?",
+            "answer": "2:50 p.m.",
+            "options": [
+              "2:40 p.m.",
+              "3:10 p.m.",
+              "2:50 p.m."
+            ]
+          },
+          {
+            "prompt": "“We can offer Thursday morning instead. Does that work for you?” Which reply clearly accepts the proposed time?",
+            "answer": "“Yes, Thursday morning is fine.”",
+            "options": [
+              "“Could you offer an evening appointment?”",
+              "“I won’t be available until Friday.”",
+              "“Yes, Thursday morning is fine.”"
+            ]
+          },
+          {
+            "prompt": "“The visit is free, but replacement parts are charged separately.” Khách có thể phải trả cho khoản nào?",
+            "answer": "Linh kiện thay thế.",
+            "options": [
+              "Phí đến kiểm tra trong mọi trường hợp.",
+              "Linh kiện thay thế.",
+              "Phí đặt lịch bắt buộc."
+            ]
+          },
+          {
+            "prompt": "“We’ll text you when the engineer is on the way.” What event triggers the message?",
+            "answer": "The engineer starts travelling to the address.",
+            "options": [
+              "The engineer starts travelling to the address.",
+              "The customer pays the final bill.",
+              "The engineer finishes all the work."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Khiếu nại và đề nghị đổi sản phẩm",
+        "questions": [
+          {
+            "prompt": "Customer: “I ordered a blue folder, but this one is green.” What is the problem?",
+            "answer": "The item is the wrong colour.",
+            "options": [
+              "A folder is missing a page.",
+              "The parcel arrived late.",
+              "The item is the wrong colour."
+            ]
+          },
+          {
+            "prompt": "“We can exchange the shoes if the soles are clean and you have the receipt.” Khách nào đáp ứng cả hai điều kiện?",
+            "answer": "Khách có hóa đơn và đế giày sạch.",
+            "options": [
+              "Khách có hóa đơn và đế giày sạch.",
+              "Khách có hóa đơn nhưng đế giày bẩn.",
+              "Khách có đế giày sạch nhưng mất hóa đơn."
+            ]
+          },
+          {
+            "prompt": "“The replacement will be sent at no extra cost.” What will the customer pay for the replacement described here?",
+            "answer": "No additional charge.",
+            "options": [
+              "An extra delivery fee in every case.",
+              "No additional charge.",
+              "Half of the original price."
+            ]
+          },
+          {
+            "prompt": "“Could you send us a photo showing the dent in the door?” Why does the company request a photo?",
+            "answer": "To document the damage.",
+            "options": [
+              "To check the colour of the customer’s house.",
+              "To document the damage.",
+              "To advertise a new model."
+            ]
+          },
+          {
+            "prompt": "Customer: “I’d prefer a refund.” Agent: “We can return the money to the card you used.” What solution did they discuss?",
+            "answer": "Reversing the payment to the original card.",
+            "options": [
+              "Increasing store credit only.",
+              "Sending the customer a new card.",
+              "Reversing the payment to the original card."
+            ]
+          },
+          {
+            "prompt": "“I’m sorry for the mix-up. We’ll collect the incorrect item tomorrow.” Trong ngữ cảnh này, “mix-up” gần nghĩa nhất với từ nào?",
+            "answer": "Mistake.",
+            "options": [
+              "Mistake.",
+              "Discount.",
+              "Receipt."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Đọc thư tín và báo cáo",
+    "icon": "📨",
+    "lessons": [
+      {
+        "title": "Xác định mục đích và hành động trong email",
+        "questions": [
+          {
+            "prompt": "Email: “Please review the attached flyer and mark any incorrect dates by noon.” What should the reader send back?",
+            "answer": "Corrections to the dates.",
+            "options": [
+              "An order for printed copies.",
+              "Corrections to the dates.",
+              "A list of the guests’ names."
+            ]
+          },
+          {
+            "prompt": "“Thanks for your estimate. Before we approve it, could you separate labour costs from materials?” Người viết cần nhà cung cấp làm gì?",
+            "answer": "Tách riêng hai nhóm chi phí.",
+            "options": [
+              "Tách riêng hai nhóm chi phí.",
+              "Bắt đầu công việc ngay.",
+              "Hủy toàn bộ báo giá."
+            ]
+          },
+          {
+            "prompt": "“I'm copying Linh because she manages the venue.” Why is Linh included in the email?",
+            "answer": "She is responsible for the event location.",
+            "options": [
+              "She designed the invitation.",
+              "She declined the booking.",
+              "She is responsible for the event location."
+            ]
+          },
+          {
+            "prompt": "“Please disregard my earlier message; the attachment in this email is the correct version.” What should the reader use?",
+            "answer": "The attachment in the latest email.",
+            "options": [
+              "The attachment in the first email.",
+              "A file from an unrelated project.",
+              "The attachment in the latest email."
+            ]
+          },
+          {
+            "prompt": "“We appreciate your interest. However, all places on Friday’s tour have been filled.” Nội dung chính của thư là gì?",
+            "answer": "Chuyến tham quan thứ Sáu đã hết chỗ.",
+            "options": [
+              "Khách đã được xác nhận một chỗ.",
+              "Chuyến tham quan thứ Sáu đã hết chỗ.",
+              "Chuyến tham quan được chuyển sang thứ Hai."
+            ]
+          },
+          {
+            "prompt": "“Please forward this reminder to anyone joining the workshop for the first time.” Who is the intended final audience?",
+            "answer": "First-time workshop participants.",
+            "options": [
+              "First-time workshop participants.",
+              "Only the workshop instructors.",
+              "Participants who attended last year and are not returning."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Đọc số liệu và nhận xét xu hướng",
+        "questions": [
+          {
+            "prompt": "“Online enquiries rose from 80 in April to 100 in May.” By how many enquiries did the total rise?",
+            "answer": "20.",
+            "options": [
+              "80.",
+              "100.",
+              "20."
+            ]
+          },
+          {
+            "prompt": "“Of 50 returned forms, 35 rated delivery as good.” Which statement is supported?",
+            "answer": "More than half rated delivery as good.",
+            "options": [
+              "More than half rated delivery as good.",
+              "Exactly half rated delivery as good.",
+              "All respondents rated delivery as good."
+            ]
+          },
+          {
+            "prompt": "“Sales remained steady in June after a sharp increase in May.” Nhận xét nào khớp với báo cáo?",
+            "answer": "Doanh số ít thay đổi trong tháng Sáu.",
+            "options": [
+              "Doanh số giảm mạnh trong tháng Năm.",
+              "Doanh số ít thay đổi trong tháng Sáu.",
+              "Doanh số tăng mạnh liên tục suốt cả hai tháng."
+            ]
+          },
+          {
+            "prompt": "“The target was 120 repairs. The team completed 114.” How far below target was the result?",
+            "answer": "6 repairs.",
+            "options": [
+              "14 repairs.",
+              "6 repairs.",
+              "24 repairs."
+            ]
+          },
+          {
+            "prompt": "“Most complaints concerned waiting times; only two mentioned price.” Which issue should a manager investigate first to address the most common complaint?",
+            "answer": "Waiting times.",
+            "options": [
+              "Price labels.",
+              "Staff uniforms.",
+              "Waiting times."
+            ]
+          },
+          {
+            "prompt": "“An average of eight calls per hour is expected between 2 and 5 p.m.” Assuming that rate throughout, how many calls are expected in the full period?",
+            "answer": "24 calls.",
+            "options": [
+              "24 calls.",
+              "16 calls.",
+              "40 calls."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Hoàn chỉnh thông điệp chuyên nghiệp",
+        "questions": [
+          {
+            "prompt": "Điền vào email: “We look forward to ___ the revised proposal.”",
+            "answer": "receiving",
+            "options": [
+              "receive",
+              "receiving",
+              "received"
+            ]
+          },
+          {
+            "prompt": "Chọn câu hoàn chỉnh phù hợp để kết thư xin xác nhận: “Please let me know ___ the revised date is convenient.”",
+            "answer": "whether",
+            "options": [
+              "whether",
+              "despite",
+              "during"
+            ]
+          },
+          {
+            "prompt": "“The files are too large to email. ___, I’ve shared a download link.” Which connector expresses the result?",
+            "answer": "Therefore",
+            "options": [
+              "Nevertheless",
+              "Similarly",
+              "Therefore"
+            ]
+          },
+          {
+            "prompt": "“Several customers have asked for larger labels. In response, we will increase the font size.” Cụm “In response” cho biết quan hệ gì?",
+            "answer": "Hành động xuất phát từ ý kiến của khách.",
+            "options": [
+              "Hai thông tin hoàn toàn không liên quan.",
+              "Ý kiến của khách được gửi sau khi đổi cỡ chữ.",
+              "Hành động xuất phát từ ý kiến của khách."
+            ]
+          },
+          {
+            "prompt": "Fill in the request: “We would be grateful if you ___ the signed form today.”",
+            "answer": "could send",
+            "options": [
+              "will sending",
+              "could send",
+              "have send"
+            ]
+          },
+          {
+            "prompt": "“We apologise ___ the delay and appreciate your patience.” Chọn giới từ đúng.",
+            "answer": "for",
+            "options": [
+              "for",
+              "at",
+              "of"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Đối chiếu tài liệu và suy luận",
+    "icon": "🗂️",
+    "lessons": [
+      {
+        "title": "Đối chiếu lịch sự kiện với thư xác nhận",
+        "questions": [
+          {
+            "prompt": "Programme: “Welcome talk, 09:00, Hall A.” Update: “The talk will start fifteen minutes later in the same hall.” Which details are now correct?",
+            "answer": "09:15, Hall A.",
+            "options": [
+              "08:45, Hall A.",
+              "09:15, Hall B.",
+              "09:15, Hall A."
+            ]
+          },
+          {
+            "prompt": "Poster: “Workshop tickets include materials.” Email: “Please bring your own lunch.” What do participants need to provide themselves?",
+            "answer": "Lunch.",
+            "options": [
+              "Lunch.",
+              "Workshop materials.",
+              "A second ticket for materials."
+            ]
+          },
+          {
+            "prompt": "Schedule: “Room 3: Design, 11:00. Room 4: Sales, 11:00.” Message: “Omar is attending Sales.” Where should Omar go?",
+            "answer": "Room 4 at eleven.",
+            "options": [
+              "Room 3 at eleven.",
+              "Room 4 at eleven.",
+              "Room 4 at ten."
+            ]
+          },
+          {
+            "prompt": "Invitation: “The networking session ends at 5:30.” Train ticket: “Departure 5:40.” It takes fifteen minutes to reach the station. What can the visitor conclude?",
+            "answer": "Staying to the end leaves too little travel time.",
+            "options": [
+              "There will be five minutes to spare at the station.",
+              "Staying to the end leaves too little travel time.",
+              "The train departs during the session."
+            ]
+          },
+          {
+            "prompt": "Brochure: “Entry is free for members.” Confirmation: “Your membership starts next Monday.” A visitor plans to attend this Saturday. Which conclusion follows?",
+            "answer": "The new membership will not yet qualify the visitor for free entry.",
+            "options": [
+              "The visitor can use the new membership for free entry on Saturday.",
+              "Membership ends before the event.",
+              "The new membership will not yet qualify the visitor for free entry."
+            ]
+          },
+          {
+            "prompt": "Agenda: “Coffee break after the first presentation.” Email: “Nora will join us during the coffee break.” Will Nora hear the first presentation if she arrives as stated?",
+            "answer": "No, it will already be over.",
+            "options": [
+              "No, it will already be over.",
+              "Yes, it begins during the break.",
+              "Yes, because she arrives before the opening."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Ghép yêu cầu khách với chính sách dịch vụ",
+        "questions": [
+          {
+            "prompt": "Policy: “Free delivery for orders of €50 or more.” Basket: “Goods €47; delivery €4 if applicable.” What is the amount payable for this basket?",
+            "answer": "€51.",
+            "options": [
+              "€47.",
+              "€51.",
+              "€50."
+            ]
+          },
+          {
+            "prompt": "Policy: “Cancellations received at least 24 hours before the appointment are free.” Appointment: Friday 3 p.m. Message received: Thursday 2 p.m. Is the free cancellation condition met?",
+            "answer": "Yes, the notice is 25 hours.",
+            "options": [
+              "Yes, the notice is 25 hours.",
+              "No, the notice is 23 hours.",
+              "No, notice must be given on Wednesday."
+            ]
+          },
+          {
+            "prompt": "Policy: “Gift vouchers are valid in stores only.” Customer email: “My online checkout won’t accept the voucher.” What advice matches the policy?",
+            "answer": "Use the voucher at a physical store.",
+            "options": [
+              "Try the same voucher online at midnight.",
+              "Use two vouchers together online.",
+              "Use the voucher at a physical store."
+            ]
+          },
+          {
+            "prompt": "Policy: “Each passenger may check one bag weighing up to 20 kg without charge.” Ticket holder: “My only bag weighs 19 kg.” What follows?",
+            "answer": "The bag is within the free allowance.",
+            "options": [
+              "Two more bags are included in the free allowance.",
+              "The bag exceeds the limit by one kilogram.",
+              "The bag is within the free allowance."
+            ]
+          },
+          {
+            "prompt": "Policy: “Student discounts apply to full-price tickets only.” Booking: “Weekend promotional fare selected.” Can the customer combine the two discounts?",
+            "answer": "No, the selected fare is promotional.",
+            "options": [
+              "Yes, any weekend fare is full price.",
+              "No, the selected fare is promotional.",
+              "Yes, because student discounts always apply twice."
+            ]
+          },
+          {
+            "prompt": "Guide: “Group bookings require at least eight guests.” Email: “Seven of us are coming, and one more colleague has confirmed.” What can the organiser do now?",
+            "answer": "Apply for a group booking for eight.",
+            "options": [
+              "Apply for a group booking for eight.",
+              "Apply for a group booking for seven.",
+              "Claim places for nine confirmed guests."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Đối chiếu báo cáo tiến độ và thư bàn giao",
+        "questions": [
+          {
+            "prompt": "Report: “Testing is complete; approval is pending.” Email: “Publish only after approval.” What should the coordinator do next?",
+            "answer": "Wait for approval before publishing.",
+            "options": [
+              "Publish immediately because testing is complete.",
+              "Cancel publication permanently.",
+              "Wait for approval before publishing."
+            ]
+          },
+          {
+            "prompt": "Dispatch note: “12 screens packed.” Receiving email: “11 screens arrived, all intact.” Which issue should be reported?",
+            "answer": "One screen is missing.",
+            "options": [
+              "One screen is missing.",
+              "One screen is cracked.",
+              "Twelve screens need returning."
+            ]
+          },
+          {
+            "prompt": "Task list: “Write the guide, then translate it.” Handover: “The English guide is ready for translation.” Which task can begin?",
+            "answer": "Translating the guide.",
+            "options": [
+              "Writing the first English draft.",
+              "Translating the guide.",
+              "Printing the translation before it exists."
+            ]
+          },
+          {
+            "prompt": "Report: “The trial covers the North branch only.” Email: “North recorded shorter queues this week.” Which claim is supported?",
+            "answer": "Queues shortened at the branch in the trial.",
+            "options": [
+              "Queues shortened at every branch.",
+              "Queues shortened at the branch in the trial.",
+              "The trial has already been expanded nationwide."
+            ]
+          },
+          {
+            "prompt": "Handover note: “The key is with reception until 6 p.m.” Message: “I will reach the building at 6:20 p.m.” What should the arriving employee arrange?",
+            "answer": "An alternative way to collect the key.",
+            "options": [
+              "Collection at reception before six without changing plans.",
+              "An earlier closing time for reception.",
+              "An alternative way to collect the key."
+            ]
+          },
+          {
+            "prompt": "Site update: “Painting will finish on Tuesday. Allow one full day for drying before moving furniture.” Email: “Movers are available on Wednesday or Thursday.” Which day should be booked?",
+            "answer": "Thursday.",
+            "options": [
+              "Thursday.",
+              "Wednesday morning.",
+              "Tuesday afternoon."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

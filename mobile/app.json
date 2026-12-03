@@ -2,6 +2,7 @@
   "expo": {
     "name": "LingoCraft AI",
     "slug": "lingocraft-ai",
+    "scheme": "lingocraft",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -30,7 +31,9 @@
           "microphonePermission": "LingoCraft AI sử dụng micro để kiểm tra câu tiếng Anh bạn đọc."
         }
       ],
-      "expo-notifications"
+      "expo-notifications",
+      "expo-web-browser",
+      "expo-router"
     ]
   }
 }

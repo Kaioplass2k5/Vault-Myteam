@@ -1,0 +1,260 @@
+{
+  "a1-daily": [
+    {
+      "title": "Gia đình và nhà ở",
+      "icon": "🏠",
+      "lessons": [
+        {
+          "id": "b2bee7b4-967d-5a1f-9692-2658c3883e4a",
+          "title": "Giới thiệu người thân",
+          "total": 6
+        },
+        {
+          "id": "dc83db23-45d1-54fa-9b61-967ea3ca1413",
+          "title": "Mô tả căn phòng và tìm đồ vật",
+          "total": 6
+        },
+        {
+          "id": "2c4ea8c6-a629-50ad-8ea3-72b4f0e2e87b",
+          "title": "Phân chia việc nhà",
+          "total": 6
+        }
+      ]
+    },
+    {
+      "title": "Học tập và sinh hoạt ở lớp",
+      "icon": "📚",
+      "lessons": [
+        {
+          "id": "6570531a-c18b-5fd4-a2c8-8424c8bb65fc",
+          "title": "Làm quen với lớp học",
+          "total": 6
+        },
+        {
+          "id": "7025cf97-b855-5d6a-9efe-18c97131da4f",
+          "title": "Mượn đồ dùng và hỏi lại hướng dẫn",
+          "total": 6
+        },
+        {
+          "id": "8d84da1b-1cc5-5e98-a258-fdfba9c0a38c",
+          "title": "Sử dụng thư viện trường",
+          "total": 6
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng dịch vụ trong khu phố",
+      "icon": "📦",
+      "lessons": [
+        {
+          "id": "5bda09c0-f986-54f9-a275-381bbe23a4ff",
+          "title": "Gửi bưu thiếp và nhận bưu kiện",
+          "total": 6
+        },
+        {
+          "id": "00e636ab-60d9-5fb5-b82d-670f32f6656b",
+          "title": "Thử và đổi quần áo",
+          "total": 6
+        },
+        {
+          "id": "3c1302fa-9772-52c2-89e7-3431996a7ee9",
+          "title": "Báo mất đồ và nhận lại đồ",
+          "total": 6
+        }
+      ]
+    },
+    {
+      "title": "Giải trí và hoạt động cuối tuần",
+      "icon": "🎟️",
+      "lessons": [
+        {
+          "id": "24b760ec-c171-5d64-ba92-b24ed3e7049c",
+          "title": "Đọc lịch sự kiện và chọn vé",
+          "total": 6
+        },
+        {
+          "id": "43be7a93-3b5e-5add-b092-882bd4605d9a",
+          "title": "Chuẩn bị cho một buổi dã ngoại",
+          "total": 6
+        },
+        {
+          "id": "c357388a-3b4f-5bde-94bb-ed19525bc797",
+          "title": "Kể lại và nhận xét một chuyến đi",
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "office": [
+    {
+      "title": "Làm việc tại văn phòng",
+      "icon": "🏢",
+      "lessons": [
+        {
+          "id": "f2eb8498-5fb7-5509-85f6-7391721899ec",
+          "title": "Đón khách và hướng dẫn đến phòng họp",
+          "total": 6
+        },
+        {
+          "id": "8558012c-4b9f-527e-89b3-b511b0c23b89",
+          "title": "Mượn thiết bị và báo sự cố",
+          "total": 6
+        },
+        {
+          "id": "5d95f57a-5424-5221-ab54-489dc5228b1a",
+          "title": "Đăng ký và đổi ca trực",
+          "total": 6
+        }
+      ]
+    },
+    {
+      "title": "Phối hợp và bàn giao công việc",
+      "icon": "🤝",
+      "lessons": [
+        {
+          "id": "0c3cdd35-8e33-5492-8999-c57d55422025",
+          "title": "Làm rõ yêu cầu trước khi bắt đầu",
+          "total": 6
+        },
+        {
+          "id": "e3e950c0-4dac-5f81-8918-3955e3534855",
+          "title": "Bàn giao đầu việc còn dang dở",
+          "total": 6
+        },
+        {
+          "id": "6e38a462-3f7e-5336-844b-a51547f88775",
+          "title": "Kiểm tra phiên bản và góp ý tài liệu",
+          "total": 6
+        }
+      ]
+    },
+    {
+      "title": "Trao đổi với đối tác",
+      "icon": "📋",
+      "lessons": [
+        {
+          "id": "4d3da8de-5cd3-5dd1-be6a-d5013ff0933c",
+          "title": "Đối chiếu báo giá và điều kiện mua",
+          "total": 6
+        },
+        {
+          "id": "b6cab18c-2bd2-5460-944e-210bab1b7b40",
+          "title": "Thông báo thay đổi và xử lý yêu cầu bổ sung",
+          "total": 6
+        },
+        {
+          "id": "14cdefdc-6368-5d56-89ca-daea6c9646cf",
+          "title": "Giải quyết sai lệch và xác nhận biện pháp",
+          "total": 6
+        }
+      ]
+    },
+    {
+      "title": "Ra quyết định và thống nhất hành động",
+      "icon": "📊",
+      "lessons": [
+        {
+          "id": "50efaa09-817b-5bc8-8ab3-7005f98f484b",
+          "title": "So sánh phương án theo tiêu chí",
+          "total": 6
+        },
+        {
+          "id": "c09b6a7d-d761-5464-881b-fe24d0f2f3e9",
+          "title": "Nêu rủi ro và đề xuất phương án dự phòng",
+          "total": 6
+        },
+        {
+          "id": "093df45b-a2ee-5d62-b58e-6d4896d6795e",
+          "title": "Tóm tắt quyết định và theo dõi cam kết",
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "toeic-b1": [
+    {
+      "title": "Đọc thông tin tại nơi làm việc",
+      "icon": "📋",
+      "lessons": [
+        {
+          "id": "a674fe5d-4cb4-59f3-9ab0-251e04db6892",
+          "title": "Chỉ dẫn an toàn và biển báo",
+          "total": 6
+        },
+        {
+          "id": "6a4bde88-a662-5400-b869-f86854ff36fb",
+          "title": "Đọc thực đơn và giờ phục vụ",
+          "total": 6
+        },
+        {
+          "id": "4a59f330-6910-5d35-86fd-1b53bcccf125",
+          "title": "Quy trình mượn và trả thiết bị",
+          "total": 6
+        }
+      ]
+    },
+    {
+      "title": "Xử lý trao đổi dịch vụ",
+      "icon": "☎️",
+      "lessons": [
+        {
+          "id": "d6b3b074-0ea0-5007-8132-a69f4ed37063",
+          "title": "Tin nhắn thoại và yêu cầu gọi lại",
+          "total": 6
+        },
+        {
+          "id": "2a74e159-6164-5671-bbce-fc024859524e",
+          "title": "Đổi lịch dịch vụ và xác nhận khung giờ",
+          "total": 6
+        },
+        {
+          "id": "182cabfd-df56-5ed8-a640-85bbaea29e1b",
+          "title": "Khiếu nại và đề nghị đổi sản phẩm",
+          "total": 6
+        }
+      ]
+    },
+    {
+      "title": "Đọc thư tín và báo cáo",
+      "icon": "📨",
+      "lessons": [
+        {
+          "id": "5fefbaee-f489-531a-b7f9-dd3f64cd66b7",
+          "title": "Xác định mục đích và hành động trong email",
+          "total": 6
+        },
+        {
+          "id": "f1a4e0cc-b357-5c0c-8424-50ae7124f112",
+          "title": "Đọc số liệu và nhận xét xu hướng",
+          "total": 6
+        },
+        {
+          "id": "ca8dc82c-5c22-5beb-9064-6f733c37ca2d",
+          "title": "Hoàn chỉnh thông điệp chuyên nghiệp",
+          "total": 6
+        }
+      ]
+    },
+    {
+      "title": "Đối chiếu tài liệu và suy luận",
+      "icon": "🗂️",
+      "lessons": [
+        {
+          "id": "afcfc847-c8ed-5a11-b88a-f5aeb9c2a8df",
+          "title": "Đối chiếu lịch sự kiện với thư xác nhận",
+          "total": 6
+        },
+        {
+          "id": "a82bd56a-4308-59ee-81e3-ca0bc9310903",
+          "title": "Ghép yêu cầu khách với chính sách dịch vụ",
+          "total": 6
+        },
+        {
+          "id": "cff13d60-37dc-5daa-9dea-42957755077d",
+          "title": "Đối chiếu báo cáo tiến độ và thư bàn giao",
+          "total": 6
+        }
+      ]
+    }
+  ]
+}

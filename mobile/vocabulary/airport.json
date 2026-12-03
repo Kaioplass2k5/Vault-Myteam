@@ -1,0 +1,364 @@
+{
+  "id": "airport",
+  "title": "Làm thủ tục tại sân bay",
+  "words": [
+    {
+      "term": "passport",
+      "ipa": "/ˈpæsˌpɔrt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hộ chiếu",
+      "example": "I keep my passport in an inside pocket."
+    },
+    {
+      "term": "luggage",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hành lý",
+      "example": "Our luggage arrived on the next flight.",
+      "usage": "Luggage không đếm được. Nói two pieces of luggage khi cần nêu số kiện."
+    },
+    {
+      "term": "pass",
+      "ipa": "/pæs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thẻ cho phép qua cửa",
+      "example": "The agent scanned my boarding pass at the gate.",
+      "usage": "Trong boarding pass, pass là danh từ chỉ thẻ cho phép lên máy bay."
+    },
+    {
+      "term": "gate",
+      "ipa": "/ɡeɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cửa ra máy bay",
+      "example": "Our new gate is near the bookshop."
+    },
+    {
+      "term": "bag",
+      "ipa": "/bæɡ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "túi đựng đồ",
+      "example": "This small bag fits under the seat."
+    },
+    {
+      "term": "boarding",
+      "ipa": "/ˈbɔrdɪŋ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "việc lên máy bay",
+      "example": "Boarding begins twenty minutes before departure."
+    },
+    {
+      "term": "departure",
+      "ipa": "/dɪˈpɑrtʃɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sự khởi hành",
+      "example": "Rain delayed our departure by an hour."
+    },
+    {
+      "term": "arrival",
+      "ipa": "/əˈraɪvəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sự đến nơi",
+      "example": "The screen shows the arrival time for our flight."
+    },
+    {
+      "term": "flight",
+      "ipa": "/flaɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "chuyến bay",
+      "example": "Our flight to Seattle leaves before sunrise."
+    },
+    {
+      "term": "airline",
+      "ipa": "/ˈɛrˌlaɪn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hãng hàng không",
+      "example": "This airline lets passengers choose their seats online."
+    },
+    {
+      "term": "terminal",
+      "ipa": "/ˈtɝmənəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhà ga hành khách",
+      "example": "A small train connects the terminal to the parking lot."
+    },
+    {
+      "term": "runway",
+      "ipa": "/ˈrʌnˌweɪ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đường băng",
+      "example": "The plane waited at the end of the runway."
+    },
+    {
+      "term": "hangar",
+      "ipa": "/ˈhæŋɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhà chứa máy bay",
+      "example": "The mechanics worked on the plane inside a hangar.",
+      "usage": "Hangar là nhà chứa máy bay, còn hanger là móc áo."
+    },
+    {
+      "term": "aircraft",
+      "ipa": "/ˈɛrˌkræft/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tàu bay",
+      "example": "This aircraft can carry two hundred passengers.",
+      "usage": "Dạng số nhiều cũng là aircraft."
+    },
+    {
+      "term": "jet",
+      "ipa": "/dʒɛt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "máy bay phản lực",
+      "example": "A small jet landed just before noon."
+    },
+    {
+      "term": "cockpit",
+      "ipa": "/ˈkɑkˌpɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "buồng lái máy bay",
+      "example": "Only the pilots entered the cockpit."
+    },
+    {
+      "term": "cabin",
+      "ipa": "/ˈkæbɪn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khoang hành khách",
+      "example": "The lights in the cabin dimmed after takeoff."
+    },
+    {
+      "term": "aisle",
+      "ipa": "/aɪl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "lối đi giữa các hàng ghế",
+      "example": "Please keep the aisle clear during boarding.",
+      "usage": "Chữ s trong aisle không được phát âm."
+    },
+    {
+      "term": "window",
+      "ipa": "/ˈwɪndoʊ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cửa sổ",
+      "example": "From my window I could see the coast."
+    },
+    {
+      "term": "seat",
+      "ipa": "/siːt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ghế ngồi",
+      "example": "My seat is in the last row."
+    },
+    {
+      "term": "tray",
+      "ipa": "/treɪ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khay",
+      "example": "Please fold your tray before landing."
+    },
+    {
+      "term": "overhead",
+      "ipa": "/ˈoʊvɚˌhɛd/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "ở phía trên đầu",
+      "example": "The overhead bin above my seat is already full."
+    },
+    {
+      "term": "crew",
+      "ipa": "/kruː/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phi hành đoàn",
+      "example": "The crew welcomed us as we boarded."
+    },
+    {
+      "term": "pilot",
+      "ipa": "/ˈpaɪlət/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phi công",
+      "example": "The pilot described our route before takeoff."
+    },
+    {
+      "term": "passenger",
+      "ipa": "/ˈpæsəndʒɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hành khách",
+      "example": "Each passenger may bring one small suitcase."
+    },
+    {
+      "term": "attendant",
+      "ipa": "/əˈtɛndənt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhân viên phục vụ",
+      "example": "A flight attendant showed me where to put my coat.",
+      "usage": "Flight attendant là tiếp viên hàng không."
+    },
+    {
+      "term": "customs",
+      "ipa": "/ˈkʌstəmz/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hải quan",
+      "example": "We went through customs after collecting our bags.",
+      "usage": "Trong ngữ cảnh sân bay, customs có chữ s ở cuối."
+    },
+    {
+      "term": "immigration",
+      "ipa": "/ˌɪməˈɡreɪʃən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bộ phận kiểm soát nhập cảnh",
+      "example": "The officer at immigration checked my visa."
+    },
+    {
+      "term": "visa",
+      "ipa": "/ˈviːzə/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thị thực",
+      "example": "My visa allows me to stay for three months."
+    },
+    {
+      "term": "security",
+      "ipa": "/sɪˈkjʊrəti/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bộ phận kiểm tra an ninh",
+      "example": "We went through security before walking to the gate."
+    },
+    {
+      "term": "scanner",
+      "ipa": "/ˈskænɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "máy quét",
+      "example": "The officer put my backpack through the scanner."
+    },
+    {
+      "term": "carousel",
+      "ipa": "/ˌkærəˈsɛl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "băng chuyền nhận hành lý",
+      "example": "Our suitcases appeared on the third carousel."
+    },
+    {
+      "term": "suitcase",
+      "ipa": "/ˈsuːtˌkeɪs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "va li",
+      "example": "My blue suitcase has a yellow ribbon on the handle."
+    },
+    {
+      "term": "tag",
+      "ipa": "/tæɡ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thẻ gắn hành lý",
+      "example": "I wrote my phone number on the luggage tag."
+    },
+    {
+      "term": "allowance",
+      "ipa": "/əˈlaʊəns/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hạn mức được phép mang",
+      "example": "The baggage allowance is printed on your ticket."
+    },
+    {
+      "term": "kilogram",
+      "ipa": "/ˈkɪləˌɡræm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ki lô gam",
+      "example": "My bag is one kilogram over the limit."
+    },
+    {
+      "term": "scale",
+      "ipa": "/skeɪl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cân đo trọng lượng",
+      "example": "Please place your suitcase on the scale."
+    },
+    {
+      "term": "layover",
+      "ipa": "/ˈleɪˌoʊvɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thời gian dừng giữa hai chuyến bay",
+      "example": "We have a short layover in Denver."
+    },
+    {
+      "term": "connection",
+      "ipa": "/kəˈnɛkʃən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "chuyến bay nối tiếp",
+      "example": "We hurried to the next gate to catch our connection."
+    },
+    {
+      "term": "itinerary",
+      "ipa": "/aɪˈtɪnəˌrɛri/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "lịch trình chuyến đi",
+      "example": "My itinerary lists every flight and departure time."
+    },
+    {
+      "term": "destination",
+      "ipa": "/ˌdɛstəˈneɪʃən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "điểm đến",
+      "example": "Our final destination is a small island."
+    },
+    {
+      "term": "takeoff",
+      "ipa": "/ˈteɪkˌɔf/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sự cất cánh",
+      "example": "The cabin lights went out briefly before takeoff.",
+      "usage": "Takeoff viết liền khi là danh từ, còn động từ là take off."
+    },
+    {
+      "term": "landing",
+      "ipa": "/ˈlændɪŋ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sự hạ cánh",
+      "example": "We had a smooth landing despite the rain."
+    },
+    {
+      "term": "turbulence",
+      "ipa": "/ˈtɝbjələns/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hiện tượng nhiễu động không khí",
+      "example": "The pilot warned us about turbulence over the mountains."
+    },
+    {
+      "term": "altitude",
+      "ipa": "/ˈæltəˌtuːd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "độ cao",
+      "example": "The pilot announced our altitude once we were above the clouds."
+    },
+    {
+      "term": "domestic",
+      "ipa": "/dəˈmɛstɪk/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "thuộc nội địa",
+      "example": "This terminal serves domestic flights only."
+    },
+    {
+      "term": "international",
+      "ipa": "/ˌɪntɚˈnæʃənəl/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "thuộc quốc tế",
+      "example": "The international arrivals hall is downstairs."
+    },
+    {
+      "term": "declare",
+      "ipa": "/dɪˈklɛr/",
+      "partOfSpeech": "Động từ",
+      "meaning": "khai báo với hải quan",
+      "example": "Do I need to declare these gifts at customs?"
+    },
+    {
+      "term": "land",
+      "ipa": "/lænd/",
+      "partOfSpeech": "Động từ",
+      "meaning": "hạ cánh",
+      "example": "The plane will land in about ten minutes."
+    },
+    {
+      "term": "board",
+      "ipa": "/bɔrd/",
+      "partOfSpeech": "Động từ",
+      "meaning": "lên máy bay",
+      "example": "Families with young children may board first."
+    }
+  ]
+}

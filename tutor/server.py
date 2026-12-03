@@ -49,7 +49,7 @@ slots = asyncio.Semaphore(2)
 phrases = {"daily":"Good morning. Nice to meet you.", "office":"Thanks for your help.",
            "exam":"Please confirm your attendance."}
 
-async def authenticated(authorization: str = Header("")):
+async def authenticated(request: Request, authorization: str = Header("")):
     if not authorization.startswith("Bearer "):
         raise HTTPException(401)
     headers = {"Authorization":authorization,"apikey":KEY}
@@ -57,6 +57,7 @@ async def authenticated(authorization: str = Header("")):
         r = await client.get(URL+"/auth/v1/user", headers=headers)
     if r.status_code != 200:
         raise HTTPException(401)
+    request.state.user = r.json()
     return headers
 
 @lru_cache(maxsize=1)
@@ -86,15 +87,25 @@ def assess(pcm, reference):
     return {"method":"recognition","score": round(100*len(matched)/max(len(words),len(actual),1)), "transcript":" ".join(actual),
             "words":[{"word":w,"ok":i in matched} for i,w in enumerate(words)]}
 
+async def read_pcm(request):
+    buf=bytearray()
+    async for chunk in request.stream():
+        if len(buf)+len(chunk)>3_000_000: raise HTTPException(413)
+        buf.extend(chunk)
+    return await run_in_threadpool(pcm_audio,bytes(buf))
+
+@app.post("/dialogue/transcribe")
+async def dialogue_transcribe(request:Request,headers=Depends(authenticated)):
+    async with slots:
+        pcm=await read_pcm(request)
+        result=await run_in_threadpool(assess,pcm,"")
+        return {"text":result["transcript"]}
+
 @app.post("/speech/{phrase}")
 async def speech(phrase:str,request:Request,headers=Depends(authenticated)):
     if phrase not in phrases: raise HTTPException(404)
     async with slots:
-        buf=bytearray()
-        async for chunk in request.stream():
-            if len(buf)+len(chunk)>3_000_000: raise HTTPException(413)
-            buf.extend(chunk)
-        pcm=await run_in_threadpool(pcm_audio,bytes(buf))
+        pcm=await read_pcm(request)
         azure_key=os.environ.get("AZURE_SPEECH_KEY")
         region=os.environ.get("AZURE_SPEECH_REGION","")
         if azure_key and re.fullmatch("[a-z0-9-]+",region):
@@ -161,3 +172,22 @@ async def explain(body:Explanation,headers=Depends(authenticated)):
 
 from billing import billing_router
 app.include_router(billing_router(authenticated, URL))
+
+from context_dictionary import context_router
+from dialogue_ai import dialogue_router, Response as DialogueResponse
+from editor_ai import editor_router, Question as EditorialQuestion
+from grammar_ai import grammar_router, WritingFeedback
+from local_ai import ai_text, ai_with_schema
+from track_practice import track_router
+
+
+def structured(model):
+    schema = model.model_json_schema()
+    return lambda system, payload: ai_with_schema(system, payload, schema)
+
+
+app.include_router(context_router(authenticated, ai_with_schema))
+app.include_router(track_router(authenticated))
+app.include_router(dialogue_router(authenticated, structured(DialogueResponse)))
+app.include_router(editor_router(authenticated, structured(EditorialQuestion)))
+app.include_router(grammar_router(authenticated, ai_text, structured(WritingFeedback)))

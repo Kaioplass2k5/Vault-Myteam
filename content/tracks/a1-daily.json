@@ -1,0 +1,734 @@
+[
+  {
+    "title": "Gia đình và nhà ở",
+    "icon": "🏠",
+    "lessons": [
+      {
+        "title": "Giới thiệu người thân",
+        "questions": [
+          {
+            "prompt": "Bạn muốn giới thiệu em trai tên Ben. Chọn câu phù hợp.",
+            "answer": "This is my younger brother, Ben.",
+            "options": [
+              "This is my younger brother, Ben.",
+              "This is my father, Ben.",
+              "Ben is my older sister."
+            ]
+          },
+          {
+            "prompt": "Mai nói “I live with my parents.” Mai đang sống cùng ai?",
+            "answer": "Bố mẹ của Mai",
+            "options": [
+              "Anh chị em của Mai",
+              "Các con của Mai",
+              "Bố mẹ của Mai"
+            ]
+          },
+          {
+            "prompt": "Tom hỏi “Do you have any brothers or sisters?” Câu nào trả lời đúng điều Tom muốn biết?",
+            "answer": "Yes, I have one sister.",
+            "options": [
+              "Yes, my mother is a teacher.",
+              "Yes, I have one sister.",
+              "Yes, she is at home."
+            ]
+          },
+          {
+            "prompt": "“Our daughter is five.” Từ nào chỉ người con gái trong câu?",
+            "answer": "daughter",
+            "options": [
+              "daughter",
+              "aunt",
+              "mother"
+            ]
+          },
+          {
+            "prompt": "Trong ảnh có ông bà của người nói. Điền vào câu “These ___ my grandparents.”",
+            "answer": "are",
+            "options": [
+              "am",
+              "is",
+              "are"
+            ]
+          },
+          {
+            "prompt": "“Is that your cousin?” Người trong ảnh đúng là anh họ của bạn. Bạn xác nhận thế nào?",
+            "answer": "Yes, he is.",
+            "options": [
+              "Yes, I am.",
+              "Yes, he is.",
+              "Yes, they are."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Mô tả căn phòng và tìm đồ vật",
+        "questions": [
+          {
+            "prompt": "“The lamp is between the two beds.” Đèn ở vị trí nào?",
+            "answer": "Ở giữa hai chiếc giường",
+            "options": [
+              "Ở giữa hai chiếc giường",
+              "Ở dưới một chiếc giường",
+              "Ở phía trước hai chiếc giường"
+            ]
+          },
+          {
+            "prompt": "Điền từ còn thiếu: “There ___ a mirror above the sink.”",
+            "answer": "is",
+            "options": [
+              "are",
+              "am",
+              "is"
+            ]
+          },
+          {
+            "prompt": "“Where are my glasses?” Bạn nhìn thấy kính ở trên ghế sô pha. Bạn đáp thế nào?",
+            "answer": "They’re on the sofa.",
+            "options": [
+              "They’re under the sofa.",
+              "They’re behind the sofa.",
+              "They’re on the sofa."
+            ]
+          },
+          {
+            "prompt": "Bạn muốn biết phòng ngủ có cửa sổ không. Chọn câu hỏi phù hợp.",
+            "answer": "Is there a window in the bedroom?",
+            "options": [
+              "Is there a window in the bedroom?",
+              "Is the bedroom upstairs?",
+              "Where is the bedroom door?"
+            ]
+          },
+          {
+            "prompt": "“The kitchen is downstairs. The bathroom is upstairs.” Phòng nào ở tầng trên?",
+            "answer": "Phòng tắm",
+            "options": [
+              "Nhà bếp",
+              "Phòng tắm",
+              "Cả hai phòng"
+            ]
+          },
+          {
+            "prompt": "“The towel is next to the sink.” Bạn nên tìm khăn ở đâu?",
+            "answer": "Bên cạnh bồn rửa",
+            "options": [
+              "Phía sau cửa ra vào",
+              "Bên cạnh bồn rửa",
+              "Bên trong tủ quần áo"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Phân chia việc nhà",
+        "questions": [
+          {
+            "prompt": "“It’s my turn to wash the dishes.” Người nói sẽ làm việc gì?",
+            "answer": "Rửa bát",
+            "options": [
+              "Rửa bát",
+              "Lau bàn",
+              "Nấu bữa tối"
+            ]
+          },
+          {
+            "prompt": "Bạn muốn nhờ bạn cùng phòng đổ rác. Bạn nói gì?",
+            "answer": "Can you take out the rubbish, please?",
+            "options": [
+              "Can you bring the plates, please?",
+              "Can you take out the rubbish, please?",
+              "Can you put the cups away, please?"
+            ]
+          },
+          {
+            "prompt": "“I make the bed before breakfast.” Việc nào diễn ra trước?",
+            "answer": "Dọn giường",
+            "options": [
+              "Rửa bát sau bữa sáng",
+              "Ăn sáng",
+              "Dọn giường"
+            ]
+          },
+          {
+            "prompt": "Điền dạng động từ: “My dad ___ the floor on Fridays.”",
+            "answer": "sweeps",
+            "options": [
+              "sweeps",
+              "sweeping",
+              "sweep"
+            ]
+          },
+          {
+            "prompt": "Bạn hỏi “Who does the laundry?” Người bạn trả lời “My sister does.” Ai giặt quần áo?",
+            "answer": "Chị hoặc em gái của người bạn",
+            "options": [
+              "Người bạn đang trả lời",
+              "Chị hoặc em gái của người bạn",
+              "Cả hai cùng giặt"
+            ]
+          },
+          {
+            "prompt": "“Let’s set the table for three.” Bạn cần chuẩn bị gì?",
+            "answer": "Ba chỗ ăn",
+            "options": [
+              "Ba túi rác",
+              "Ba phòng ngủ",
+              "Ba chỗ ăn"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Học tập và sinh hoạt ở lớp",
+    "icon": "📚",
+    "lessons": [
+      {
+        "title": "Làm quen với lớp học",
+        "questions": [
+          {
+            "prompt": "“Please write your first name here.” Trên mẫu đăng ký tên đầy đủ là Anna Brown. Bạn cần viết gì?",
+            "answer": "Anna",
+            "options": [
+              "Anna",
+              "Anna Brown",
+              "Brown"
+            ]
+          },
+          {
+            "prompt": "Bạn đến lớp lần đầu và muốn hỏi chỗ ngồi. Bạn nói thế nào?",
+            "answer": "Where can I sit?",
+            "options": [
+              "How many books do I need?",
+              "Where can I sit?",
+              "When does class finish?"
+            ]
+          },
+          {
+            "prompt": "Thông báo ghi “English class: Room 12, second floor.” Lớp học ở phòng nào?",
+            "answer": "Room 12",
+            "options": [
+              "Room 2",
+              "Room 12",
+              "Room 20"
+            ]
+          },
+          {
+            "prompt": "Bạn chưa rõ cách đánh vần tên Lucy. Chọn câu hỏi trực tiếp về cách viết tên.",
+            "answer": "How do you spell your name?",
+            "options": [
+              "How do you say hello?",
+              "How old are you?",
+              "How do you spell your name?"
+            ]
+          },
+          {
+            "prompt": "Cô giáo nói “Work in pairs.” Mỗi nhóm cần mấy học viên?",
+            "answer": "Hai người",
+            "options": [
+              "Hai người",
+              "Bốn người",
+              "Ba người"
+            ]
+          },
+          {
+            "prompt": "“Class starts at nine. Please come five minutes early.” Bạn nên đến lúc mấy giờ?",
+            "answer": "8:55",
+            "options": [
+              "9:05",
+              "9:50",
+              "8:55"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Mượn đồ dùng và hỏi lại hướng dẫn",
+        "questions": [
+          {
+            "prompt": "Bạn quên bút và muốn mượn bút của bạn bên cạnh. Bạn nói gì?",
+            "answer": "Can I borrow your pen?",
+            "options": [
+              "Can I lend you my pen?",
+              "Can you write your name?",
+              "Can I borrow your pen?"
+            ]
+          },
+          {
+            "prompt": "Giáo viên nói quá nhanh. Bạn muốn nghe lại câu vừa rồi. Chọn lời nhờ phù hợp.",
+            "answer": "Could you say that again, please?",
+            "options": [
+              "Could you say that again, please?",
+              "Could you close the book, please?",
+              "Could you show me your pen, please?"
+            ]
+          },
+          {
+            "prompt": "“Underline the answer.” Bạn cần làm gì với đáp án?",
+            "answer": "Gạch chân",
+            "options": [
+              "Gạch bỏ",
+              "Gạch chân",
+              "Khoanh tròn"
+            ]
+          },
+          {
+            "prompt": "“Open your book to page fourteen.” Bạn cần mở trang nào?",
+            "answer": "14",
+            "options": [
+              "40",
+              "14",
+              "4"
+            ]
+          },
+          {
+            "prompt": "Một bạn hỏi “Is this ruler yours?” Chiếc thước thuộc về bạn. Bạn nói gì?",
+            "answer": "Yes, it’s mine.",
+            "options": [
+              "Yes, it’s yours.",
+              "Yes, it’s hers.",
+              "Yes, it’s mine."
+            ]
+          },
+          {
+            "prompt": "“Write the date at the top of the page.” Ngày tháng cần viết ở đâu?",
+            "answer": "Đầu trang",
+            "options": [
+              "Đầu trang",
+              "Cuối trang",
+              "Lề dưới trang"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Sử dụng thư viện trường",
+        "questions": [
+          {
+            "prompt": "Biển “Please return books here” chỉ nơi nào?",
+            "answer": "Chỗ trả sách",
+            "options": [
+              "Chỗ trả sách",
+              "Chỗ nhận thẻ học sinh",
+              "Chỗ mua sách"
+            ]
+          },
+          {
+            "prompt": "Thủ thư hỏi “Do you have a library card?” Bạn có thẻ và muốn đưa cho họ xem. Bạn đáp gì?",
+            "answer": "Yes, here it is.",
+            "options": [
+              "Yes, you can keep the book.",
+              "Yes, here it is.",
+              "Yes, the library is open."
+            ]
+          },
+          {
+            "prompt": "“You can keep this book until Friday.” Bạn muốn hỏi có thể giữ sách lâu hơn không. Chọn câu phù hợp.",
+            "answer": "Can I keep it until Monday instead?",
+            "options": [
+              "Can I buy a notebook here?",
+              "Can I sit by the window?",
+              "Can I keep it until Monday instead?"
+            ]
+          },
+          {
+            "prompt": "“The English books are on the bottom shelf.” Bạn cần nhìn ở đâu?",
+            "answer": "Kệ dưới cùng",
+            "options": [
+              "Bên trên quầy thủ thư",
+              "Kệ trên cùng",
+              "Kệ dưới cùng"
+            ]
+          },
+          {
+            "prompt": "Bạn cần một nơi yên tĩnh để đọc. Câu nào hỏi đúng nhu cầu?",
+            "answer": "Is there a quiet place to read?",
+            "options": [
+              "Is there a quiet place to read?",
+              "Is there a place to eat lunch?",
+              "Can I take this chair home?"
+            ]
+          },
+          {
+            "prompt": "“Bring your library card when you collect the book.” Khi đến nhận sách bạn cần mang gì?",
+            "answer": "Thẻ thư viện",
+            "options": [
+              "Biên lai mua sách",
+              "Thẻ thư viện",
+              "Vé xe buýt"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Sử dụng dịch vụ trong khu phố",
+    "icon": "📦",
+    "lessons": [
+      {
+        "title": "Gửi bưu thiếp và nhận bưu kiện",
+        "questions": [
+          {
+            "prompt": "Bạn muốn gửi bưu thiếp cho một người bạn. Bạn hỏi mua gì ở bưu điện?",
+            "answer": "A stamp, please.",
+            "options": [
+              "A ticket, please.",
+              "A menu, please.",
+              "A stamp, please."
+            ]
+          },
+          {
+            "prompt": "“Write the address on the front of the envelope.” Bạn cần viết gì ở mặt trước phong bì?",
+            "answer": "Địa chỉ",
+            "options": [
+              "Địa chỉ",
+              "Ngày sinh",
+              "Giá tiền"
+            ]
+          },
+          {
+            "prompt": "“Is this parcel for you?” Bạn đang nhận hộ em gái. Bạn nói gì?",
+            "answer": "No, it’s for my sister.",
+            "options": [
+              "No, it’s from my sister to me.",
+              "No, it’s for my sister.",
+              "Yes, it’s mine."
+            ]
+          },
+          {
+            "prompt": "“Your parcel will arrive on Thursday.” Hôm nay là thứ Ba. Theo thông báo bạn còn đợi bao nhiêu ngày?",
+            "answer": "Hai ngày",
+            "options": [
+              "Hai ngày",
+              "Một ngày",
+              "Ba ngày"
+            ]
+          },
+          {
+            "prompt": "Nhân viên nói “Sign here, please.” Bạn cần làm gì để nhận bưu kiện?",
+            "answer": "Ký tên ở chỗ được chỉ",
+            "options": [
+              "Đánh vần địa chỉ",
+              "Dán tem lên hộp",
+              "Ký tên ở chỗ được chỉ"
+            ]
+          },
+          {
+            "prompt": "Thông báo ghi “Small parcels: counter 2. Letters: counter 1.” Bạn mang một gói hàng nhỏ đến quầy nào?",
+            "answer": "Counter 2",
+            "options": [
+              "Cả hai quầy",
+              "Counter 2",
+              "Counter 1"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Thử và đổi quần áo",
+        "questions": [
+          {
+            "prompt": "Chiếc áo quá chật. Bạn muốn thử cỡ lớn hơn. Bạn hỏi gì?",
+            "answer": "Do you have this in a bigger size?",
+            "options": [
+              "Do you have this in another colour?",
+              "Do you have this in a bigger size?",
+              "Do you have this in a smaller size?"
+            ]
+          },
+          {
+            "prompt": "“The changing room is at the back.” Nhân viên chỉ bạn đến đâu?",
+            "answer": "Phòng thử đồ",
+            "options": [
+              "Quầy thu ngân",
+              "Cửa ra vào",
+              "Phòng thử đồ"
+            ]
+          },
+          {
+            "prompt": "Bạn đang cầm chiếc áo xanh nhưng muốn chiếc màu đỏ. Chọn lời đề nghị rõ nhất.",
+            "answer": "Can I try the red one instead?",
+            "options": [
+              "Can I pay for this blue one?",
+              "Can I try the red one instead?",
+              "Can I try the blue one again?"
+            ]
+          },
+          {
+            "prompt": "“These shoes are too small for me.” Vấn đề của đôi giày là gì?",
+            "answer": "Giày quá nhỏ",
+            "options": [
+              "Giày quá rộng",
+              "Giày quá đắt",
+              "Giày quá nhỏ"
+            ]
+          },
+          {
+            "prompt": "“Keep your receipt if you want to change the shirt.” Nếu muốn đổi áo, bạn nên giữ gì?",
+            "answer": "Biên lai",
+            "options": [
+              "Biên lai",
+              "Túi giấy bất kỳ",
+              "Tờ quảng cáo"
+            ]
+          },
+          {
+            "prompt": "Nhân viên hỏi “How does it fit?” Áo vừa người. Bạn đáp thế nào?",
+            "answer": "It fits well, thanks.",
+            "options": [
+              "It fits well, thanks.",
+              "It closes at six.",
+              "It costs ten pounds."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Báo mất đồ và nhận lại đồ",
+        "questions": [
+          {
+            "prompt": "Bạn để quên ô trên xe buýt. Chọn câu nói đúng với nhân viên tìm đồ thất lạc.",
+            "answer": "I left my umbrella on the bus.",
+            "options": [
+              "I found someone’s bag on the bus.",
+              "I bought an umbrella for the bus driver.",
+              "I left my umbrella on the bus."
+            ]
+          },
+          {
+            "prompt": "“What does your bag look like?” Câu trả lời nào giúp nhận diện chiếc túi?",
+            "answer": "It’s small and yellow.",
+            "options": [
+              "It belongs to me.",
+              "It’s small and yellow.",
+              "I use it every day."
+            ]
+          },
+          {
+            "prompt": "“There’s a name inside the coat.” Nhân viên cần kiểm tra phần nào của áo khoác?",
+            "answer": "Mặt trong",
+            "options": [
+              "Mặt trong",
+              "Tay áo bên ngoài",
+              "Mặt sau bên ngoài"
+            ]
+          },
+          {
+            "prompt": "Nhân viên đưa bạn chiếc ví đen, nhưng ví của bạn màu nâu. Bạn nói gì?",
+            "answer": "That isn’t mine. Mine is brown.",
+            "options": [
+              "That’s mine. It’s black.",
+              "That isn’t mine. Mine is brown.",
+              "I don’t need my brown wallet."
+            ]
+          },
+          {
+            "prompt": "“Where did you last see your keys?” Câu nào trả lời đúng loại thông tin được hỏi?",
+            "answer": "At the swimming pool.",
+            "options": [
+              "Yesterday morning.",
+              "They are silver.",
+              "At the swimming pool."
+            ]
+          },
+          {
+            "prompt": "“Leave a phone number so we can call you.” Vì sao nhân viên cần số điện thoại?",
+            "answer": "Để liên hệ với bạn",
+            "options": [
+              "Để liên hệ với bạn",
+              "Để đổi số phòng",
+              "Để tính giá chiếc túi"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Giải trí và hoạt động cuối tuần",
+    "icon": "🎟️",
+    "lessons": [
+      {
+        "title": "Đọc lịch sự kiện và chọn vé",
+        "questions": [
+          {
+            "prompt": "Thông báo ghi “Film: 3 p.m. Doors open: 2:30 p.m.” Bạn có thể bắt đầu vào phòng lúc nào?",
+            "answer": "2:30 p.m.",
+            "options": [
+              "2:30 p.m.",
+              "3:30 p.m.",
+              "3 p.m."
+            ]
+          },
+          {
+            "prompt": "“Children under six go free.” Một bé năm tuổi cần trả bao nhiêu tiền vé?",
+            "answer": "Không phải trả tiền vé",
+            "options": [
+              "Một nửa giá vé người lớn",
+              "Không phải trả tiền vé",
+              "Toàn bộ giá vé người lớn"
+            ]
+          },
+          {
+            "prompt": "Bạn cần hai vé xem buổi chiếu tối nay. Bạn nói gì?",
+            "answer": "Two tickets for tonight’s film, please.",
+            "options": [
+              "A ticket for this morning’s film, please.",
+              "Two tickets for tomorrow’s film, please.",
+              "Two tickets for tonight’s film, please."
+            ]
+          },
+          {
+            "prompt": "“Seat B4” in trên vé cho bạn biết gì?",
+            "answer": "Vị trí ghế ngồi",
+            "options": [
+              "Số vé cần mua",
+              "Vị trí ghế ngồi",
+              "Giờ bắt đầu"
+            ]
+          },
+          {
+            "prompt": "“The concert is outside, in the park.” Buổi hòa nhạc được tổ chức ở đâu?",
+            "answer": "Ngoài trời, trong công viên",
+            "options": [
+              "Ngoài trời, trong công viên",
+              "Ở thư viện",
+              "Trong rạp chiếu phim"
+            ]
+          },
+          {
+            "prompt": "“Last entry is at four. The museum closes at five.” Bạn đến lúc 4:30 chiều. Theo thông báo, bạn có thể vào không?",
+            "answer": "Không, đã quá giờ vào cửa",
+            "options": [
+              "Có, vì đây là giờ mở cửa",
+              "Có, vì bảo tàng đóng cửa lúc năm giờ",
+              "Không, đã quá giờ vào cửa"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Chuẩn bị cho một buổi dã ngoại",
+        "questions": [
+          {
+            "prompt": "“I’ll bring the drinks. Can you bring the sandwiches?” Người nghe được nhờ mang gì?",
+            "answer": "Bánh mì kẹp",
+            "options": [
+              "Đồ uống",
+              "Bánh mì kẹp",
+              "Cả hai món"
+            ]
+          },
+          {
+            "prompt": "“Bring a hat. It’s going to be sunny.” Vì sao nên mang mũ?",
+            "answer": "Vì trời sẽ nắng",
+            "options": [
+              "Vì trời sẽ lạnh",
+              "Vì trời sẽ nắng",
+              "Vì trời sẽ mưa"
+            ]
+          },
+          {
+            "prompt": "Bạn muốn hỏi còn đủ nước cho cả nhóm không. Bạn hỏi gì?",
+            "answer": "Do we have enough water for everyone?",
+            "options": [
+              "Do we have enough water for everyone?",
+              "Where did we leave the food?",
+              "Who bought these cups?"
+            ]
+          },
+          {
+            "prompt": "Thông báo ghi “Meet at the park gate, not by the lake.” Nhóm cần gặp ở đâu?",
+            "answer": "Cổng công viên",
+            "options": [
+              "Bên bờ hồ",
+              "Giữa sân chơi",
+              "Cổng công viên"
+            ]
+          },
+          {
+            "prompt": "“Please put the empty bottles in the blue bin.” Đồ nào cần bỏ vào thùng màu xanh?",
+            "answer": "Chai rỗng",
+            "options": [
+              "Chai rỗng",
+              "Ly còn đầy",
+              "Túi bánh chưa mở"
+            ]
+          },
+          {
+            "prompt": "“Let’s sit under that tree. It’s cooler there.” Họ chọn chỗ dưới cây vì sao?",
+            "answer": "Chỗ đó mát hơn",
+            "options": [
+              "Chỗ đó gần xe hơn",
+              "Chỗ đó có nhiều ghế hơn",
+              "Chỗ đó mát hơn"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Kể lại và nhận xét một chuyến đi",
+        "questions": [
+          {
+            "prompt": "“First we visited the zoo. Then we had lunch.” Họ làm gì trước?",
+            "answer": "Thăm sở thú",
+            "options": [
+              "Thăm sở thú",
+              "Ăn trưa",
+              "Về nhà"
+            ]
+          },
+          {
+            "prompt": "Bạn muốn kể chuyến đi hôm qua. Điền vào câu “Yesterday we ___ a lot of photos.”",
+            "answer": "took",
+            "options": [
+              "take",
+              "are taking",
+              "took"
+            ]
+          },
+          {
+            "prompt": "“How was the boat trip?” Câu nào trả lời bằng một nhận xét?",
+            "answer": "It was great fun.",
+            "options": [
+              "Near the station.",
+              "It was great fun.",
+              "At half past ten."
+            ]
+          },
+          {
+            "prompt": "“The beach was lovely, but the water was cold.” Điều gì làm người nói chưa hài lòng?",
+            "answer": "Nước biển lạnh",
+            "options": [
+              "Bãi biển quá đông",
+              "Bãi biển bẩn",
+              "Nước biển lạnh"
+            ]
+          },
+          {
+            "prompt": "“Did you buy a postcard?” Bạn chỉ mua một tấm bản đồ. Bạn trả lời gì?",
+            "answer": "No, I bought a map.",
+            "options": [
+              "Yes, my map is old.",
+              "No, I bought a map.",
+              "Yes, I bought two postcards."
+            ]
+          },
+          {
+            "prompt": "“We got home at eight and went straight to bed.” Ngay sau khi về nhà, họ làm gì?",
+            "answer": "Đi ngủ",
+            "options": [
+              "Đi ngủ",
+              "Xem lại ảnh",
+              "Dùng bữa tối"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

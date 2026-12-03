@@ -1,5 +1,15 @@
 # LingoCraft AI · Expo
 
+## Trợ giảng và biên tập nội dung
+
+- Trong **Thư viện → Ngữ pháp**, mở một chuyên đề và chọn **Tập viết với trợ giảng AI**. Trong bài trắc nghiệm, sau một lần trả lời sai, chọn **Gợi ý cho mình** để nhận hướng dẫn trước khi xem đáp án.
+- **Ôn lỗi ngữ pháp · 5 phút** chọn tối đa năm chủ điểm đến hạn sau 24 giờ. Lịch ôn và kết quả được lưu theo tài khoản trên thiết bị.
+- Trong **Tra cứu → Tra theo câu**, nhập một câu tiếng Anh, chạm vào từ rồi lưu cụm để ôn lại trên thiết bị.
+- Trong **Luyện nói**, chọn hội thoại AI và làm nhiệm vụ của lộ trình bằng bàn phím hoặc micro. Người học có thể kết thúc để xem nhận xét hoặc chuyển sang hội thoại mẫu.
+- Để cấp quyền biên tập, quản trị viên đặt `LINGOCRAFT_EDITOR_IDS` trong `tutor/.env` thành danh sách UUID người dùng Supabase phân cách bằng dấu phẩy rồi khởi động lại trợ giảng. Cũng có thể cấp `app_metadata.role = content_editor` qua công cụ quản trị Supabase. Mở một chuyên đề, tạo nháp, sửa và duyệt để đưa vào bài luyện bổ sung. Máy chủ lưu trạng thái duyệt ở `tutor/.data/editor.sqlite`; có thể đặt `LINGOCRAFT_EDITOR_DB` tới ổ lưu trữ bền vững khi triển khai.
+
+Các yêu cầu AI dùng phiên đăng nhập hiện tại và chạy qua máy chủ tutor. Trên máy đã cài bản mô hình cũ, chạy lại `tutor/.venv/Scripts/python tutor/setup_text.py` trước khi chạy `tutor/run.py`. Khi thử bằng Expo Go qua Wi-Fi, dùng Metro proxy và để tutor chạy trên cùng máy với Metro.
+
 ## Chạy thử trên Windows
 
 Trong thư mục mobile, chạy npm ci và sao chép .env.example thành .env.local.
@@ -17,9 +27,18 @@ npm run web
 
 Khi Android SDK đã được cài, mở máy ảo rồi chạy `npm run android` để build và cài app Android riêng của nhóm. Dùng `npm run typecheck` và `npx expo lint` để kiểm tra mã.
 
+## Bật đăng nhập Google
+
+1. Trong Google Cloud → Google Auth Platform, cấu hình Branding và Audience. Nếu ứng dụng ở chế độ Testing, thêm email người thử vào Test users.
+2. Tạo OAuth client loại **Web application**. Trong **Authorized redirect URIs**, thêm `https://jjgirecuxjrrxarwfvfb.supabase.co/auth/v1/callback`.
+3. Trong Supabase của **lingocraft-dev**, mở **Authentication → Sign In / Providers → Google**, bật provider, nhập Client ID và Client Secret rồi lưu. Client Secret chỉ lưu trong cấu hình provider.
+4. Trong **Authentication → URL Configuration → Redirect URLs**, thêm `lingocraft://auth/callback` cho bản native và URL gốc chính xác của bản web có dấu / cuối, ví dụ `http://localhost:8081/`. Với web đã triển khai, dùng tên miền HTTPS thật.
+5. Với Expo Go trên iPhone, thêm `exp://lingocraft/auth/callback` vào Redirect URLs trong Supabase. Mở dự án bằng QR của Metro, nhấn **Tiếp tục với Google** và hoàn tất trong cửa sổ đăng nhập đang mở. Khi cần, nút **Dùng mã ghép nối với máy tính** vẫn mở luồng dự phòng. Thêm `http://localhost:<cổng Metro>/expo-login/callback` cho luồng dự phòng và nhập mã tám chữ số tại địa chỉ máy tính hiển thị trong app.
+6. Bản web dùng Google trực tiếp. Bản cài riêng trên iOS hoặc Android dùng scheme `lingocraft` và mở Google trên cùng thiết bị.
+
 ## Kiểm tra US-01
 
-1. Bấm Bắt đầu học ngay khi email trống. Kiểm tra lỗi tiếng Việt dưới ô email.
+1. Bấm Tạo tài khoản khi email trống. Kiểm tra lỗi tiếng Việt dưới ô email.
 2. Đăng ký bằng email thử và chọn lộ trình. Nếu Supabase yêu cầu xác nhận email, xác nhận trong hộp thư rồi đăng nhập lại.
 3. Đối chiếu tên lộ trình, XP, chuỗi ngày và tim với hàng tương ứng trong public.profiles. Đăng xuất rồi đăng nhập lại để kiểm tra khôi phục.
 
@@ -32,7 +51,11 @@ Database lingocraft-dev đã áp dụng lesson-practice.sql và có 4 bài mẫu
 
 ## Bản demo Vibe Code
 
-Database mẫu có 5 bài, 25 câu hỏi, 3 lộ trình. Với database mới, sau hai script ban đầu chạy lần lượt các file trong 04-architecture: practice-and-friends.sql, mistake-context-and-directions.sql, starter-tutor-hints.sql. Các script là migration chạy một lần.
+Sau khi dựng schema và áp dụng các migration nền, chạy `expanded-curriculum.sql`, `guided-practice.sql`, `a1-chapter-reviews.sql` rồi `lesson-titles.sql`. Hàm chấm điểm dùng `verified-rewards.sql`, còn bảng tiến độ dùng `resume-and-review.sql`.
+
+Chạy tiếp `04-architecture/track-expansion-1.sql` trong SQL Editor của dự án để thêm 12 chặng, 36 bài và 216 câu vào cuối ba lộ trình. Có thể chạy lại tệp này. Với đủ dữ liệu nền, Giao tiếp hằng ngày có 24 bài, Giao tiếp công sở và Ôn TOEIC/B1 mỗi lộ trình có 17 bài. Khi Supabase đã có các bài mới, app dùng cách lưu tiến độ và tính XP như các bài trước. Trong lúc chờ nhập dữ liệu, bản Expo cho luyện qua dịch vụ tutor và lưu riêng kết quả theo tài khoản trên thiết bị. Các lượt luyện trên thiết bị không được nhập vào bảng XP.
+
+Trong tab Bài học, ba chặng A1 đầu kết thúc bằng bài tổng ôn. Nút **Ôn 5 phút** chọn tối đa năm câu từng sai đến hạn. Trả lời sai sẽ gặp lại sau 10 phút. Mỗi lần nhớ đúng kéo dài khoảng cách thành 1, 3, 7 rồi 14 ngày. Luyện hội thoại trong tab Luyện nói hỗ trợ nhập văn bản và thu tối đa 15 giây mỗi lượt. Trợ giảng cục bộ nhận dạng bản thu, người học có thể sửa lời nhận dạng trước khi gửi.
 
 - **Ôn và nhận phản hồi:** Khi trả lời sai, chọn “Giải thích lỗi sai bằng AI”. 50 tình huống sai của bộ câu hỏi đầu có lời giải thích tiếng Việt soạn sẵn, trả về qua RPC có kiểm tra người học. Câu mới dùng mô hình ngôn ngữ cục bộ. Hết tim có thể ôn lại một câu sai để nhận 1 tim.
 - **Luyện nói:** Nghe mẫu, thu âm tối đa 15 giây rồi kiểm tra các từ nhận dạng được. Điểm là độ khớp với câu mẫu, không đánh giá riêng từng âm vị. Chế độ im lặng tạm ẩn phần luyện nói trong 15 phút.
@@ -51,7 +74,7 @@ python tutor/setup_text.py
 tutor/.venv/Scripts/python tutor/run.py
 ```
 
-Hai script tải mô hình Vosk tiếng Anh, Qwen2.5-1.5B-Instruct Q4 và llama.cpp cho Windows x64. Mô hình và môi trường ảo nằm trong thư mục bị Git bỏ qua. Trợ giảng dùng URL và publishable key ở mobile/.env.local để xác thực phiên Supabase của người học. Âm thanh được xử lý trong bộ nhớ. Khi dùng thiết bị thật qua mạng nội bộ tin cậy, đặt TUTOR_HOST thành địa chỉ LAN của máy chạy trợ giảng rồi khởi động lại dịch vụ; đặt EXPO_PUBLIC_TUTOR_URL=http://<IP-LAN>:8091 cho Expo. Với bản phân phối, dùng HTTPS. Mặc định hai dịch vụ chỉ nghe trên localhost.
+Hai script tải mô hình Vosk tiếng Anh, Qwen3-4B-Instruct-2507 Q4_K_M và llama.cpp cho Windows x64. Mô hình và môi trường ảo nằm trong thư mục bị Git bỏ qua. Trợ giảng dùng URL và publishable key ở mobile/.env.local để xác thực phiên Supabase của người học. Âm thanh được xử lý trong bộ nhớ. Khi dùng thiết bị thật qua mạng nội bộ tin cậy, đặt TUTOR_HOST thành địa chỉ LAN của máy chạy trợ giảng rồi khởi động lại dịch vụ; đặt EXPO_PUBLIC_TUTOR_URL=http://<IP-LAN>:8091 cho Expo. Với bản phân phối, dùng HTTPS. Mặc định hai dịch vụ chỉ nghe trên localhost.
 
 ### Phạm vi nghiệm thu
 

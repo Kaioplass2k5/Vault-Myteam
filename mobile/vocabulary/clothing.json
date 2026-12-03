@@ -1,0 +1,356 @@
+{
+  "id": "clothing",
+  "title": "Trang phục và chất liệu",
+  "words": [
+    {
+      "term": "shirt",
+      "ipa": "/ʃɝt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "áo sơ mi",
+      "example": "He wore a white shirt to the interview."
+    },
+    {
+      "term": "blouse",
+      "ipa": "/blaʊs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "áo kiểu nữ",
+      "example": "Her blue blouse has a small collar."
+    },
+    {
+      "term": "sweater",
+      "ipa": "/ˈswɛtɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "áo len",
+      "example": "I packed a sweater for the cold evenings."
+    },
+    {
+      "term": "cardigan",
+      "ipa": "/ˈkɑrdɪɡən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "áo len mở phía trước",
+      "example": "She buttoned her cardigan before leaving."
+    },
+    {
+      "term": "hoodie",
+      "ipa": "/ˈhʊdi/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "áo nỉ có mũ",
+      "example": "My hoodie has a pocket at the front."
+    },
+    {
+      "term": "jacket",
+      "ipa": "/ˈdʒækɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "áo khoác ngắn",
+      "example": "Take a jacket in case it gets windy."
+    },
+    {
+      "term": "coat",
+      "ipa": "/koʊt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "áo khoác ngoài dài hoặc dày",
+      "example": "I hung my winter coat by the door."
+    },
+    {
+      "term": "raincoat",
+      "ipa": "/ˈreɪnˌkoʊt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "áo mưa",
+      "example": "His raincoat kept him dry on the walk."
+    },
+    {
+      "term": "vest",
+      "ipa": "/vɛst/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "áo gi lê, áo không tay mặc ngoài",
+      "example": "The waiter wore a black vest over his shirt."
+    },
+    {
+      "term": "suit",
+      "ipa": "/suːt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bộ com lê",
+      "example": "He chose a gray suit for the meeting."
+    },
+    {
+      "term": "dress",
+      "ipa": "/drɛs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "váy liền thân",
+      "example": "Her summer dress reaches her knees."
+    },
+    {
+      "term": "skirt",
+      "ipa": "/skɝt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "chân váy",
+      "example": "The skirt has a pocket on each side."
+    },
+    {
+      "term": "pants",
+      "ipa": "/pænts/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "quần dài (tiếng Anh Mỹ)",
+      "example": "These pants are too long for me."
+    },
+    {
+      "term": "jeans",
+      "ipa": "/dʒiːnz/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "quần bò, quần jean",
+      "example": "I wear jeans on weekends."
+    },
+    {
+      "term": "shorts",
+      "ipa": "/ʃɔrts/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "quần ngắn",
+      "example": "He wore shorts for the beach walk."
+    },
+    {
+      "term": "pajamas",
+      "ipa": "/pəˈdʒɑməz/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bộ đồ ngủ",
+      "example": "I put on my pajamas before bed."
+    },
+    {
+      "term": "uniform",
+      "ipa": "/ˈjuːnəˌfɔrm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đồng phục",
+      "example": "Each nurse wears a blue uniform."
+    },
+    {
+      "term": "sock",
+      "ipa": "/sɑk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "chiếc tất",
+      "example": "I found one sock under the bed."
+    },
+    {
+      "term": "boot",
+      "ipa": "/buːt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ủng, giày cao cổ",
+      "example": "Mud stuck to my left boot."
+    },
+    {
+      "term": "sneaker",
+      "ipa": "/ˈsniːkɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "giày thể thao kiểu nhẹ",
+      "example": "A small stone got inside my sneaker."
+    },
+    {
+      "term": "sandal",
+      "ipa": "/ˈsændəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "dép có quai",
+      "example": "The strap on my sandal came loose."
+    },
+    {
+      "term": "slipper",
+      "ipa": "/ˈslɪpɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "dép đi trong nhà",
+      "example": "My dog fell asleep beside my slipper."
+    },
+    {
+      "term": "scarf",
+      "ipa": "/skɑrf/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khăn quàng cổ",
+      "example": "I wrapped a scarf around my neck."
+    },
+    {
+      "term": "glove",
+      "ipa": "/ɡlʌv/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "găng tay",
+      "example": "This glove keeps my fingers warm."
+    },
+    {
+      "term": "belt",
+      "ipa": "/bɛlt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thắt lưng",
+      "example": "He tightened his belt by one hole."
+    },
+    {
+      "term": "tie",
+      "ipa": "/taɪ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cà vạt",
+      "example": "She chose a red tie for the performance."
+    },
+    {
+      "term": "hat",
+      "ipa": "/hæt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "mũ, nón",
+      "example": "My straw hat keeps the sun off my face."
+    },
+    {
+      "term": "collar",
+      "ipa": "/ˈkɑlɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cổ áo",
+      "example": "The collar of this shirt is too tight."
+    },
+    {
+      "term": "sleeve",
+      "ipa": "/sliːv/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tay áo",
+      "example": "The sleeve reaches my wrist."
+    },
+    {
+      "term": "cuff",
+      "ipa": "/kʌf/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cổ tay áo",
+      "example": "Fasten the button on your cuff."
+    },
+    {
+      "term": "pocket",
+      "ipa": "/ˈpɑkɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "túi trên quần áo",
+      "example": "I put the key in my coat pocket."
+    },
+    {
+      "term": "button",
+      "ipa": "/ˈbʌtən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cúc áo, khuy",
+      "example": "One button fell off my coat."
+    },
+    {
+      "term": "zipper",
+      "ipa": "/ˈzɪpɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khóa kéo",
+      "example": "The zipper on my jacket is stuck."
+    },
+    {
+      "term": "hem",
+      "ipa": "/hɛm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "gấu áo hoặc gấu quần, váy",
+      "example": "The tailor shortened the hem of my dress."
+    },
+    {
+      "term": "seam",
+      "ipa": "/siːm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đường may nối hai mảnh vải",
+      "example": "The seam under the arm has split."
+    },
+    {
+      "term": "fabric",
+      "ipa": "/ˈfæbrɪk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vải may",
+      "example": "Touch the fabric to feel how soft it is."
+    },
+    {
+      "term": "cotton",
+      "ipa": "/ˈkɑtən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bông, vải bông",
+      "example": "This shirt is made of cotton."
+    },
+    {
+      "term": "wool",
+      "ipa": "/wʊl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "len từ lông động vật",
+      "example": "The sweater is made of soft wool."
+    },
+    {
+      "term": "silk",
+      "ipa": "/sɪlk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "lụa",
+      "example": "The scarf is made of pure silk."
+    },
+    {
+      "term": "denim",
+      "ipa": "/ˈdɛnɪm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vải bò, vải jean",
+      "example": "The tailor used dark denim for the jacket."
+    },
+    {
+      "term": "linen",
+      "ipa": "/ˈlɪnən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vải lanh",
+      "example": "The jacket is made of light linen."
+    },
+    {
+      "term": "leather",
+      "ipa": "/ˈlɛðɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "da thuộc",
+      "example": "The belt is made of brown leather."
+    },
+    {
+      "term": "striped",
+      "ipa": "/straɪpt/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "có sọc",
+      "example": "He wears a striped shirt on Fridays."
+    },
+    {
+      "term": "plain",
+      "ipa": "/pleɪn/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "trơn, không có hoa văn",
+      "example": "A plain scarf goes well with this patterned coat."
+    },
+    {
+      "term": "loose",
+      "ipa": "/luːs/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "rộng, không bó sát",
+      "example": "I prefer loose pants in hot weather."
+    },
+    {
+      "term": "snug",
+      "ipa": "/snʌɡ/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "ôm vừa vặn",
+      "example": "The gloves feel snug around my fingers."
+    },
+    {
+      "term": "casual",
+      "ipa": "/ˈkæʒuəl/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "thoải mái, không trang trọng (trang phục)",
+      "example": "We wear casual clothes at home."
+    },
+    {
+      "term": "wear",
+      "ipa": "/wɛr/",
+      "partOfSpeech": "Động từ",
+      "meaning": "mặc, mang trên người",
+      "example": "I wear a uniform at work."
+    },
+    {
+      "term": "sew",
+      "ipa": "/soʊ/",
+      "partOfSpeech": "Động từ",
+      "meaning": "khâu, may",
+      "example": "Can you sew this button back on?"
+    },
+    {
+      "term": "iron",
+      "ipa": "/ˈaɪɚn/",
+      "partOfSpeech": "Động từ",
+      "meaning": "là, ủi quần áo",
+      "example": "I iron my shirt before each interview."
+    }
+  ]
+}

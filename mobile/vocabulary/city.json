@@ -1,0 +1,356 @@
+{
+  "id": "city",
+  "title": "Đi lại trong thành phố",
+  "words": [
+    {
+      "term": "stop",
+      "ipa": "/stɑp/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "điểm dừng xe",
+      "example": "The next bus stop is near the library."
+    },
+    {
+      "term": "left",
+      "ipa": "/lɛft/",
+      "partOfSpeech": "Trạng từ",
+      "meaning": "về bên trái",
+      "example": "Turn left after the bridge."
+    },
+    {
+      "term": "opposite",
+      "ipa": "/ˈɑpəzɪt/",
+      "partOfSpeech": "Giới từ",
+      "meaning": "đối diện với",
+      "example": "The park is opposite the museum."
+    },
+    {
+      "term": "ticket",
+      "ipa": "/ˈtɪkɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vé",
+      "example": "Keep your train ticket until you leave the station."
+    },
+    {
+      "term": "exit",
+      "ipa": "/ˈɛɡzɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "lối ra",
+      "example": "Follow the signs to the nearest exit."
+    },
+    {
+      "term": "rush",
+      "ipa": "/rʌʃ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đợt đông người hoặc xe cộ",
+      "example": "The morning rush starts around seven."
+    },
+    {
+      "term": "avenue",
+      "ipa": "/ˈævənuː/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đại lộ",
+      "example": "Trees line the avenue leading to the park."
+    },
+    {
+      "term": "street",
+      "ipa": "/striːt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phố, đường phố",
+      "example": "Our street is closed to cars on Sundays."
+    },
+    {
+      "term": "alley",
+      "ipa": "/ˈæli/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ngõ hẹp, hẻm",
+      "example": "A narrow alley runs behind the shops."
+    },
+    {
+      "term": "lane",
+      "ipa": "/leɪn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "làn đường",
+      "example": "Cyclists should stay in the bicycle lane."
+    },
+    {
+      "term": "sidewalk",
+      "ipa": "/ˈsaɪdˌwɔk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vỉa hè",
+      "example": "Please walk on the sidewalk beside the road."
+    },
+    {
+      "term": "crosswalk",
+      "ipa": "/ˈkrɔsˌwɔk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vạch qua đường",
+      "example": "Use the crosswalk near the school."
+    },
+    {
+      "term": "intersection",
+      "ipa": "/ˌɪntɚˈsɛkʃən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "giao lộ",
+      "example": "Turn at the intersection with the traffic lights."
+    },
+    {
+      "term": "corner",
+      "ipa": "/ˈkɔrnɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "góc phố",
+      "example": "The bakery is on the corner of Pine Street."
+    },
+    {
+      "term": "roundabout",
+      "ipa": "/ˈraʊndəˌbaʊt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vòng xuyến",
+      "example": "Take the second exit at the roundabout."
+    },
+    {
+      "term": "bridge",
+      "ipa": "/brɪdʒ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cầu",
+      "example": "A stone bridge connects the two neighborhoods."
+    },
+    {
+      "term": "tunnel",
+      "ipa": "/ˈtʌnəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đường hầm",
+      "example": "The bus goes through a tunnel under the river."
+    },
+    {
+      "term": "subway",
+      "ipa": "/ˈsʌbweɪ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tàu điện ngầm",
+      "example": "The subway is faster than driving downtown."
+    },
+    {
+      "term": "tram",
+      "ipa": "/træm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "xe điện chạy trên đường ray trong phố",
+      "example": "The tram stops outside the art museum."
+    },
+    {
+      "term": "bus",
+      "ipa": "/bʌs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "xe buýt",
+      "example": "My bus comes every ten minutes."
+    },
+    {
+      "term": "taxi",
+      "ipa": "/ˈtæksi/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "xe taxi",
+      "example": "We took a taxi back from the theater."
+    },
+    {
+      "term": "bicycle",
+      "ipa": "/ˈbaɪsɪkəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "xe đạp",
+      "example": "I ride my bicycle to the library."
+    },
+    {
+      "term": "pedestrian",
+      "ipa": "/pəˈdɛstriən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "người đi bộ",
+      "example": "The driver waited for the pedestrian to cross."
+    },
+    {
+      "term": "commuter",
+      "ipa": "/kəˈmjuːtɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "người thường xuyên đi lại giữa nhà và chỗ làm",
+      "example": "Each commuter on this train has a different destination."
+    },
+    {
+      "term": "traffic",
+      "ipa": "/ˈtræfɪk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "lượng xe cộ lưu thông",
+      "example": "There is heavy traffic near the stadium."
+    },
+    {
+      "term": "congestion",
+      "ipa": "/kənˈdʒɛstʃən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tình trạng ùn tắc",
+      "example": "Road repairs caused congestion downtown."
+    },
+    {
+      "term": "detour",
+      "ipa": "/ˈdiːtʊr/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đường vòng thay thế",
+      "example": "Follow the detour while the bridge is closed."
+    },
+    {
+      "term": "route",
+      "ipa": "/ruːt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tuyến đường",
+      "example": "This bus route passes the hospital."
+    },
+    {
+      "term": "fare",
+      "ipa": "/fɛr/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "giá vé phương tiện đi lại",
+      "example": "The bus fare includes one transfer."
+    },
+    {
+      "term": "map",
+      "ipa": "/mæp/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bản đồ",
+      "example": "Find the station on the city map."
+    },
+    {
+      "term": "landmark",
+      "ipa": "/ˈlændˌmɑrk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "địa danh hoặc công trình dễ nhận ra",
+      "example": "The clock tower is a useful landmark."
+    },
+    {
+      "term": "district",
+      "ipa": "/ˈdɪstrɪkt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khu vực, quận",
+      "example": "Most theaters are in the arts district."
+    },
+    {
+      "term": "suburb",
+      "ipa": "/ˈsʌbɝb/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khu ngoại ô",
+      "example": "My parents live in a quiet suburb."
+    },
+    {
+      "term": "neighborhood",
+      "ipa": "/ˈneɪbɚˌhʊd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khu dân cư",
+      "example": "Our neighborhood has two small parks."
+    },
+    {
+      "term": "plaza",
+      "ipa": "/ˈplɑzə/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "quảng trường",
+      "example": "People gather in the plaza for concerts."
+    },
+    {
+      "term": "fountain",
+      "ipa": "/ˈfaʊntən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đài phun nước",
+      "example": "Meet me by the fountain in the square."
+    },
+    {
+      "term": "curb",
+      "ipa": "/kɝb/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "mép vỉa hè",
+      "example": "The taxi pulled up to the curb."
+    },
+    {
+      "term": "sign",
+      "ipa": "/saɪn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "biển chỉ dẫn",
+      "example": "A blue sign points toward the museum."
+    },
+    {
+      "term": "signal",
+      "ipa": "/ˈsɪɡnəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tín hiệu giao thông",
+      "example": "Wait for the green signal before crossing."
+    },
+    {
+      "term": "cross",
+      "ipa": "/krɔs/",
+      "partOfSpeech": "Động từ",
+      "meaning": "băng qua",
+      "example": "We cross the street at the lights."
+    },
+    {
+      "term": "ride",
+      "ipa": "/raɪd/",
+      "partOfSpeech": "Động từ",
+      "meaning": "đi bằng xe",
+      "example": "I ride the bus to work on rainy days."
+    },
+    {
+      "term": "pedal",
+      "ipa": "/ˈpɛdəl/",
+      "partOfSpeech": "Động từ",
+      "meaning": "đạp xe",
+      "example": "We pedal slowly along the river."
+    },
+    {
+      "term": "park",
+      "ipa": "/pɑrk/",
+      "partOfSpeech": "Động từ",
+      "meaning": "đỗ xe",
+      "example": "You can park your car behind the library."
+    },
+    {
+      "term": "yield",
+      "ipa": "/jiːld/",
+      "partOfSpeech": "Động từ",
+      "meaning": "nhường đường",
+      "example": "Drivers must yield to people in the crosswalk."
+    },
+    {
+      "term": "transfer",
+      "ipa": "/trænsˈfɝ/",
+      "partOfSpeech": "Động từ",
+      "meaning": "chuyển tuyến",
+      "example": "We transfer to the green line at Oak Street."
+    },
+    {
+      "term": "straight",
+      "ipa": "/streɪt/",
+      "partOfSpeech": "Trạng từ",
+      "meaning": "thẳng về phía trước",
+      "example": "Go straight until you reach the fountain."
+    },
+    {
+      "term": "nearby",
+      "ipa": "/ˌnɪrˈbaɪ/",
+      "partOfSpeech": "Trạng từ",
+      "meaning": "ở gần đây",
+      "example": "We can catch another bus nearby."
+    },
+    {
+      "term": "north",
+      "ipa": "/nɔrθ/",
+      "partOfSpeech": "Trạng từ",
+      "meaning": "về phía bắc",
+      "example": "Walk north for two blocks."
+    },
+    {
+      "term": "outbound",
+      "ipa": "/ˈaʊtˌbaʊnd/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "đi ra khỏi trung tâm hoặc ga đầu mối",
+      "example": "The outbound bus leaves the city center at noon."
+    },
+    {
+      "term": "inbound",
+      "ipa": "/ˈɪnˌbaʊnd/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "đi về trung tâm hoặc ga đầu mối",
+      "example": "The inbound tram brings commuters downtown."
+    }
+  ]
+}

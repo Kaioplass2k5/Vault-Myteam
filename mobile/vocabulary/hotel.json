@@ -1,0 +1,362 @@
+{
+  "id": "hotel",
+  "title": "Đặt phòng và lưu trú",
+  "words": [
+    {
+      "term": "reservation",
+      "ipa": "/ˌrɛzɚˈveɪʃən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "việc đặt phòng trước",
+      "example": "We have a reservation for two nights.",
+      "usage": "Dùng make a reservation khi đặt trước và confirm a reservation khi xác nhận lại."
+    },
+    {
+      "term": "towel",
+      "ipa": "/ˈtaʊəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khăn lau",
+      "example": "Could I have a clean towel for the pool?"
+    },
+    {
+      "term": "pillow",
+      "ipa": "/ˈpɪloʊ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "gối kê đầu",
+      "example": "There is an extra pillow in the closet."
+    },
+    {
+      "term": "key",
+      "ipa": "/kiː/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "chìa khóa",
+      "example": "Please leave your room key at the front desk."
+    },
+    {
+      "term": "checkout",
+      "ipa": "/ˈtʃɛkˌaʊt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "việc trả phòng",
+      "example": "Checkout is at eleven on Sunday.",
+      "usage": "Checkout viết liền khi làm danh từ. Khi nói về hành động trả phòng, dùng động từ check out."
+    },
+    {
+      "term": "guest",
+      "ipa": "/ɡɛst/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khách lưu trú",
+      "example": "Each guest can borrow a bicycle."
+    },
+    {
+      "term": "lobby",
+      "ipa": "/ˈlɑbi/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sảnh đón khách",
+      "example": "We met our guide in the hotel lobby."
+    },
+    {
+      "term": "receptionist",
+      "ipa": "/rɪˈsɛpʃənɪst/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhân viên lễ tân",
+      "example": "The receptionist gave us a map of the building."
+    },
+    {
+      "term": "suite",
+      "ipa": "/swiːt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phòng hạng sang có khu vực tiếp khách",
+      "example": "Our suite has a sitting room and two bedrooms.",
+      "usage": "Suite và sweet có cùng cách đọc."
+    },
+    {
+      "term": "balcony",
+      "ipa": "/ˈbælkəni/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ban công",
+      "example": "Our balcony looks out over the water."
+    },
+    {
+      "term": "blanket",
+      "ipa": "/ˈblæŋkət/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "chăn đắp",
+      "example": "I asked for a thicker blanket on the second night."
+    },
+    {
+      "term": "sheet",
+      "ipa": "/ʃiːt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ga trải giường",
+      "example": "The staff put a clean sheet on the bed."
+    },
+    {
+      "term": "mattress",
+      "ipa": "/ˈmætrəs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đệm giường",
+      "example": "The mattress in my room feels firm."
+    },
+    {
+      "term": "duvet",
+      "ipa": "/duːˈveɪ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "chăn bông có vỏ tháo rời",
+      "example": "The duvet kept us warm all night."
+    },
+    {
+      "term": "curtain",
+      "ipa": "/ˈkɝtən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "rèm cửa",
+      "example": "The thick curtain keeps the morning light out."
+    },
+    {
+      "term": "wardrobe",
+      "ipa": "/ˈwɔrˌdroʊb/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tủ đựng quần áo",
+      "example": "You can hang your coats in the wardrobe."
+    },
+    {
+      "term": "hanger",
+      "ipa": "/ˈhæŋɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "móc treo quần áo",
+      "example": "I found a wooden hanger in the closet."
+    },
+    {
+      "term": "bathtub",
+      "ipa": "/ˈbæθˌtʌb/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bồn tắm",
+      "example": "This room has a bathtub and a separate shower."
+    },
+    {
+      "term": "shampoo",
+      "ipa": "/ʃæmˈpuː/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "dầu gội đầu",
+      "example": "The bathroom has a small bottle of shampoo."
+    },
+    {
+      "term": "soap",
+      "ipa": "/soʊp/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "xà phòng",
+      "example": "There is fresh soap beside the sink.",
+      "usage": "Soap thường không đếm được. Một bánh xà phòng là a bar of soap."
+    },
+    {
+      "term": "bathrobe",
+      "ipa": "/ˈbæθˌroʊb/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "áo choàng tắm",
+      "example": "A soft bathrobe was hanging behind the door."
+    },
+    {
+      "term": "nightstand",
+      "ipa": "/ˈnaɪtstænd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tủ đầu giường",
+      "example": "There is a reading lamp on the nightstand."
+    },
+    {
+      "term": "minibar",
+      "ipa": "/ˈmɪniˌbɑr/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tủ đồ uống nhỏ trong phòng",
+      "example": "Drinks from the minibar cost extra."
+    },
+    {
+      "term": "housekeeping",
+      "ipa": "/ˈhaʊsˌkiːpɪŋ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bộ phận dọn phòng",
+      "example": "I called housekeeping for more towels."
+    },
+    {
+      "term": "laundry",
+      "ipa": "/ˈlɔndri/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "quần áo cần giặt",
+      "example": "Place your laundry in the bag by the door."
+    },
+    {
+      "term": "concierge",
+      "ipa": "/ˌkɑnsiˈɛrʒ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhân viên hỗ trợ khách tại khách sạn",
+      "example": "The concierge helped us book a local tour."
+    },
+    {
+      "term": "bellhop",
+      "ipa": "/ˈbɛlˌhɑp/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhân viên xách hành lý ở khách sạn",
+      "example": "The bellhop carried our suitcases upstairs."
+    },
+    {
+      "term": "elevator",
+      "ipa": "/ˈɛləˌveɪtɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thang máy",
+      "example": "Take the elevator to the fifth floor."
+    },
+    {
+      "term": "staircase",
+      "ipa": "/ˈstɛrˌkeɪs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cầu thang bộ",
+      "example": "A narrow staircase leads to the roof."
+    },
+    {
+      "term": "hallway",
+      "ipa": "/ˈhɔlˌweɪ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hành lang",
+      "example": "Our rooms are at opposite ends of the hallway."
+    },
+    {
+      "term": "courtyard",
+      "ipa": "/ˈkɔrtˌjɑrd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sân trong",
+      "example": "Guests eat breakfast in the courtyard."
+    },
+    {
+      "term": "terrace",
+      "ipa": "/ˈtɛrəs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khu sân hiên",
+      "example": "The terrace has tables and a view of the park."
+    },
+    {
+      "term": "sauna",
+      "ipa": "/ˈsɔnə/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phòng xông hơi khô",
+      "example": "The sauna opens after breakfast."
+    },
+    {
+      "term": "pool",
+      "ipa": "/puːl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hồ bơi",
+      "example": "Children must use the pool with an adult."
+    },
+    {
+      "term": "amenity",
+      "ipa": "/əˈmɛnəti/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tiện nghi phục vụ khách",
+      "example": "Free laundry is a useful amenity for long stays."
+    },
+    {
+      "term": "hostel",
+      "ipa": "/ˈhɑstəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhà nghỉ có phòng ở ghép",
+      "example": "Our hostel has shared rooms for six people."
+    },
+    {
+      "term": "motel",
+      "ipa": "/moʊˈtɛl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhà nghỉ bên đường cho khách đi ô tô",
+      "example": "We spent the night at a motel near the highway."
+    },
+    {
+      "term": "inn",
+      "ipa": "/ɪn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "quán trọ nhỏ",
+      "example": "The old inn has only five rooms."
+    },
+    {
+      "term": "resort",
+      "ipa": "/rɪˈzɔrt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khu nghỉ dưỡng",
+      "example": "The resort offers swimming lessons by the beach."
+    },
+    {
+      "term": "vacancy",
+      "ipa": "/ˈveɪkənsi/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phòng còn trống để cho thuê",
+      "example": "The inn has one vacancy for tonight."
+    },
+    {
+      "term": "occupancy",
+      "ipa": "/ˈɑkjəpənsi/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tỷ lệ phòng có khách",
+      "example": "Hotel occupancy reached ninety percent in July."
+    },
+    {
+      "term": "nightly",
+      "ipa": "/ˈnaɪtli/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "tính theo đêm",
+      "example": "The nightly rate includes breakfast."
+    },
+    {
+      "term": "complimentary",
+      "ipa": "/ˌkɑmpləˈmɛntəri/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "được tặng miễn phí",
+      "example": "Guests receive a complimentary bottle of water.",
+      "usage": "Complimentary thường dùng trước tên đồ uống hoặc dịch vụ được tặng."
+    },
+    {
+      "term": "adjoining",
+      "ipa": "/əˈdʒɔɪnɪŋ/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "liền kề",
+      "example": "The family requested two adjoining rooms.",
+      "usage": "Adjoining rooms ở cạnh nhau. Connecting rooms có cửa thông giữa hai phòng."
+    },
+    {
+      "term": "spacious",
+      "ipa": "/ˈspeɪʃəs/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "rộng rãi",
+      "example": "The room is spacious enough for a family."
+    },
+    {
+      "term": "cozy",
+      "ipa": "/ˈkoʊzi/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "ấm cúng",
+      "example": "We chose a cozy room with a fireplace."
+    },
+    {
+      "term": "vacant",
+      "ipa": "/ˈveɪkənt/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "còn trống",
+      "example": "Is the room at the end of the hall vacant?"
+    },
+    {
+      "term": "reserve",
+      "ipa": "/rɪˈzɝv/",
+      "partOfSpeech": "Động từ",
+      "meaning": "đặt chỗ trước",
+      "example": "Can I reserve a room for Friday night?"
+    },
+    {
+      "term": "extend",
+      "ipa": "/ɪkˈstɛnd/",
+      "partOfSpeech": "Động từ",
+      "meaning": "gia hạn",
+      "example": "We would like to extend our stay by one night."
+    },
+    {
+      "term": "unpack",
+      "ipa": "/ʌnˈpæk/",
+      "partOfSpeech": "Động từ",
+      "meaning": "lấy đồ ra khỏi hành lý",
+      "example": "I'll unpack my suitcase after we find the room."
+    }
+  ]
+}

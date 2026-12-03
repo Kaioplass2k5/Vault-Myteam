@@ -1,0 +1,359 @@
+{
+  "id": "sports",
+  "title": "Thể thao và thi đấu",
+  "words": [
+    {
+      "term": "athlete",
+      "ipa": "/ˈæθliːt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vận động viên",
+      "example": "Each athlete wore a number during the race."
+    },
+    {
+      "term": "coach",
+      "ipa": "/koʊtʃ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "huấn luyện viên",
+      "example": "Our coach showed us how to start faster."
+    },
+    {
+      "term": "teammate",
+      "ipa": "/ˈtiːmˌmeɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đồng đội",
+      "example": "My teammate caught the ball near the goal."
+    },
+    {
+      "term": "opponent",
+      "ipa": "/əˈpoʊnənt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đối thủ",
+      "example": "Her opponent served the first ball."
+    },
+    {
+      "term": "captain",
+      "ipa": "/ˈkæptən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đội trưởng",
+      "example": "The captain led the team onto the field."
+    },
+    {
+      "term": "referee",
+      "ipa": "/ˌrɛfəˈriː/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "trọng tài",
+      "example": "The referee stopped the game after a foul."
+    },
+    {
+      "term": "spectator",
+      "ipa": "/ˈspɛkˌteɪtɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khán giả tại trận đấu",
+      "example": "One spectator waved a flag as the runners passed."
+    },
+    {
+      "term": "stadium",
+      "ipa": "/ˈsteɪdiəm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sân vận động",
+      "example": "The stadium was full before the final began."
+    },
+    {
+      "term": "court",
+      "ipa": "/kɔrt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sân chơi có vạch giới hạn",
+      "example": "We share the basketball court with another school."
+    },
+    {
+      "term": "track",
+      "ipa": "/træk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đường chạy",
+      "example": "She ran two laps around the track."
+    },
+    {
+      "term": "sprinter",
+      "ipa": "/ˈsprɪntɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vận động viên chạy nước rút",
+      "example": "The sprinter trained for the hundred-meter race."
+    },
+    {
+      "term": "goal",
+      "ipa": "/ɡoʊl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bàn thắng",
+      "example": "Their first goal came just before halftime."
+    },
+    {
+      "term": "net",
+      "ipa": "/nɛt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "lưới thể thao",
+      "example": "The tennis ball hit the net."
+    },
+    {
+      "term": "racket",
+      "ipa": "/ˈrækɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vợt",
+      "example": "I use a lighter racket when I play tennis."
+    },
+    {
+      "term": "bat",
+      "ipa": "/bæt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "gậy đánh bóng",
+      "example": "He picked up a wooden bat before stepping up to the plate."
+    },
+    {
+      "term": "shuttlecock",
+      "ipa": "/ˈʃʌtəlkɑk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "quả cầu lông",
+      "example": "The shuttlecock landed just inside the line."
+    },
+    {
+      "term": "helmet",
+      "ipa": "/ˈhɛlmət/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "mũ bảo hộ",
+      "example": "Always wear a helmet when you cycle on this track."
+    },
+    {
+      "term": "jersey",
+      "ipa": "/ˈdʒɝzi/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "áo đấu",
+      "example": "Her jersey has the number nine on the back."
+    },
+    {
+      "term": "goggles",
+      "ipa": "/ˈɡɑɡəlz/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "kính bảo hộ ôm sát mắt",
+      "example": "My goggles keep the pool water out of my eyes.",
+      "usage": "Dùng a pair of goggles để nói về một chiếc kính bơi hoặc kính bảo hộ."
+    },
+    {
+      "term": "whistle",
+      "ipa": "/ˈwɪsəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "còi",
+      "example": "The players froze when they heard the whistle."
+    },
+    {
+      "term": "trophy",
+      "ipa": "/ˈtroʊfi/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cúp chiến thắng",
+      "example": "The winning team lifted the trophy together."
+    },
+    {
+      "term": "medal",
+      "ipa": "/ˈmɛdəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "huy chương",
+      "example": "She won a silver medal in the relay."
+    },
+    {
+      "term": "tournament",
+      "ipa": "/ˈtɝnəmənt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "giải đấu gồm nhiều trận",
+      "example": "Eight clubs entered the tennis tournament."
+    },
+    {
+      "term": "championship",
+      "ipa": "/ˈtʃæmpiənˌʃɪp/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "giải vô địch",
+      "example": "The city will host the swimming championship in July."
+    },
+    {
+      "term": "final",
+      "ipa": "/ˈfaɪnəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "trận chung kết",
+      "example": "Our team reached the final for the first time."
+    },
+    {
+      "term": "semifinal",
+      "ipa": "/ˌsɛmiˈfaɪnəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "trận bán kết",
+      "example": "The winner of this semifinal will play on Sunday."
+    },
+    {
+      "term": "match",
+      "ipa": "/mætʃ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "trận đấu",
+      "example": "The match lasted almost two hours."
+    },
+    {
+      "term": "score",
+      "ipa": "/skɔr/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tỷ số",
+      "example": "The score was two to one at halftime."
+    },
+    {
+      "term": "draw",
+      "ipa": "/drɔ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "kết quả hòa",
+      "example": "The match ended in a draw.",
+      "usage": "Trong Anh-Mỹ, tie cũng thường chỉ một kết quả hòa."
+    },
+    {
+      "term": "foul",
+      "ipa": "/faʊl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "lỗi phạm luật khi thi đấu",
+      "example": "Pushing another player is a foul."
+    },
+    {
+      "term": "penalty",
+      "ipa": "/ˈpɛnəlti/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hình phạt do phạm luật",
+      "example": "The team received a penalty for wasting time."
+    },
+    {
+      "term": "halftime",
+      "ipa": "/ˈhæfˌtaɪm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "giờ nghỉ giữa hai hiệp",
+      "example": "The players changed shirts at halftime."
+    },
+    {
+      "term": "timeout",
+      "ipa": "/ˈtaɪmaʊt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thời gian tạm dừng để hội ý",
+      "example": "The coach called a timeout to discuss the next play."
+    },
+    {
+      "term": "lap",
+      "ipa": "/læp/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "một vòng đường đua",
+      "example": "The bell rang at the start of the last lap."
+    },
+    {
+      "term": "relay",
+      "ipa": "/ˈriːleɪ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cuộc đua tiếp sức",
+      "example": "Each swimmer in the relay swam one hundred meters."
+    },
+    {
+      "term": "sprint",
+      "ipa": "/sprɪnt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "chạy nước rút",
+      "example": "The runners sprint toward the finish line."
+    },
+    {
+      "term": "jog",
+      "ipa": "/dʒɑɡ/",
+      "partOfSpeech": "Động từ",
+      "meaning": "chạy chậm",
+      "example": "We jog around the field before practice."
+    },
+    {
+      "term": "stretch",
+      "ipa": "/strɛtʃ/",
+      "partOfSpeech": "Động từ",
+      "meaning": "kéo giãn cơ",
+      "example": "The dancers stretch their legs before training."
+    },
+    {
+      "term": "dribble",
+      "ipa": "/ˈdrɪbəl/",
+      "partOfSpeech": "Động từ",
+      "meaning": "dẫn bóng",
+      "example": "Can you dribble the ball with your left hand?"
+    },
+    {
+      "term": "serve",
+      "ipa": "/sɝv/",
+      "partOfSpeech": "Động từ",
+      "meaning": "giao bóng",
+      "example": "You serve first in this tennis game."
+    },
+    {
+      "term": "shoot",
+      "ipa": "/ʃuːt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "sút bóng",
+      "example": "The striker had space to shoot from the edge of the box."
+    },
+    {
+      "term": "defend",
+      "ipa": "/dɪˈfɛnd/",
+      "partOfSpeech": "Động từ",
+      "meaning": "phòng thủ",
+      "example": "The whole team helps defend the goal."
+    },
+    {
+      "term": "compete",
+      "ipa": "/kəmˈpiːt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "thi đấu",
+      "example": "Four schools compete in the relay each spring."
+    },
+    {
+      "term": "qualify",
+      "ipa": "/ˈkwɑləˌfaɪ/",
+      "partOfSpeech": "Động từ",
+      "meaning": "giành quyền vào vòng tiếp theo",
+      "example": "The team needs one more win to qualify for the finals."
+    },
+    {
+      "term": "stamina",
+      "ipa": "/ˈstæmənə/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sức bền",
+      "example": "Long runs help build stamina for a marathon."
+    },
+    {
+      "term": "agility",
+      "ipa": "/əˈdʒɪləti/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sự nhanh nhẹn",
+      "example": "The drill tests a player's agility on a tight turn."
+    },
+    {
+      "term": "balance",
+      "ipa": "/ˈbæləns/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khả năng giữ thăng bằng",
+      "example": "The gymnast kept her balance on the narrow beam."
+    },
+    {
+      "term": "warmup",
+      "ipa": "/ˈwɔrmˌʌp/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phần khởi động",
+      "example": "The coach began the warmup with a slow jog.",
+      "usage": "Warmup là cách viết danh từ trong Anh-Mỹ. Động từ warm up viết tách."
+    },
+    {
+      "term": "indoor",
+      "ipa": "/ˈɪnˌdɔr/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "trong nhà",
+      "example": "We use the indoor court when it rains."
+    },
+    {
+      "term": "competitive",
+      "ipa": "/kəmˈpɛtətɪv/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "có tính cạnh tranh",
+      "example": "The league has become more competitive this season."
+    }
+  ]
+}

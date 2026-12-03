@@ -1,0 +1,254 @@
+{
+  "be": {
+    "goal": "Giới thiệu nghề và hỏi người khác có ở đúng địa điểm hay không.",
+    "a": "Are you a guide? — Bạn là hướng dẫn viên à?",
+    "b": "Do you guide visitors? — Bạn có hướng dẫn khách không?",
+    "reason": "Ở câu đầu, guide là danh từ chỉ nghề nên cần be và mạo từ a. Ở câu sau, guide là hành động; do giúp tạo câu hỏi.",
+    "task": "Giới thiệu Lan là bác sĩ rồi hỏi xem cô ấy có đang ở nhà không.",
+    "model": "Lan is a doctor. Is she at home?",
+    "check": "Nghề số ít có a/an. Câu hỏi về vị trí đưa is lên trước she."
+  },
+  "present": {
+    "goal": "Mô tả lịch thường lệ của một người và một nhóm.",
+    "a": "The bakery opens at six. — Tiệm bánh mở lúc sáu giờ.",
+    "b": "The bakers open the shop at six. — Những người thợ mở cửa hàng lúc sáu giờ.",
+    "reason": "Xác định ai thực hiện hành động. Bakery là một cửa hàng; bakers là nhiều người. Cụm at six không quyết định đuôi của động từ.",
+    "task": "Viết về một việc em trai bạn làm mỗi sáng rồi phủ định việc đó vào Chủ nhật.",
+    "model": "My brother cooks every morning except Sunday. He doesn’t cook on Sundays.",
+    "check": "Kiểm tra cooks trong câu khẳng định và cook sau doesn’t."
+  },
+  "questions": {
+    "goal": "Hỏi về một hoạt động và phân biệt người làm với người nhận hành động.",
+    "a": "Who calls Mai? — Ai gọi Mai?",
+    "b": "Who does Mai call? — Mai gọi ai?",
+    "reason": "Khi who đã là chủ ngữ, câu hỏi thông thường không thêm do. Khi Mai là chủ ngữ, dùng does, còn call ở nguyên mẫu.",
+    "task": "Bạn muốn biết Nam giúp ai sau giờ học. Viết câu hỏi, rồi đổi thành câu hỏi ai giúp Nam.",
+    "model": "Who does Nam help after school? Who helps Nam after school?",
+    "check": "Khoanh chủ ngữ ở mỗi câu. Chỉ câu có Nam làm chủ ngữ cần does."
+  },
+  "quantity": {
+    "goal": "Hỏi đúng về số đơn vị, lượng và giá tiền.",
+    "a": "How much coffee is left? — Còn bao nhiêu cà phê?",
+    "b": "How many cups are left? — Còn bao nhiêu chiếc tách?",
+    "reason": "Coffee chỉ chất lỏng nên dùng much. Cups là đơn vị đếm được nên dùng many và are. How much is this coffee? trong ngữ cảnh mua hàng thường hỏi giá.",
+    "task": "Hỏi bạn cùng phòng còn bao nhiêu gạo và cần mua mấy túi.",
+    "model": "How much rice is left? How many bags should we buy?",
+    "check": "Rice đi với much, bags ở số nhiều và đi với many."
+  },
+  "time": {
+    "goal": "Nói chính xác một buổi hẹn theo ngày, buổi và giờ.",
+    "a": "I study in the evening. — Tôi học vào buổi tối.",
+    "b": "I have a test on Friday evening. — Tôi có bài kiểm tra tối thứ Sáu.",
+    "reason": "Một buổi nói chung dùng in. Thêm Friday biến nó thành buổi cụ thể nên dùng on. Muốn thêm giờ, có thể nối at seven.",
+    "task": "Viết thông báo lớp bắt đầu lúc chín giờ sáng thứ Hai.",
+    "model": "The class starts at nine on Monday morning.",
+    "check": "Tách hai mốc: at nine chỉ giờ, on Monday morning chỉ buổi cụ thể."
+  },
+  "articles": {
+    "goal": "Giới thiệu vật mới, nhắc lại vật đó và nói khái quát về một nhóm.",
+    "a": "I need a key. — Tôi cần một chiếc chìa khóa.",
+    "b": "I need the key to room 12. — Tôi cần chiếc chìa khóa phòng 12.",
+    "reason": "A giới thiệu một vật chưa xác định với người nghe. The dùng khi thông tin đủ để nhận diện. Khi nói chung ở số nhiều, có thể bỏ mạo từ: Keys are easy to lose.",
+    "task": "Viết hai câu về việc mua một quyển sách rồi mô tả chính quyển đó.",
+    "model": "I bought a book. The book is about birds.",
+    "check": "Lần đầu giới thiệu một danh từ đếm được số ít. Lần sau người đọc đã biết quyển nào."
+  },
+  "pronouns": {
+    "goal": "Giữ đúng vai của từng người khi kể lại cuộc gọi.",
+    "a": "She called him. — Cô ấy gọi anh ấy.",
+    "b": "He called her. — Anh ấy gọi cô ấy.",
+    "reason": "Muốn đổi người gọi, phải đổi cả vị trí lẫn dạng đại từ. Sau giới từ cũng dùng dạng tân ngữ, như from him.",
+    "task": "Thay tên bằng đại từ trong hai câu: Lan thanked Minh. Minh smiled at Lan.",
+    "model": "She thanked him. He smiled at her.",
+    "check": "She/he đứng trước động từ. Him/her đứng sau động từ hoặc giới từ."
+  },
+  "possessives": {
+    "goal": "Trả lại đồ thất lạc và nói rõ đồ của ai.",
+    "a": "This is their suitcase. — Đây là va li của họ.",
+    "b": "This suitcase is theirs. — Chiếc va li này là của họ.",
+    "reason": "Their cần danh từ theo sau. Theirs đã đại diện cho cả cụm their suitcase. Không thêm dấu nháy vào theirs.",
+    "task": "Viết hai cách nói “Đây là chìa khóa của chúng tôi” với our và ours.",
+    "model": "This is our key. This key is ours.",
+    "check": "Sau our có key; sau ours có thể kết thúc câu."
+  },
+  "there": {
+    "goal": "Giới thiệu vật ở một nơi, rồi mô tả vật người nghe đã biết.",
+    "a": "There is a lift near reception. — Có một thang máy gần quầy lễ tân.",
+    "b": "The lift is near reception. — Thang máy ở gần quầy lễ tân.",
+    "reason": "Câu đầu trả lời “Ở đó có gì?”. Câu sau trả lời “Thang máy ở đâu?”. Phủ định khi giới thiệu số nhiều có thể dùng There aren’t any…",
+    "task": "Mô tả một phòng có hai ghế nhưng không có bàn.",
+    "model": "There are two chairs, but there isn’t a table.",
+    "check": "Chia be theo chairs và a table ở từng vế."
+  },
+  "continuous": {
+    "goal": "Phân biệt công việc thường lệ với việc tạm thời trong tuần này.",
+    "a": "Hoa works in Hue. — Hoa làm việc ở Huế.",
+    "b": "Hoa is working in Hanoi this week. — Tuần này Hoa đang làm việc ở Hà Nội.",
+    "reason": "Tiếp diễn còn diễn tả giai đoạn tạm thời bao quanh hiện tại. Người nói có thể nói câu thứ hai ngay cả khi Hoa đang nghỉ trưa.",
+    "task": "Viết nơi bạn thường học và nơi bạn đang học tạm trong tuần.",
+    "model": "I usually study at home. This week I’m studying at the library.",
+    "check": "Câu đầu mô tả thói quen. Câu sau cần be và V-ing."
+  },
+  "past": {
+    "goal": "Kể lại hành động đã kết thúc và hỏi chi tiết về nó.",
+    "a": "We took the train yesterday. — Hôm qua chúng tôi đi tàu.",
+    "b": "Did you take the train yesterday? — Hôm qua bạn có đi tàu không?",
+    "reason": "Trong câu hỏi, did mang dấu hiệu quá khứ nên took trở về take. Với be, đảo was/were trực tiếp.",
+    "task": "Kể việc Mai mua vé hôm qua rồi hỏi cô ấy mua vé ở đâu.",
+    "model": "Mai bought a ticket yesterday. Where did she buy it?",
+    "check": "Bought trong lời kể trở về buy sau did."
+  },
+  "past-cont": {
+    "goal": "Kể một việc đang diễn ra làm nền cho một sự kiện ngắn.",
+    "a": "I was cooking when the lights went out. — Tôi đang nấu thì mất điện.",
+    "b": "I cooked after the lights came back on. — Tôi nấu ăn sau khi có điện lại.",
+    "reason": "Câu đầu đặt người nghe vào giữa việc nấu. Câu sau sắp hai việc theo thứ tự. When không tự quyết định thì; phải xét quan hệ thời gian.",
+    "task": "Kể bạn đang đợi xe buýt thì trời bắt đầu mưa.",
+    "model": "I was waiting for the bus when it started to rain.",
+    "check": "Việc đang diễn ra dùng was waiting; sự kiện xen vào dùng started."
+  },
+  "future": {
+    "goal": "Chọn cách nói tương lai theo ý định và bằng chứng hiện tại.",
+    "a": "I’ll get the door. — Để tôi ra mở cửa.",
+    "b": "Look at those clouds. It’s going to rain. — Nhìn mây kìa. Trời sắp mưa.",
+    "reason": "Câu đầu là quyết định khi nghe chuông. Câu thứ hai dự đoán dựa trên dấu hiệu nhìn thấy. Will cũng có thể dự đoán; ngữ cảnh cho biết người nói muốn nhấn điều gì.",
+    "task": "Bạn đã lên kế hoạch thăm Huế. Sau đó một người nhờ xách túi và bạn đồng ý ngay. Viết hai lời đáp.",
+    "model": "I’m going to visit Hue. I’ll carry your bag.",
+    "check": "Kế hoạch có sẵn dùng be going to. Lời nhận giúp tự nhiên với I’ll."
+  },
+  "perfect": {
+    "goal": "Chọn thì để hỏi trải nghiệm và để hỏi lúc sự việc xảy ra.",
+    "a": "Have you visited Hue? — Bạn đã từng đến Huế chưa?",
+    "b": "When did you visit Hue? — Bạn đã đến Huế khi nào?",
+    "reason": "Câu đầu xét trải nghiệm tính đến hiện tại. Câu sau hỏi một dịp đã kết thúc. Không ghép present perfect với yesterday để định thời điểm của chính hành động đó.",
+    "task": "Hỏi bạn đã từng đi máy bay chưa, rồi hỏi chuyến đầu tiên diễn ra khi nào.",
+    "model": "Have you ever flown? When did you first fly?",
+    "check": "Dùng flown sau have và fly sau did. Câu thứ hai hỏi thời điểm quá khứ."
+  },
+  "modals": {
+    "goal": "Phân biệt lời khuyên, lệnh cấm và việc tùy chọn.",
+    "a": "You mustn’t enter. — Bạn bị cấm vào.",
+    "b": "You don’t have to enter. — Bạn không bắt buộc phải vào.",
+    "reason": "Mustn’t loại bỏ quyền thực hiện hành động. Don’t have to cho phép lựa chọn. Should nhẹ hơn must khi đưa lời khuyên.",
+    "task": "Viết hai nội quy: cấm hút thuốc và được phép bỏ qua phần giới thiệu.",
+    "model": "You mustn’t smoke. You don’t have to attend the introduction.",
+    "check": "Câu đầu là lệnh cấm, câu sau vẫn cho phép tham dự."
+  },
+  "imperative": {
+    "goal": "Đưa chỉ dẫn ngắn có xét đến người nghe.",
+    "a": "Take a seat, please. — Mời bạn ngồi.",
+    "b": "Let’s take a seat. — Chúng ta ngồi xuống nhé.",
+    "reason": "Mệnh lệnh hướng tới người nghe nên thường lược you. Let’s bao gồm cả người nói. Với lời nhờ có thể dùng Could you…? để mềm hơn.",
+    "task": "Hướng dẫn khách mở trang hai và nhắc họ đừng viết lên sách.",
+    "model": "Open the book to page two, please. Don’t write in it.",
+    "check": "Mở đầu bằng động từ nguyên mẫu. Phần cấm dùng don’t + nguyên mẫu."
+  },
+  "place": {
+    "goal": "Mô tả vị trí và đích đến khi chỉ đường.",
+    "a": "She is at the station. — Cô ấy đang ở nhà ga.",
+    "b": "She is walking to the station. — Cô ấy đang đi bộ tới nhà ga.",
+    "reason": "At xem nhà ga như một địa điểm. In the station cụ thể hơn, nghĩa là bên trong. To đi với hành động di chuyển đến đích.",
+    "task": "Nói rằng bạn đang ở trong ngân hàng rồi sẽ đi bộ tới bảo tàng.",
+    "model": "I’m in the bank. I’ll walk to the museum.",
+    "check": "Giới từ đầu trả lời “ở đâu”, giới từ sau trả lời “tới đâu”."
+  },
+  "adj-adv": {
+    "goal": "Chọn dạng từ để mô tả chủ thể hoặc cách làm việc.",
+    "a": "The driver is careful. — Tài xế cẩn thận.",
+    "b": "The driver drives carefully. — Tài xế lái xe cẩn thận.",
+    "reason": "Sau be, careful mô tả người. Carefully bổ nghĩa cho drives. Với động từ nối như seem hoặc feel, tính từ có thể mô tả chủ ngữ.",
+    "task": "Viết hai câu để khen giọng hát của Lan, một câu dùng good, câu kia dùng well.",
+    "model": "Lan is a good singer. She sings well.",
+    "check": "Good bổ nghĩa cho singer. Well trả lời câu hỏi cô ấy hát như thế nào."
+  },
+  "comparatives": {
+    "goal": "So sánh hai lựa chọn rồi chọn một phương án trong cả nhóm.",
+    "a": "Room A is quieter than room B. — Phòng A yên tĩnh hơn phòng B.",
+    "b": "Room A is the quietest of the three. — A yên tĩnh nhất trong ba phòng.",
+    "reason": "Than dẫn đối tượng so sánh. Of the three xác định nhóm để tìm cực trị. Khi hai lựa chọn ngang nhau, dùng as quiet as.",
+    "task": "So sánh hai vé về giá rồi nói vé nào rẻ nhất trong ba vé.",
+    "model": "Ticket A is cheaper than ticket B. Ticket C is the cheapest of the three.",
+    "check": "Dùng cheaper than cho hai vé và the cheapest cho cả nhóm."
+  },
+  "frequency": {
+    "goal": "Phân biệt mức thường xuyên với số lần cụ thể.",
+    "a": "I often swim. — Tôi thường đi bơi.",
+    "b": "I swim twice a week. — Tôi bơi hai lần mỗi tuần.",
+    "reason": "Often là ước lượng, thường đứng trước động từ chính. Twice a week cho con số cụ thể và thường đứng cuối câu. Cả hai trả lời How often…?",
+    "task": "Hỏi tần suất bạn mình chạy bộ rồi trả lời bằng một con số.",
+    "model": "How often do you run? I run three times a week.",
+    "check": "Hỏi với how often. Từ ba lần trở lên dùng số + times."
+  },
+  "infinitive": {
+    "goal": "Nhận ra khi đổi dạng động từ phía sau sẽ đổi nghĩa của cả câu.",
+    "a": "We stopped talking. — Chúng tôi ngừng nói.",
+    "b": "We stopped to talk. — Chúng tôi dừng việc đang làm để nói chuyện.",
+    "reason": "Stop + V-ing chấm dứt chính hoạt động đó. Stop + to V nêu mục đích dừng một hoạt động khác. Học mẫu với cả động từ đầu.",
+    "task": "Kể đoàn ngừng đi bộ và dừng lại để nghỉ.",
+    "model": "We stopped walking. We stopped to rest.",
+    "check": "Walking là việc chấm dứt; to rest giải thích mục đích."
+  },
+  "conjunction": {
+    "goal": "Viết cùng một tình huống từ góc nguyên nhân và góc kết quả.",
+    "a": "We left because it was noisy. — Chúng tôi rời đi vì ồn.",
+    "b": "It was noisy, so we left. — Ở đó ồn nên chúng tôi rời đi.",
+    "reason": "Because dẫn vào lý do. So dẫn vào kết quả. Khi đưa because lên đầu, đặt dấu phẩy sau mệnh đề nêu lý do.",
+    "task": "Viết lại “The train was late. I missed the meeting.” bằng because rồi bằng so.",
+    "model": "I missed the meeting because the train was late. The train was late, so I missed the meeting.",
+    "check": "Giữ nguyên quan hệ nguyên nhân và kết quả khi đổi thứ tự."
+  },
+  "condition": {
+    "goal": "Phân biệt phản ứng thành thói quen với lựa chọn cho một lần sắp tới.",
+    "a": "If it rains, I stay home. — Hễ mưa thì tôi ở nhà.",
+    "b": "If it rains tomorrow, I’ll stay home. — Nếu ngày mai mưa, tôi sẽ ở nhà.",
+    "reason": "Câu đầu mô tả điều thường lặp lại. Câu sau để ngỏ điều kiện cho một ngày cụ thể. Mệnh đề chính cũng có thể đưa lời khuyên hoặc mệnh lệnh.",
+    "task": "Viết một quy tắc trong lớp và một dự định riêng cho buổi học ngày mai, đều dùng if.",
+    "model": "If students arrive late, they sign in. If I arrive late tomorrow, I’ll call the teacher.",
+    "check": "Phân biệt quy tắc hiện tại với hệ quả có thể xảy ra một lần."
+  },
+  "passive": {
+    "goal": "Chọn bị động khi thông báo kết quả quan trọng hơn người làm.",
+    "a": "Someone cancelled our flight. — Có người đã hủy chuyến bay của chúng tôi.",
+    "b": "Our flight was cancelled. — Chuyến bay của chúng tôi đã bị hủy.",
+    "reason": "Flight nhận tác động và trở thành chủ ngữ. Giữ thì quá khứ ở was. Bỏ by someone vì nó không thêm thông tin. Động từ không có tân ngữ như arrive không chuyển bị động theo mẫu này.",
+    "task": "Viết lại thông báo “The staff clean the rooms daily” và “The staff cleaned room 4 yesterday” ở bị động.",
+    "model": "The rooms are cleaned daily. Room 4 was cleaned yesterday.",
+    "check": "Chọn are hoặc was theo số và thời gian; giữ cleaned là phân từ."
+  },
+  "relative": {
+    "goal": "Gộp hai câu mà vẫn xác định rõ người hoặc vật đang nói tới.",
+    "a": "The woman who called me is here. — Người phụ nữ gọi tôi đang ở đây.",
+    "b": "The woman I called is here. — Người phụ nữ tôi đã gọi đang ở đây.",
+    "reason": "Câu đầu cần who làm chủ ngữ của called. Ở câu sau I là chủ ngữ, nên có thể lược đại từ quan hệ làm tân ngữ trong mệnh đề xác định.",
+    "task": "Gộp “I found the ticket. You lost the ticket.” thành một câu.",
+    "model": "I found the ticket that you lost. / I found the ticket you lost.",
+    "check": "You đã là chủ ngữ sau ticket. Tránh thêm it sau lost."
+  },
+  "indirect": {
+    "goal": "Chuyển câu hỏi trực tiếp thành lời hỏi lịch sự mà vẫn giữ đúng trật tự.",
+    "a": "Where does the bus stop? — Xe buýt dừng ở đâu?",
+    "b": "Do you know where the bus stops? — Bạn có biết xe buýt dừng ở đâu không?",
+    "reason": "Do thuộc câu hỏi bên ngoài. Bên trong, the bus đứng trước stops. Nếu câu gốc chỉ cần đáp có/không, mở phần lồng bằng if hoặc whether.",
+    "task": "Hỏi lịch sự giờ cửa hàng mở và liệu cửa hàng có mở Chủ nhật không.",
+    "model": "Could you tell me when the shop opens? Do you know if it opens on Sundays?",
+    "check": "Giữ when khi hỏi thông tin. Dùng if cho câu hỏi có/không. Cả hai phần lồng đều dùng trật tự câu kể."
+  },
+  "too-enough": {
+    "goal": "Nhận biết một điều kiện đã đủ hay vượt giới hạn để thực hiện việc khác.",
+    "a": "The tea is too hot to drink. — Trà nóng quá nên chưa uống được.",
+    "b": "The tea is cool enough to drink. — Trà đã đủ nguội để uống.",
+    "reason": "Cả hai đánh giá nhiệt độ so với mục đích uống. Very hot chỉ nói mức độ cao, không tự kết luận là uống không được.",
+    "task": "Nói rằng một chiếc túi quá nhỏ để đựng laptop, còn chiếc kia đủ lớn.",
+    "model": "This bag is too small to hold my laptop. That one is big enough to hold it.",
+    "check": "Too đứng trước tính từ; enough đứng sau tính từ. Động từ sau to ở nguyên mẫu."
+  },
+  "used-to": {
+    "goal": "Phân biệt thói quen đã qua với việc hiện tại đã quen làm.",
+    "a": "I used to drive at night. — Trước đây tôi thường lái xe ban đêm.",
+    "b": "I’m used to driving at night. — Tôi quen với việc lái xe ban đêm.",
+    "reason": "Trong used to drive, to đi với nguyên mẫu. Trong be used to, to là giới từ nên theo sau được bằng danh từ hoặc V-ing. Get used to diễn tả quá trình dần quen.",
+    "task": "Nói rằng trước đây bạn đi bộ đến trường và giờ đã quen đi xe buýt.",
+    "model": "I used to walk to school. Now I’m used to taking the bus.",
+    "check": "Câu đầu diễn tả thói quen cũ. Câu sau có be và động từ dạng -ing."
+  }
+}

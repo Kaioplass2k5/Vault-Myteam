@@ -1,0 +1,127 @@
+{
+  "chapter-1": {
+    "task": "Trong một câu tiếng Anh, cho biết wanted và played có đuôi -ed khác nhau như thế nào.",
+    "model": "The ending in “wanted” is /ɪd/, but the ending in “played” is /d/.",
+    "check": "Đánh giá mô tả bằng chữ: wanted có thêm âm tiết, played kết thúc bằng /d/. Chấp nhận /əd/ cho âm tiết yếu."
+  },
+  "chapter-2": {
+    "task": "Viết hai câu với record: một câu dùng danh từ và một câu dùng động từ. Đánh dấu âm tiết nhấn bằng chữ hoa.",
+    "model": "I bought a REcord. Please reCORD the meeting.",
+    "check": "Danh từ chỉ bản ghi nhấn âm đầu; động từ chỉ ghi lại nhấn âm cuối. Chấp nhận cách đánh dấu trọng âm khác nếu rõ."
+  },
+  "chapter-3": {
+    "task": "Viết hai câu về việc học tiếng Anh, một câu tả thói quen và một câu nói việc đang diễn ra ngay lúc này.",
+    "model": "I practise English every day. Right now I’m reading a short story.",
+    "check": "Kiểm tra hiện tại đơn và hiện tại tiếp diễn đúng ngữ cảnh ở hai câu."
+  },
+  "chapter-4": {
+    "task": "Kể một việc đang xảy ra thì có một sự kiện ngắn xen vào trong quá khứ.",
+    "model": "I was cooking when the phone rang.",
+    "check": "Hành động làm nền đang diễn ra và sự kiện xen vào phải hợp nghĩa và đúng thì."
+  },
+  "chapter-5": {
+    "task": "Viết một câu ở hiện tại với chủ ngữ bắt đầu bằng One of my friends.",
+    "model": "One of my friends works at a hotel.",
+    "check": "Chủ ngữ trung tâm one đi với động từ số ít. Chấp nhận động từ be hoặc động từ thường."
+  },
+  "chapter-6": {
+    "task": "Viết một câu khuyên một người bạn đang căng thẳng, dùng should.",
+    "model": "You should take a short break.",
+    "check": "Should + nguyên mẫu. Lời khuyên phải phù hợp ngữ cảnh."
+  },
+  "chapter-7": {
+    "task": "Viết lại “Please turn off the light” bằng cách thay the light bằng it.",
+    "model": "Please turn it off.",
+    "check": "Turn off tách được; đại từ it phải đứng giữa turn và off."
+  },
+  "chapter-8": {
+    "task": "Viết một câu trang trọng dùng recommend that để đề nghị Nam nộp đơn sớm.",
+    "model": "I recommend that Nam apply early.",
+    "check": "Chấp nhận cả apply và should apply trong mệnh đề sau that."
+  },
+  "chapter-9": {
+    "task": "Viết hai câu về cùng một hoạt động: một câu với enjoy và một câu với plan.",
+    "model": "I enjoy reading. I plan to read this weekend.",
+    "check": "Enjoy + V-ing và plan + to V. Chấp nhận hoạt động khác."
+  },
+  "chapter-10": {
+    "task": "Viết một nhận xét khẳng định về thời tiết hôm nay rồi thêm câu hỏi đuôi để xác nhận.",
+    "model": "It’s warm today, isn’t it?",
+    "check": "Câu chính và đuôi phải khớp chủ ngữ, trợ động từ và trái dấu trong câu xác nhận thông thường."
+  },
+  "chapter-11": {
+    "task": "So sánh hai cách đi làm bằng một câu với than.",
+    "model": "Taking the train is faster than driving.",
+    "check": "Dùng so sánh hơn, hai đối tượng phải so được với nhau."
+  },
+  "chapter-12": {
+    "task": "Mô tả một chiếc túi bằng câu tiếng Anh có tính từ chỉ kích thước, màu sắc và chất liệu.",
+    "model": "She carries a small black leather bag.",
+    "check": "Thứ tự tự nhiên: kích thước rồi màu sắc rồi chất liệu rồi danh từ."
+  },
+  "chapter-13": {
+    "task": "Viết hai câu: giới thiệu một chiếc ô rồi nhắc lại chính chiếc ô đó.",
+    "model": "I found an umbrella. The umbrella was blue.",
+    "check": "Dùng an trước umbrella khi mới giới thiệu, the khi đã xác định. Chấp nhận cách thêm tính từ đúng mạo từ."
+  },
+  "chapter-14": {
+    "task": "Viết hai câu, một câu dùng careful và một câu dùng carefully.",
+    "model": "He is careful. He drives carefully.",
+    "check": "Careful mô tả chủ thể; carefully bổ nghĩa động từ."
+  },
+  "chapter-15": {
+    "task": "Viết một câu tiếng Anh diễn đạt còn một ít nước và vài quả táo.",
+    "model": "There is a little water left, and we still have a few apples.",
+    "check": "Phân biệt a little với water và a few với apples."
+  },
+  "chapter-16": {
+    "task": "Viết thời gian một cuộc hẹn vào 9 giờ sáng thứ Hai trong một câu.",
+    "model": "Our meeting starts at nine on Monday morning.",
+    "check": "Dùng at cho giờ và on cho buổi sáng của một ngày cụ thể."
+  },
+  "chapter-17": {
+    "task": "Dùng although để nối ý “trời mưa” và “chúng tôi vẫn đi dạo”.",
+    "model": "Although it was raining, we went for a walk.",
+    "check": "Mệnh đề sau although đủ chủ ngữ và động từ; không ghép thêm but giữa hai vế."
+  },
+  "chapter-18": {
+    "task": "Đổi sang bị động: The staff clean these rooms every day.",
+    "model": "These rooms are cleaned every day.",
+    "check": "Giữ thì hiện tại đơn và rooms số nhiều. Có thể thêm by the staff."
+  },
+  "chapter-19": {
+    "task": "Viết một câu điều kiện kể bạn sẽ làm gì nếu ngày mai trời mưa.",
+    "model": "If it rains tomorrow, I’ll stay home.",
+    "check": "Mệnh đề if dùng hiện tại đơn; kết quả tương lai hợp nghĩa. Có thể đổi thứ tự."
+  },
+  "chapter-20": {
+    "task": "Thuật lại câu “Where do you work?” bằng cách bắt đầu với She asked me.",
+    "model": "She asked me where I worked.",
+    "check": "Câu hỏi gián tiếp có trật tự chủ ngữ trước động từ. Có thể giữ hiện tại nếu công việc vẫn đúng."
+  },
+  "chapter-21": {
+    "task": "Viết lại “I have never seen such a long queue” với Never đứng đầu.",
+    "model": "Never have I seen such a long queue.",
+    "check": "Đảo have lên trước I và giữ phân từ seen."
+  },
+  "chapter-22": {
+    "task": "Nối hai câu bằng mệnh đề quan hệ: I found the notebook. You left it on the train.",
+    "model": "I found the notebook that you left on the train.",
+    "check": "Chấp nhận which hoặc bỏ đại từ ở vị trí tân ngữ. Không lặp it."
+  },
+  "chapter-23": {
+    "task": "Viết một câu dùng break the ice trong tình huống mọi người lần đầu gặp nhau.",
+    "model": "A short game helped break the ice at our first meeting.",
+    "check": "Cụm break the ice phải mang nghĩa giúp bớt ngượng ngùng, không dùng nghĩa đen."
+  },
+  "chapter-24": {
+    "task": "Viết một câu dùng meet a deadline để kể việc nhóm đã hoàn thành đúng hạn.",
+    "model": "Our team worked together and met the deadline.",
+    "check": "Dùng meet ở dạng phù hợp với ngữ cảnh quá khứ; chấp nhận một hạn cụ thể."
+  },
+  "chapter-25": {
+    "task": "Viết lại “It takes me half an hour to get to school” bằng spend.",
+    "model": "I spend half an hour getting to school.",
+    "check": "Người + spend + thời lượng + V-ing. Giữ thời lượng và nghĩa đi đến trường."
+  }
+}

@@ -1,22 +1,15 @@
-import Constants from 'expo-constants';
-import {DeckButton,Wave} from './StudioUI';
+import {tutorRequest} from './tutorClient';
+import {Arrival,DeckButton,Wave} from './StudioUI';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import {Platform, Text,View} from 'react-native';
 import {useEffect,useEffectEvent,useState} from 'react';
 import * as Speech from 'expo-speech';
 import {AudioModule,RecordingPresets,setAudioModeAsync,useAudioRecorder} from 'expo-audio';
 import type {AppTheme} from './theme';
 import {db} from './supabase';
+import {Roleplay} from './Roleplay';
+export {tutorRequest};
 
-const metroHost=Constants.expoConfig?.hostUri;
-const devTutor=__DEV__ && metroHost ? 'http://'+metroHost+'/lingocraft-api' : undefined;
-const tutor=process.env.EXPO_PUBLIC_TUTOR_URL || devTutor || 'http://127.0.0.1:8091';
-export async function tutorRequest(path:string, body:BodyInit, type:string) {
-  const token=(await db!.auth.getSession()).data.session?.access_token;
-  if(!token)throw Error('Bạn cần đăng nhập.');
-  const response=await fetch(tutor+path,{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':type},body});
-  if(!response.ok)throw Error('Trợ giảng chưa phản hồi. Bạn có thể thử lại hoặc tiếp tục học.');
-  return response.json();
-}
 export function Action({title,run,theme,disabled=false}:{title:string;run:()=>void;theme:AppTheme;disabled?:boolean}) {
   return <DeckButton theme={theme} title={title} onPress={run} disabled={disabled}/>;
 }
@@ -33,6 +26,7 @@ export function Explain({qid,theme}:{qid:string;theme:AppTheme}) {
 const phrases:Record<string,[string,string]>={'a1-daily':['daily','Good morning. Nice to meet you.'],office:['office','Thanks for your help.'],'toeic-b1':['exam','Please confirm your attendance.']};
 type Score={xp?:number;method?:string;score:number;words:{word:string;ok:boolean}[];transcript:string};
 export function Speaking({theme,track,onRefresh,quiet,onQuiet}:{quiet:boolean;onQuiet:(enabled:boolean)=>void;onRefresh:()=>Promise<void>;theme:AppTheme;track:string;uid:string}) {
+  const [roleplay,setRoleplay]=useState(false);
   const [open,show]=useState(false),[recording,record]=useState(false),[busy,wait]=useState(false);
   const [score,setScore]=useState<Score|null>(null),[error,fail]=useState('');
   const recorder=useAudioRecorder(RecordingPresets.HIGH_QUALITY);
@@ -68,20 +62,31 @@ export function Speaking({theme,track,onRefresh,quiet,onQuiet}:{quiet:boolean;on
     finally{wait(false);}
   }
   async function skip(){await Speech.stop();show(false);onQuiet(true);}
+  const c=theme.colors;
+  const {melon,sky}=theme.accents;
   if(quiet)return <Action theme={theme} title="Bật lại luyện nói" run={()=>onQuiet(false)}/>;
-  if(!open)return <View style={{padding:18,gap:14,backgroundColor:theme.colors.aiSurface,borderRadius:20}}>
-    <Wave size={34} color={theme.colors.aiPrimary}/><Text style={{...theme.typography.headingMd,color:theme.colors.textPrimary}}>Phòng luyện nói</Text>
-    <Text style={{...theme.typography.body,color:theme.colors.textSecondary}}>{phrase}</Text>
-    <DeckButton theme={theme} primary title="Luyện nói theo mẫu" onPress={()=>show(true)}/></View>;
-  return <View style={{gap:12,padding:16,borderRadius:20,backgroundColor:theme.colors.aiSurface}}>
-    <View style={{flexDirection:'row',alignItems:'center',gap:12}}><Wave size={28} color={theme.colors.aiPrimary}/><Text style={{...theme.typography.caption,color:theme.colors.textSecondary}}>{recording?'Đang thu âm':'Câu nói mẫu'}</Text></View>
+  if(roleplay)return <Roleplay theme={theme} track={track} request={tutorRequest} exit={()=>setRoleplay(false)}/>;
+  if(!open)return <Arrival><View style={{padding:20,gap:16,backgroundColor:melon.surface,borderRadius:22}}>
+    <View style={{flexDirection:'row',alignItems:'center',gap:12}}>
+      <View style={{backgroundColor:melon.ink,borderRadius:15,padding:11}}><Ionicons name="chatbubbles-outline" size={24} color={melon.surface} accessible={false}/></View>
+      <Text style={{...theme.typography.headingMd,flex:1,color:melon.ink}}>Hội thoại theo vai</Text></View>
+    <Text style={{...theme.typography.body,color:melon.ink}}>Luyện đối đáp với trợ giảng bằng giọng nói hoặc bàn phím.</Text>
+    <DeckButton theme={theme} primary icon="chatbubble-ellipses-outline" title="Bắt đầu hội thoại" onPress={()=>setRoleplay(true)}/></View>
+    <View style={{padding:18,gap:12,backgroundColor:sky.surface,borderRadius:20,borderColor:sky.surface,borderWidth:1}}>
+      <View style={{flexDirection:'row',gap:10,alignItems:'center'}}><Wave size={24} color={sky.ink}/>
+        <Text style={{...theme.typography.headingMd,color:sky.ink}}>Đọc theo mẫu</Text></View>
+      <Text style={{...theme.typography.body,color:sky.ink}}>{phrase}</Text>
+      <DeckButton theme={theme} icon="headset-outline" title="Mở bài luyện đọc" onPress={()=>show(true)}/></View></Arrival>;
+  return <View style={{gap:12,padding:18,borderRadius:20,borderWidth:1,borderColor:c.border,backgroundColor:c.surface}}>
+    <View style={{flexDirection:'row',alignItems:'center',gap:12}}><Wave size={28} color={recording?c.error:sky.ink}/><Text style={{...theme.typography.caption,color:recording?c.error:sky.ink}}>{recording?'Đang thu âm':'Câu nói mẫu'}</Text></View>
     <Text style={{...theme.typography.questionTitle,color:theme.colors.textPrimary}}>{phrase}</Text>
-    <Action theme={theme} title="Nghe mẫu" disabled={recording||busy} run={()=>Speech.speak(phrase,{language:'en-US',rate:0.85})}/>
-    <DeckButton theme={theme} primary disabled={busy} title={busy?'Đang xử lý…':recording?'Dừng và kiểm tra':'Thu âm câu trên'} onPress={toggle}/>
+    <DeckButton theme={theme} variant="secondary" icon="volume-high-outline" title="Nghe mẫu" disabled={recording||busy} onPress={()=>Speech.speak(phrase,{language:'en-US',rate:0.85})}/>
+    <DeckButton theme={theme} variant={recording?'danger':'primary'} icon={recording?'stop-circle-outline':'mic-outline'} disabled={busy} title={busy?'Đang xử lý…':recording?'Dừng và kiểm tra':'Thu âm câu trên'} onPress={toggle}/>
     {score&&<><Text style={{color:theme.colors.textPrimary}}>{score.method==='pronunciation'?'Điểm phát âm':'Khớp lời đọc'}: {score.score}%{score.xp ? " · +"+score.xp+" XP" : ""}</Text>
       <Text>{score.words.map((w,i)=><Text key={i} style={{color:w.ok?theme.colors.success:theme.colors.error}}>{w.word}{w.ok?' ✓  ':' ×  '}</Text>)}</Text>
       <Text style={{color:theme.colors.textSecondary}}>{score.score<70?'Nghe lại câu mẫu và đọc chậm các từ có dấu ×.':'Bạn đã đọc được phần lớn câu mẫu.'}</Text></>}
     {!!error&&<Text style={{color:theme.colors.error}}>{error}</Text>}
-    <Action theme={theme} title="Tạm ẩn Nghe/Nói 15 phút" disabled={recording||busy} run={skip}/>
+    <DeckButton theme={theme} variant="quiet" icon="volume-mute-outline" title="Tạm ẩn Nghe/Nói 15 phút" disabled={recording||busy} onPress={skip}/>
+    <DeckButton theme={theme} variant="quiet" icon="arrow-back-outline" title="Về phòng luyện nói" disabled={recording||busy} onPress={()=>{void Speech.stop();show(false);}}/>
   </View>;
 }

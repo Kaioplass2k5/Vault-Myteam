@@ -1,36 +1,26 @@
 import {useEffect,useState} from 'react';
 import {Platform,Text,TextInput,View} from 'react-native';
-import {Action} from './Tutor';
+import {DeckButton} from './StudioUI';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import type {AppTheme} from './theme';
 import {db} from './supabase';
 
 type Friend={member:string;label:string;state:'active'|'self'|'sent'|'incoming';invite:string|null;weekly_xp:number|null};
-export function StudyTools({uid,theme,visible}:{uid:string;theme:AppTheme;visible:boolean}){
- const open=visible;
+export function StudyTools({uid,theme,saved,setSaved}:{uid:string;theme:AppTheme;saved:string;setSaved:(v:string)=>void}){
+
  const [code,setCode]=useState(''),[board,setBoard]=useState<Friend[]>([]);
- const [time,setTime]=useState('20:00'),[saved,setSaved]=useState(''),[note,setNote]=useState(''),[busy,setBusy]=useState(false);
+ const [time,setTime]=useState(saved||'20:00'),[note,setNote]=useState(''),[busy,setBusy]=useState(false);
  const c=theme.colors;
+ const {mango,mint,rose}=theme.accents;
  async function fetchBoard(){const {data,error}=await db!.rpc('friend_board');if(error)throw error;setBoard(data);}
- useEffect(()=>{let live=true;
-   db!.from('profiles').select('reminder_time').eq('id',uid).single().then(({data})=>{
-     if(live&&data?.reminder_time){setSaved(data.reminder_time.slice(0,5));setTime(data.reminder_time.slice(0,5));}
-   });return ()=>{live=false;};
- },[uid]);
- useEffect(()=>{if(!open)return; let live=true;
-   Promise.all([db!.rpc('friend_board'),db!.from('profiles').select('reminder_time').eq('id',uid).single()]).then(([b,p])=>{
-     if(!live)return;
-     if(b.error||p.error){setNote('Chưa tải được thông tin.');return;}
-     setBoard(b.data);setTime(p.data.reminder_time?.slice(0,5)||'20:00');setSaved(p.data.reminder_time?.slice(0,5)||'');
-   });return ()=>{live=false;};
- },[open,uid]);
  useEffect(()=>{
-   if(Platform.OS!=='web'||!saved||typeof Notification==='undefined')return;
-   const timer=setInterval(()=>{const n=new Date(), hhmm=n.toTimeString().slice(0,5), key='reminded:'+uid;
-     if(hhmm===saved && localStorage.getItem(key)!==n.toDateString() && Notification.permission==='granted'){
-       new Notification('LingoCraft AI',{body:'Đến giờ luyện tiếng Anh của bạn.'});localStorage.setItem(key,n.toDateString());
-     }
-   },15000);return ()=>clearInterval(timer);
- },[uid,saved]);
+   let live=true;
+   db!.rpc('friend_board').then(({data,error})=>{
+     if(!live)return;
+     if(error)setNote('Chưa tải được thông tin.');else setBoard(data);
+   });
+   return ()=>{live=false;};
+ },[uid]);
  async function change(fn:()=>Promise<void>){setBusy(true);setNote('');try{await fn();}catch(error){if(__DEV__)console.warn('StudyTools:',error instanceof Error?error.message:(error as {code?:string})?.code);setNote('Chưa lưu được. Kiểm tra quyền, mã bạn học hoặc kết nối rồi thử lại.');}finally{setBusy(false);}}
  async function reminder(value:string){
    if(value&&!/^([01]\d|2[0-3]):[0-5]\d$/.test(value)){setNote('Nhập giờ theo dạng HH:MM.');return;}
@@ -48,27 +38,30 @@ export function StudyTools({uid,theme,visible}:{uid:string;theme:AppTheme;visibl
    const {error}=await db!.from('profiles').update({reminder_time:value||null}).eq('id',uid);if(error)throw error;
    setSaved(value);setNote(value?'Đã lưu giờ nhắc học.':'Đã tắt nhắc học.');
  }
- const action=(title:string,fn:()=>void)=><Action key={title} title={title} theme={theme} run={fn} disabled={busy}/>;
+ const card={gap:10,padding:16,borderRadius:20,borderWidth:1,borderColor:c.border,backgroundColor:c.surface};
+ const heading=(title:string,icon:React.ComponentProps<typeof Ionicons>['name'],tone:string)=><View style={{flexDirection:'row',alignItems:'center',gap:10}}>
+   <Ionicons name={icon} size={21} color={tone} accessible={false}/><Text accessibilityRole="header" style={{...theme.typography.headingMd,flex:1,color:tone}}>{title}</Text></View>;
  const label=(s:string)=><Text style={{color:c.textPrimary,...theme.typography.body}}>{s}</Text>;
  const input=(name:string,value:string,set:(v:string)=>void)=><TextInput accessibilityLabel={name} placeholder={name} placeholderTextColor={c.textSecondary} autoCapitalize="none" value={value} onChangeText={set}
-   style={{color:c.textPrimary,borderColor:c.border,borderWidth:1,padding:12,minHeight:48,borderRadius:14}}/>;
- if (!visible)return null;
- return <View style={{gap:12}}>
-   {open&&<>
-     <Text style={{...theme.typography.headingMd,color:c.textPrimary}}>Bảng XP tuần của nhóm</Text>
-     {board.filter(b=>b.state==='active'||b.state==='self').map((b,i)=><View key={b.member} style={{flexDirection:'row',gap:12,alignItems:'center',backgroundColor:c.primarySurface,padding:14,borderRadius:16}}>
-       <Text style={{fontWeight:'900',color:c.primary,fontSize:20}}>{i+1}</Text><Text style={{flex:1,fontWeight:'700',color:c.textPrimary}}>{b.state==='self'?'Bạn':b.label}</Text><Text style={{color:c.textSecondary}}>{b.weekly_xp} XP</Text></View>)}
-     <Text selectable style={{color:c.textSecondary}}>Mã của bạn: {uid}</Text>
+   style={{color:c.textPrimary,backgroundColor:c.surface,borderColor:c.controlBorder,borderWidth:1,padding:12,minHeight:48,borderRadius:12}}/>;
+ return <View style={{gap:16}}>
+     <View style={[card,{backgroundColor:mango.surface,borderColor:mango.surface}]}>{heading('Bảng XP tuần của nhóm','trophy-outline',mango.ink)}
+     {board.filter(b=>b.state==='active'||b.state==='self').map((b,i)=><View key={b.member} style={{flexDirection:'row',gap:12,alignItems:'center',backgroundColor:b.state==='self'?c.surface:c.surfaceMuted,padding:14,borderRadius:12}}>
+       <Text style={{fontWeight:'900',color:mango.ink,fontSize:20}}>{i+1}</Text><Text style={{flex:1,fontWeight:'700',color:c.textPrimary}}>{b.state==='self'?'Bạn':b.label}</Text><Text style={{color:c.textSecondary}}>{b.weekly_xp} XP</Text></View>)}
+     </View>
+     <View style={[card,{backgroundColor:mint.surface,borderColor:mint.surface}]}>{heading('Mời bạn học','person-add-outline',mint.ink)}
+     <Text selectable style={{color:mint.ink}}>Mã của bạn: {uid}</Text>
      {input('Mã bạn học',code,setCode)}
-     {action('Gửi lời mời',()=>change(async()=>{const {error}=await db!.rpc('invite_friend',{friend:code.trim()});if(error)throw error;setCode('');await fetchBoard();setNote('Đã xử lý lời mời.');}))}
+     <DeckButton theme={theme} variant="primary" icon="paper-plane-outline" title="Gửi lời mời" disabled={busy||!code.trim()} onPress={()=>change(async()=>{const {error}=await db!.rpc('invite_friend',{friend:code.trim()});if(error)throw error;setCode('');await fetchBoard();setNote('Đã xử lý lời mời.');})}/>
      {board.filter(b=>b.state==='incoming'||b.state==='sent').map(b=><View key={b.member}>{label((b.state==='sent'?'Đã gửi đến ':'Lời mời từ ')+b.label)}
-       {b.state==='incoming'&&[true,false].map(accept=>action(accept?'Chấp nhận':'Từ chối',()=>change(async()=>{
-         const {error}=await db!.rpc('answer_invite',{invite:b.invite,accept});if(error)throw error;await fetchBoard();})))}</View>)}
-     <View style={{height:1,marginVertical:6,backgroundColor:c.border}}/><Text style={{...theme.typography.headingMd,color:c.textPrimary}}>Giờ nhắc học trên thiết bị</Text>{input('HH:MM',time,setTime)}
+       {b.state==='incoming'&&[true,false].map(accept=><DeckButton key={String(accept)} theme={theme} variant={accept?'primary':'quiet'} title={accept?'Chấp nhận':'Từ chối'} disabled={busy} onPress={()=>change(async()=>{
+         const {error}=await db!.rpc('answer_invite',{invite:b.invite,accept});if(error)throw error;await fetchBoard();})}/>)}</View>)}
+     </View>
+     <View style={card}>{heading('Giờ nhắc học','alarm-outline',rose.ink)}{input('HH:MM',time,setTime)}
      {Platform.OS==='web'&&label('Trên web, giữ trang học mở để nhận thông báo.')}
-     {action('Lưu giờ nhắc',()=>change(()=>reminder(time)))}
-     {!!saved&&action('Tắt nhắc học',()=>change(()=>reminder('')))}
-     {!!note&&label(note)}
-   </>}
+     <DeckButton theme={theme} title="Lưu giờ nhắc" icon="alarm-outline" disabled={busy} onPress={()=>change(()=>reminder(time))}/>
+     {!!saved&&<DeckButton theme={theme} variant="quiet" title="Tắt nhắc học" disabled={busy} onPress={()=>change(()=>reminder(''))}/>}
+     </View>
+     {!!note&&<Text accessibilityLiveRegion="polite" style={{color:c.textPrimary}}>{note}</Text>}
  </View>;
 }

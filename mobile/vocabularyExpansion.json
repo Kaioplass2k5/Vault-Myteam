@@ -1,0 +1,305 @@
+{
+  "topics": [
+    {
+      "id": "hotel",
+      "title": "Đặt phòng và lưu trú",
+      "overview": "Khi đến khách sạn, hãy nêu tên người đặt phòng rồi hỏi lễ tân về những thứ bạn cần.",
+      "analysis": "“I have a reservation under Nguyen.” Under ở đây giới thiệu tên dùng khi đặt phòng.",
+      "task": "Bạn đã đặt phòng trước. Khi đến quầy, bạn nói gì?",
+      "correct": "I have a reservation under Nguyen.",
+      "other": "I would like another towel.",
+      "reason": "Reservation cho lễ tân biết cần tra thông tin đặt chỗ.",
+      "words": [
+        {
+          "term": "reservation",
+          "ipa": "/ˌrezɚˈveɪʃən/",
+          "meaning": "việc đặt chỗ trước",
+          "usage": "Make a reservation là đặt chỗ. Have a reservation nghĩa là đã đặt chỗ.",
+          "example": "Are reservations necessary?",
+          "credit": {
+            "author": "CK",
+            "url": "https://tatoeba.org/en/sentences/show/10363499",
+            "license": "CC BY 2.0 FR",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+          }
+        },
+        {
+          "term": "towel",
+          "ipa": "/ˈtaʊəl/",
+          "meaning": "khăn lau",
+          "usage": "A bath towel là khăn tắm. Có thể xin a clean towel khi cần khăn sạch.",
+          "example": "Fold the towel.",
+          "credit": {
+            "author": "CK",
+            "url": "https://tatoeba.org/en/sentences/show/9190520",
+            "license": "CC BY 2.0 FR",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+          }
+        },
+        {
+          "term": "pillow",
+          "ipa": "/ˈpɪloʊ/",
+          "meaning": "gối",
+          "usage": "Another pillow là thêm một chiếc gối. A pillowcase là vỏ gối.",
+          "example": "Another pillow, please.",
+          "credit": {
+            "author": "terrywallwork",
+            "url": "https://tatoeba.org/en/sentences/show/10607771",
+            "license": "CC BY 2.0 FR",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+          }
+        },
+        {
+          "term": "room key",
+          "ipa": "/rum kiː/",
+          "meaning": "chìa khóa phòng",
+          "usage": "Dùng my room key khi nói về chìa khóa phòng mình đang ở.",
+          "example": "I left my room key upstairs."
+        },
+        {
+          "term": "check out",
+          "ipa": "/tʃek aʊt/",
+          "meaning": "làm thủ tục trả phòng",
+          "usage": "Check out by ten nghĩa là trả phòng muộn nhất lúc mười giờ.",
+          "example": "What time do we need to check out?"
+        }
+      ]
+    },
+    {
+      "id": "airport",
+      "title": "Làm thủ tục tại sân bay",
+      "overview": "Tách giấy tờ nhận dạng, giấy lên máy bay và đồ mang theo khi chuẩn bị làm thủ tục.",
+      "analysis": "“May I see your passport?” là lời yêu cầu xuất trình hộ chiếu. Khi hỏi về một kiện hành lý, dùng a bag hoặc a suitcase.",
+      "task": "Nhân viên cần giấy có thông tin cho phép bạn lên chuyến bay. Họ hỏi gì?",
+      "correct": "Could I see your boarding pass?",
+      "other": "Is this all your luggage?",
+      "reason": "Boarding pass là thẻ lên máy bay. Luggage chỉ hành lý.",
+      "words": [
+        {
+          "term": "boarding pass",
+          "ipa": "/ˈbɔrdɪŋ pæs/",
+          "meaning": "thẻ lên máy bay",
+          "usage": "Show your boarding pass nghĩa là xuất trình thẻ lên máy bay.",
+          "example": "Could I see your boarding pass?",
+          "credit": {
+            "author": "sundown",
+            "url": "https://tatoeba.org/en/sentences/show/11724716",
+            "license": "CC BY 2.0 FR",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+          }
+        },
+        {
+          "term": "passport",
+          "ipa": "/ˈpæspɔrt/",
+          "meaning": "hộ chiếu",
+          "usage": "Passport là danh từ đếm được. My passport chỉ hộ chiếu của tôi.",
+          "example": "I forgot my passport.",
+          "credit": {
+            "author": "mak",
+            "url": "https://tatoeba.org/en/sentences/show/13299146",
+            "license": "CC BY 2.0 FR",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+          }
+        },
+        {
+          "term": "luggage",
+          "ipa": "/ˈlʌɡɪdʒ/",
+          "meaning": "hành lý",
+          "usage": "Luggage không đếm được. Dùng two pieces of luggage để nói hai kiện.",
+          "example": "Has my luggage arrived?",
+          "credit": {
+            "author": "CK",
+            "url": "https://tatoeba.org/en/sentences/show/13481707",
+            "license": "CC BY 2.0 FR",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+          }
+        },
+        {
+          "term": "departure gate",
+          "ipa": "/dɪˈpɑrtʃɚ ɡeɪt/",
+          "meaning": "cửa khởi hành",
+          "usage": "Gate thường đi với số, chẳng hạn Gate 12.",
+          "example": "Our departure gate has changed."
+        },
+        {
+          "term": "carry-on bag",
+          "ipa": "/ˈkæri ɑn bæɡ/",
+          "meaning": "túi hành lý xách tay",
+          "usage": "Carry-on bag là túi mang vào khoang hành khách.",
+          "example": "Will my carry-on bag fit under the seat?"
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": "Mua sắm và đổi hàng",
+      "overview": "Khi mua quần áo, bạn có thể hỏi nơi thử đồ, mức giảm giá và giấy tờ cần giữ để đổi món.",
+      "analysis": "“Can I try this on?” dùng khi muốn mặc thử. Khi hỏi giá sau giảm, dùng “How much is it after the discount?”",
+      "task": "Bạn muốn mặc thử áo khoác trước khi mua. Hỏi nhân viên thế nào?",
+      "correct": "Where is the fitting room?",
+      "other": "Could I have a receipt?",
+      "reason": "Bạn cần phòng thử đồ. Receipt là biên lai nhận khi thanh toán.",
+      "words": [
+        {
+          "term": "fitting room",
+          "ipa": "/ˈfɪtɪŋ rum/",
+          "meaning": "phòng thử đồ",
+          "usage": "Fitting room là nơi thử quần áo. Động từ tương ứng là try on.",
+          "example": "Where's the fitting room?",
+          "credit": {
+            "author": "Cabo",
+            "url": "https://tatoeba.org/en/sentences/show/10647317",
+            "license": "CC BY 2.0 FR",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+          }
+        },
+        {
+          "term": "discount",
+          "ipa": "/ˈdɪskaʊnt/",
+          "meaning": "khoản giảm giá",
+          "usage": "Get a discount là được giảm giá. Danh từ discount nhấn âm đầu.",
+          "example": "Is there a discount?",
+          "credit": {
+            "author": "carlosalberto",
+            "url": "https://tatoeba.org/en/sentences/show/13743953",
+            "license": "CC BY 2.0 FR",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+          }
+        },
+        {
+          "term": "receipt",
+          "ipa": "/rɪˈsiːt/",
+          "meaning": "biên lai",
+          "usage": "Giữ receipt để chứng minh đã thanh toán. Chữ p trong receipt là âm câm.",
+          "example": "I kept the receipt.",
+          "credit": {
+            "author": "CK",
+            "url": "https://tatoeba.org/en/sentences/show/13622312",
+            "license": "CC BY 2.0 FR",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+          }
+        },
+        {
+          "term": "refund",
+          "ipa": "/ˈriːfʌnd/",
+          "meaning": "khoản tiền hoàn lại",
+          "usage": "Get a refund dùng khi nhận lại tiền sau khi trả hàng.",
+          "example": "Can I get a refund for this shirt?"
+        },
+        {
+          "term": "price tag",
+          "ipa": "/praɪs tæɡ/",
+          "meaning": "nhãn giá",
+          "usage": "Price tag là nhãn gắn trên hàng hóa để người mua xem giá.",
+          "example": "There is no price tag on this jacket."
+        }
+      ]
+    },
+    {
+      "id": "classroom",
+      "title": "Học tập trên lớp",
+      "overview": "Phân biệt sách dùng để học, vở dùng để ghi và nhiệm vụ giáo viên giao về nhà.",
+      "analysis": "“Open your textbook to page ten” yêu cầu mở sách. “Write it in your notebook” yêu cầu ghi lại vào vở.",
+      "task": "Bạn muốn biết hạn nộp bài về nhà. Chọn câu hỏi phù hợp.",
+      "correct": "When is the homework due?",
+      "other": "Whose textbook is this?",
+      "reason": "Due chỉ thời điểm phải nộp. Whose hỏi về người sở hữu.",
+      "words": [
+        {
+          "term": "textbook",
+          "ipa": "/ˈtekstbʊk/",
+          "meaning": "sách giáo khoa",
+          "usage": "Open your textbook to page five là mở sách đến trang năm.",
+          "example": "Open your textbook.",
+          "credit": {
+            "author": "CK",
+            "url": "https://tatoeba.org/en/sentences/show/8842352",
+            "license": "CC BY 2.0 FR",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+          }
+        },
+        {
+          "term": "notebook",
+          "ipa": "/ˈnoʊtbʊk/",
+          "meaning": "vở ghi chép",
+          "usage": "Trong lớp, write in your notebook nghĩa là viết vào vở.",
+          "example": "Open your notebooks.",
+          "credit": {
+            "author": "CK",
+            "url": "https://tatoeba.org/en/sentences/show/2249753",
+            "license": "CC BY 2.0 FR",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+          }
+        },
+        {
+          "term": "homework",
+          "ipa": "/ˈhoʊmwɝk/",
+          "meaning": "bài tập về nhà",
+          "usage": "Dùng do homework. Homework không có dạng số nhiều trong nghĩa này.",
+          "example": "Do your homework.",
+          "credit": {
+            "author": "CK",
+            "url": "https://tatoeba.org/en/sentences/show/266698",
+            "license": "CC BY 2.0 FR",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+          }
+        },
+        {
+          "term": "classmate",
+          "ipa": "/ˈklæsmeɪt/",
+          "meaning": "bạn cùng lớp",
+          "usage": "A classmate là một người học cùng lớp với bạn.",
+          "example": "My classmate helped me with the exercise."
+        },
+        {
+          "term": "hand in",
+          "ipa": "/hænd ɪn/",
+          "meaning": "nộp bài",
+          "usage": "Dùng hand in your work hoặc hand it in.",
+          "example": "Please hand in your essays on Friday."
+        }
+      ]
+    }
+  ],
+  "cafeWords": [
+    {
+      "term": "black tea",
+      "ipa": "/blæk tiː/",
+      "meaning": "trà đen",
+      "usage": "Black tea chỉ loại trà. Khi cần trà không đường, nói without sugar.",
+      "example": "Black tea, please.",
+      "credit": {
+        "author": "rul",
+        "url": "https://tatoeba.org/en/sentences/show/13298768",
+        "license": "CC BY 2.0 FR",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+      }
+    },
+    {
+      "term": "menu",
+      "ipa": "/ˈmenjuː/",
+      "meaning": "thực đơn",
+      "usage": "Dùng Could I have the menu? khi muốn xem danh sách món.",
+      "example": "Could I have the menu, please?",
+      "credit": {
+        "author": "sundown",
+        "url": "https://tatoeba.org/en/sentences/show/12256540",
+        "license": "CC BY 2.0 FR",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+      }
+    },
+    {
+      "term": "another coffee",
+      "ipa": "/əˈnʌðɚ ˈkɔfi/",
+      "meaning": "thêm một ly cà phê",
+      "usage": "Trong quán, a coffee có thể chỉ một suất cà phê.",
+      "example": "Another coffee, please.",
+      "credit": {
+        "author": "cromwellt",
+        "url": "https://tatoeba.org/en/sentences/show/3757248",
+        "license": "CC BY 2.0 FR",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+      }
+    }
+  ]
+}

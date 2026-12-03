@@ -1,0 +1,1739 @@
+[
+  {
+    "id": "p5-01",
+    "part": 5,
+    "title": "Incomplete sentence 1",
+    "tags": [
+      "Ngữ pháp"
+    ],
+    "questions": [
+      {
+        "prompt": "_____ some clients prefer a printed statement, others prefer a digital copy.",
+        "options": [
+          "During",
+          "While",
+          "Regardless of",
+          "Despite"
+        ],
+        "answer": 1,
+        "why": "While đối chiếu hai nhóm khách hàng và mở đầu một mệnh đề.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p5-02",
+    "part": 5,
+    "title": "Incomplete sentence 2",
+    "tags": [
+      "Từ loại"
+    ],
+    "questions": [
+      {
+        "prompt": "The upgraded lift moves passengers _____ between the two galleries.",
+        "options": [
+          "smooth",
+          "smoothness",
+          "smoothest",
+          "smoothly"
+        ],
+        "answer": 3,
+        "why": "Smoothly bổ nghĩa cho động từ moves.",
+        "tag": "Từ loại"
+      }
+    ]
+  },
+  {
+    "id": "p5-03",
+    "part": 5,
+    "title": "Incomplete sentence 3",
+    "tags": [
+      "Từ vựng"
+    ],
+    "questions": [
+      {
+        "prompt": "The tailor will _____ the sleeves at no extra charge if they are too long.",
+        "options": [
+          "shorten",
+          "soften",
+          "subtract",
+          "weaken"
+        ],
+        "answer": 0,
+        "why": "Shorten the sleeves nghĩa là sửa cho tay áo ngắn lại.",
+        "tag": "Từ vựng"
+      }
+    ]
+  },
+  {
+    "id": "p5-04",
+    "part": 5,
+    "title": "Incomplete sentence 4",
+    "tags": [
+      "Ngữ pháp"
+    ],
+    "questions": [
+      {
+        "prompt": "Nobody on the selection panel _____ related to the winning architect.",
+        "options": [
+          "be",
+          "have",
+          "are",
+          "is"
+        ],
+        "answer": 3,
+        "why": "Nobody làm chủ ngữ số ít nên dùng is.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p5-05",
+    "part": 5,
+    "title": "Incomplete sentence 5",
+    "tags": [
+      "Ngữ pháp"
+    ],
+    "questions": [
+      {
+        "prompt": "Membership cards remain valid _____ one year from the date of issue.",
+        "options": [
+          "for",
+          "since",
+          "by",
+          "until"
+        ],
+        "answer": 0,
+        "why": "For chỉ độ dài thời gian là một năm.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p5-06",
+    "part": 5,
+    "title": "Incomplete sentence 6",
+    "tags": [
+      "Từ loại"
+    ],
+    "questions": [
+      {
+        "prompt": "The museum owes much of its success to the _____ of its guides.",
+        "options": [
+          "enthusiastically",
+          "enthusiasm",
+          "enthusiastic",
+          "enthuse"
+        ],
+        "answer": 1,
+        "why": "The và cụm of its guides bao quanh danh từ enthusiasm.",
+        "tag": "Từ loại"
+      }
+    ]
+  },
+  {
+    "id": "p5-07",
+    "part": 5,
+    "title": "Incomplete sentence 7",
+    "tags": [
+      "Từ vựng"
+    ],
+    "questions": [
+      {
+        "prompt": "Please _____ the receipt as proof of payment until the warranty expires.",
+        "options": [
+          "retain",
+          "translate",
+          "advertise",
+          "scatter"
+        ],
+        "answer": 0,
+        "why": "Retain nghĩa là giữ lại, phù hợp với biên nhận bảo hành.",
+        "tag": "Từ vựng"
+      }
+    ]
+  },
+  {
+    "id": "p5-08",
+    "part": 5,
+    "title": "Incomplete sentence 8",
+    "tags": [
+      "Ngữ pháp"
+    ],
+    "questions": [
+      {
+        "prompt": "Furniture _____ locally costs less to transport to the showroom.",
+        "options": [
+          "making",
+          "makes",
+          "made",
+          "make"
+        ],
+        "answer": 2,
+        "why": "Made locally rút gọn mệnh đề bị động which is made locally.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p5-09",
+    "part": 5,
+    "title": "Incomplete sentence 9",
+    "tags": [
+      "Từ loại"
+    ],
+    "questions": [
+      {
+        "prompt": "Inquiries should be addressed _____ to the membership office.",
+        "options": [
+          "directness",
+          "directly",
+          "director",
+          "direction"
+        ],
+        "answer": 1,
+        "why": "Directly bổ nghĩa cho addressed, nghĩa là gửi thẳng tới văn phòng.",
+        "tag": "Từ loại"
+      }
+    ]
+  },
+  {
+    "id": "p5-10",
+    "part": 5,
+    "title": "Incomplete sentence 10",
+    "tags": [
+      "Từ vựng"
+    ],
+    "questions": [
+      {
+        "prompt": "The photographer requested a cash _____ before reserving the date.",
+        "options": [
+          "withdrawal",
+          "surplus",
+          "discount",
+          "deposit"
+        ],
+        "answer": 3,
+        "why": "Khoản trả trước để giữ ngày là một deposit.",
+        "tag": "Từ vựng"
+      }
+    ]
+  },
+  {
+    "id": "p5-11",
+    "part": 5,
+    "title": "Incomplete sentence 11",
+    "tags": [
+      "Ngữ pháp"
+    ],
+    "questions": [
+      {
+        "prompt": "An employee _____ locker was damaged must contact security.",
+        "options": [
+          "whose",
+          "who",
+          "which",
+          "whom"
+        ],
+        "answer": 0,
+        "why": "Whose chỉ sở hữu giữa employee và locker.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p5-12",
+    "part": 5,
+    "title": "Incomplete sentence 12",
+    "tags": [
+      "Ngữ pháp"
+    ],
+    "questions": [
+      {
+        "prompt": "If the sample meets our specifications, we _____ two hundred units next week.",
+        "options": [
+          "were ordering",
+          "will order",
+          "had ordered",
+          "ordered"
+        ],
+        "answer": 1,
+        "why": "Mệnh đề if hiện tại chỉ điều kiện thực tế cho hành động tương lai.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p5-13",
+    "part": 5,
+    "title": "Incomplete sentence 13",
+    "tags": [
+      "Từ loại"
+    ],
+    "questions": [
+      {
+        "prompt": "Attendance is _____ for all employees who handle refrigerated goods.",
+        "options": [
+          "compel",
+          "compulsion",
+          "compulsorily",
+          "compulsory"
+        ],
+        "answer": 3,
+        "why": "Sau is cần tính từ compulsory, nghĩa là bắt buộc.",
+        "tag": "Từ loại"
+      }
+    ]
+  },
+  {
+    "id": "p5-14",
+    "part": 5,
+    "title": "Incomplete sentence 14",
+    "tags": [
+      "Từ vựng"
+    ],
+    "questions": [
+      {
+        "prompt": "The manager will _____ a time for the inspection that suits both tenants.",
+        "options": [
+          "repair",
+          "vacate",
+          "insist",
+          "arrange"
+        ],
+        "answer": 3,
+        "why": "Arrange a time là thu xếp thời gian.",
+        "tag": "Từ vựng"
+      }
+    ]
+  },
+  {
+    "id": "p5-15",
+    "part": 5,
+    "title": "Incomplete sentence 15",
+    "tags": [
+      "Ngữ pháp"
+    ],
+    "questions": [
+      {
+        "prompt": "The fare includes admission to the observatory _____ a return ferry ticket.",
+        "options": [
+          "even though",
+          "as well as",
+          "owing",
+          "rather"
+        ],
+        "answer": 1,
+        "why": "As well as nối hai thành phần cùng được bao gồm trong vé.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p5-16",
+    "part": 5,
+    "title": "Incomplete sentence 16",
+    "tags": [
+      "Ngữ pháp"
+    ],
+    "questions": [
+      {
+        "prompt": "The accountant suggested _____ two separate invoices for the purchases.",
+        "options": [
+          "issued",
+          "issue",
+          "to issue",
+          "issuing"
+        ],
+        "answer": 3,
+        "why": "Suggest đi với V-ing khi đề xuất một việc.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p5-17",
+    "part": 5,
+    "title": "Incomplete sentence 17",
+    "tags": [
+      "Từ loại"
+    ],
+    "questions": [
+      {
+        "prompt": "The incoming director has _____ experience in the shipping sector.",
+        "options": [
+          "extensively",
+          "extension",
+          "extend",
+          "extensive"
+        ],
+        "answer": 3,
+        "why": "Trước experience cần tính từ extensive chỉ kinh nghiệm sâu rộng.",
+        "tag": "Từ loại"
+      }
+    ]
+  },
+  {
+    "id": "p5-18",
+    "part": 5,
+    "title": "Incomplete sentence 18",
+    "tags": [
+      "Từ loại"
+    ],
+    "questions": [
+      {
+        "prompt": "Participation in the quiz is entirely _____.",
+        "options": [
+          "voluntary",
+          "volunteerism",
+          "volunteered",
+          "voluntarily"
+        ],
+        "answer": 0,
+        "why": "Entirely bổ nghĩa cho tính từ voluntary đứng sau is.",
+        "tag": "Từ loại"
+      }
+    ]
+  },
+  {
+    "id": "p5-19",
+    "part": 5,
+    "title": "Incomplete sentence 19",
+    "tags": [
+      "Từ vựng"
+    ],
+    "questions": [
+      {
+        "prompt": "The opening act had to _____ its performance because of the storm.",
+        "options": [
+          "compile",
+          "postpone",
+          "invoice",
+          "recruit"
+        ],
+        "answer": 1,
+        "why": "Postpone a performance là hoãn buổi diễn.",
+        "tag": "Từ vựng"
+      }
+    ]
+  },
+  {
+    "id": "p5-20",
+    "part": 5,
+    "title": "Incomplete sentence 20",
+    "tags": [
+      "Ngữ pháp"
+    ],
+    "questions": [
+      {
+        "prompt": "The apprentice has not worked at the Riverside branch _____.",
+        "options": [
+          "ever since",
+          "yesterday",
+          "yet",
+          "soon"
+        ],
+        "answer": 2,
+        "why": "Yet đứng cuối câu phủ định ở hiện tại hoàn thành.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p5-21",
+    "part": 5,
+    "title": "Incomplete sentence 21",
+    "tags": [
+      "Ngữ pháp"
+    ],
+    "questions": [
+      {
+        "prompt": "There is very _____ storage space behind the reception desk.",
+        "options": [
+          "many",
+          "several",
+          "few",
+          "little"
+        ],
+        "answer": 3,
+        "why": "Space chỉ dung lượng là danh từ không đếm được nên dùng little.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p5-22",
+    "part": 5,
+    "title": "Incomplete sentence 22",
+    "tags": [
+      "Từ loại"
+    ],
+    "questions": [
+      {
+        "prompt": "Several guests commented _____ on the improved breakfast menu.",
+        "options": [
+          "favorite",
+          "favor",
+          "favorably",
+          "favorable"
+        ],
+        "answer": 2,
+        "why": "Comment favorably on nghĩa là nhận xét tích cực về điều gì.",
+        "tag": "Từ loại"
+      }
+    ]
+  },
+  {
+    "id": "p5-23",
+    "part": 5,
+    "title": "Incomplete sentence 23",
+    "tags": [
+      "Từ vựng"
+    ],
+    "questions": [
+      {
+        "prompt": "The emergency exit must remain _____ at all times.",
+        "options": [
+          "unspoken",
+          "unanswered",
+          "unobstructed",
+          "undecided"
+        ],
+        "answer": 2,
+        "why": "Unobstructed chỉ lối ra thông thoáng, không bị chặn.",
+        "tag": "Từ vựng"
+      }
+    ]
+  },
+  {
+    "id": "p5-24",
+    "part": 5,
+    "title": "Incomplete sentence 24",
+    "tags": [
+      "Ngữ pháp"
+    ],
+    "questions": [
+      {
+        "prompt": "The route will be altered _____ a new bridge is being built.",
+        "options": [
+          "because",
+          "due to",
+          "regardless of",
+          "despite"
+        ],
+        "answer": 0,
+        "why": "Because đứng trước mệnh đề nêu lý do thay đổi tuyến.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p5-25",
+    "part": 5,
+    "title": "Incomplete sentence 25",
+    "tags": [
+      "Từ loại"
+    ],
+    "questions": [
+      {
+        "prompt": "A _____ of the consultant's findings appears on the final page.",
+        "options": [
+          "summarized",
+          "summary",
+          "summarize",
+          "summarily"
+        ],
+        "answer": 1,
+        "why": "Sau a cần danh từ đếm được. Summary nghĩa là bản tóm tắt.",
+        "tag": "Từ loại"
+      }
+    ]
+  },
+  {
+    "id": "p5-26",
+    "part": 5,
+    "title": "Incomplete sentence 26",
+    "tags": [
+      "Từ vựng"
+    ],
+    "questions": [
+      {
+        "prompt": "The librarian will _____ the loan once if no one else has reserved the book.",
+        "options": [
+          "collect",
+          "release",
+          "impose",
+          "renew"
+        ],
+        "answer": 3,
+        "why": "Renew the loan là gia hạn mượn sách.",
+        "tag": "Từ vựng"
+      }
+    ]
+  },
+  {
+    "id": "p5-27",
+    "part": 5,
+    "title": "Incomplete sentence 27",
+    "tags": [
+      "Ngữ pháp"
+    ],
+    "questions": [
+      {
+        "prompt": "The West Room is brighter _____ the room across the corridor.",
+        "options": [
+          "than",
+          "as",
+          "to",
+          "of"
+        ],
+        "answer": 0,
+        "why": "Dạng so sánh hơn brighter đi với than.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p5-28",
+    "part": 5,
+    "title": "Incomplete sentence 28",
+    "tags": [
+      "Từ loại"
+    ],
+    "questions": [
+      {
+        "prompt": "Invoices lacking an order number are returned _____.",
+        "options": [
+          "automatically",
+          "automation",
+          "automate",
+          "automatic"
+        ],
+        "answer": 0,
+        "why": "Automatically là trạng từ chỉ cách hệ thống trả lại hóa đơn.",
+        "tag": "Từ loại"
+      }
+    ]
+  },
+  {
+    "id": "p5-29",
+    "part": 5,
+    "title": "Incomplete sentence 29",
+    "tags": [
+      "Từ vựng"
+    ],
+    "questions": [
+      {
+        "prompt": "The inspector's visit will _____ with the annual shutdown of the mill.",
+        "options": [
+          "rely",
+          "belong",
+          "coincide",
+          "consist"
+        ],
+        "answer": 2,
+        "why": "Coincide with nghĩa là xảy ra trùng thời điểm.",
+        "tag": "Từ vựng"
+      }
+    ]
+  },
+  {
+    "id": "p5-30",
+    "part": 5,
+    "title": "Incomplete sentence 30",
+    "tags": [
+      "Ngữ pháp"
+    ],
+    "questions": [
+      {
+        "prompt": "The lights were still on when the last researcher _____ the building.",
+        "options": [
+          "left",
+          "leaves",
+          "has left",
+          "will leave"
+        ],
+        "answer": 0,
+        "why": "Hai sự kiện được đặt trong quá khứ. Left là dạng quá khứ của leave.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p6-01",
+    "part": 6,
+    "title": "A change to the allotment draw",
+    "tags": [
+      "Email",
+      "Ngữ pháp",
+      "Từ vựng",
+      "Điền câu",
+      "Từ loại"
+    ],
+    "passage": "Dear gardeners,\n\nThis year the association received more applications [131] it has garden plots. We will therefore assign the available spaces by drawing names in public. Two committee members will [132] the draw at the park office on the tenth.\n\n[133] If a successful applicant declines a plot, we will offer it to the first person on that list. Please ensure your telephone number is current so we can reach you [134].",
+    "questions": [
+      {
+        "prompt": "Choose the best option for [131].",
+        "options": [
+          "as",
+          "to",
+          "than",
+          "of"
+        ],
+        "answer": 2,
+        "why": "Cấu trúc so sánh more ... than diễn tả số đơn vượt quá số lô.",
+        "tag": "Ngữ pháp"
+      },
+      {
+        "prompt": "Choose the best option for [132].",
+        "options": [
+          "overhear",
+          "oversee",
+          "overrun",
+          "overtake"
+        ],
+        "answer": 1,
+        "why": "Oversee a draw là giám sát buổi bốc thăm.",
+        "tag": "Từ vựng"
+      },
+      {
+        "prompt": "Which sentence best fits [133]?",
+        "options": [
+          "The remaining names will form a waiting list.",
+          "Twelve tools were purchased in March.",
+          "Members may grow herbs or flowers.",
+          "The gate has recently been painted."
+        ],
+        "answer": 0,
+        "why": "That list ở câu sau phải chỉ danh sách chờ vừa được nhắc tới.",
+        "tag": "Điền câu"
+      },
+      {
+        "prompt": "Choose the best option for [134].",
+        "options": [
+          "prompt",
+          "promptly",
+          "promptness",
+          "prompter"
+        ],
+        "answer": 1,
+        "why": "Reach you promptly nghĩa là liên hệ với bạn nhanh chóng.",
+        "tag": "Từ loại"
+      }
+    ]
+  },
+  {
+    "id": "p6-02",
+    "part": 6,
+    "title": "Returnable chilled boxes",
+    "tags": [
+      "Thông báo",
+      "Ngữ pháp",
+      "Từ vựng",
+      "Điền câu"
+    ],
+    "passage": "To our meal subscribers,\n\nYour next order will arrive in a returnable chilled box. The box is designed to keep food at a safe temperature [135] transit. Please empty it as soon as the driver arrives, then wipe the interior with a [136] cloth.\n\n[137] The driver will exchange it for a full box when your following order arrives. We will charge a replacement fee only if the box is lost or [138] beyond repair.",
+    "questions": [
+      {
+        "prompt": "Choose the best option for [135].",
+        "options": [
+          "during",
+          "since it",
+          "although",
+          "while"
+        ],
+        "answer": 0,
+        "why": "During theo sau bởi danh từ transit.",
+        "tag": "Ngữ pháp"
+      },
+      {
+        "prompt": "Choose the best option for [136].",
+        "options": [
+          "steep",
+          "hollow",
+          "fierce",
+          "damp"
+        ],
+        "answer": 3,
+        "why": "Damp cloth là khăn hơi ẩm dùng để lau.",
+        "tag": "Từ vựng"
+      },
+      {
+        "prompt": "Which sentence best fits [137]?",
+        "options": [
+          "Keep the empty box until your next delivery.",
+          "Drivers use bicycles in dry weather.",
+          "All menus list ingredients by weight.",
+          "A lunch order includes a dessert."
+        ],
+        "answer": 0,
+        "why": "Câu sau cho biết khi nào tài xế đổi hộp cũ lấy hộp đầy.",
+        "tag": "Điền câu"
+      },
+      {
+        "prompt": "Choose the best option for [138].",
+        "options": [
+          "damaged",
+          "damaging with",
+          "damages",
+          "damage"
+        ],
+        "answer": 0,
+        "why": "Lost và damaged là hai phân từ song song trong cấu trúc bị động.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p6-03",
+    "part": 6,
+    "title": "Short films at lunch",
+    "tags": [
+      "Bản tin",
+      "Ngữ pháp",
+      "Từ loại",
+      "Điền câu"
+    ],
+    "passage": "Employees who enjoy documentary films can now attend free screenings over lunch. The events, [139] by the media society, will take place in Training Room B. Each film lasts about twenty minutes, leaving time for a brief [140] afterward.\n\n[141] A desk beside the door will hold written summaries for those who arrive late. To keep the presentations running [142], please switch your phones to silent mode before entering.",
+    "questions": [
+      {
+        "prompt": "Choose the best option for [139].",
+        "options": [
+          "organized",
+          "organize",
+          "organizes",
+          "organizing"
+        ],
+        "answer": 0,
+        "why": "Organized by ... là cụm phân từ bị động bổ nghĩa cho events.",
+        "tag": "Ngữ pháp"
+      },
+      {
+        "prompt": "Choose the best option for [140].",
+        "options": [
+          "discussed",
+          "discuss",
+          "discussion",
+          "discussing of"
+        ],
+        "answer": 2,
+        "why": "Sau a brief cần danh từ đếm được discussion.",
+        "tag": "Từ loại"
+      },
+      {
+        "prompt": "Which sentence best fits [141]?",
+        "options": [
+          "The projector was made overseas.",
+          "You may join a screening even if you miss the beginning.",
+          "The society also has a cycling club.",
+          "The entrance opens onto a garden."
+        ],
+        "answer": 1,
+        "why": "Câu sau nói cách người đến muộn theo dõi phim qua bản tóm tắt.",
+        "tag": "Điền câu"
+      },
+      {
+        "prompt": "Choose the best option for [142].",
+        "options": [
+          "smoother than",
+          "smooth",
+          "smoothness",
+          "smoothly"
+        ],
+        "answer": 3,
+        "why": "Running smoothly nghĩa là diễn ra suôn sẻ.",
+        "tag": "Từ loại"
+      }
+    ]
+  },
+  {
+    "id": "p6-04",
+    "part": 6,
+    "title": "Stonebridge lamp repair",
+    "tags": [
+      "Quảng cáo",
+      "Từ vựng",
+      "Ngữ pháp",
+      "Điền câu"
+    ],
+    "passage": "A favorite reading lamp need not be thrown away just because its switch fails. At Stonebridge Lamp Repair we can [143] most worn switches and cords. Bring the complete lamp so our staff can test [144] after the work is done.\n\n[145] We will call you with an estimate once we have examined the fitting. No repair will begin [146] you agree to the quoted price.",
+    "questions": [
+      {
+        "prompt": "Choose the best option for [143].",
+        "options": [
+          "export",
+          "discard all",
+          "print",
+          "replace"
+        ],
+        "answer": 3,
+        "why": "Replace worn switches là thay các công tắc bị mòn.",
+        "tag": "Từ vựng"
+      },
+      {
+        "prompt": "Choose the best option for [144].",
+        "options": [
+          "it",
+          "ours",
+          "theirs",
+          "them"
+        ],
+        "answer": 0,
+        "why": "It thay cho the complete lamp ở số ít.",
+        "tag": "Ngữ pháp"
+      },
+      {
+        "prompt": "Which sentence best fits [145]?",
+        "options": [
+          "Some older lamps require special parts.",
+          "Our lampshades come in six colors.",
+          "The showroom closes early in summer.",
+          "The bus stops at the post office."
+        ],
+        "answer": 0,
+        "why": "Việc mẫu cũ cần phụ tùng đặc biệt giải thích tại sao phải xem bộ phận lắp rồi mới báo giá.",
+        "tag": "Điền câu"
+      },
+      {
+        "prompt": "Choose the best option for [146].",
+        "options": [
+          "despite",
+          "until",
+          "during",
+          "throughout"
+        ],
+        "answer": 1,
+        "why": "No ... until diễn tả việc chỉ bắt đầu sau khi khách đồng ý.",
+        "tag": "Ngữ pháp"
+      }
+    ]
+  },
+  {
+    "id": "p7-01",
+    "part": 7,
+    "title": "A new pickup point",
+    "tags": [
+      "Một đoạn",
+      "Thông báo"
+    ],
+    "passage": "Customers collecting repaired watches after five should ring the brass bell at our side door. The main shop closes at five, but a technician remains in the workshop until six on weekdays. Bring your job slip. Payments after five must be made by card because the cash drawer will already be locked.",
+    "questions": [
+      {
+        "prompt": "Which entrance is available after five?",
+        "options": [
+          "The delivery ramp",
+          "The staff car park gate",
+          "The side door",
+          "The main shop door"
+        ],
+        "answer": 2,
+        "why": "Thông báo chỉ dẫn bấm chuông ở cửa bên.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "Why must late customers pay by card?",
+        "options": [
+          "The cash drawer is locked.",
+          "The technician charges extra.",
+          "The repairs are prepaid.",
+          "The main shop accepts only cash."
+        ],
+        "answer": 0,
+        "why": "Ngăn đựng tiền mặt đã khóa sau giờ đóng cửa.",
+        "tag": "Tìm thông tin"
+      }
+    ]
+  },
+  {
+    "id": "p7-02",
+    "part": 7,
+    "title": "Keeping the balcony seats",
+    "tags": [
+      "Một đoạn",
+      "Email"
+    ],
+    "passage": "From: Emil, Concert Office • To: Pat\n\nWe can hold the sixteen balcony seats for your choir until noon tomorrow. Your deposit secures all sixteen even if you do not yet know the singers' names. Please send the names a week before the concert so we can print individual tickets. Late additions can buy regular seats, but we cannot promise those seats will be adjacent.",
+    "questions": [
+      {
+        "prompt": "How many seats are on hold?",
+        "options": [
+          "Twelve",
+          "Twenty",
+          "Sixteen",
+          "Eight"
+        ],
+        "answer": 2,
+        "why": "Thư xác nhận đang giữ mười sáu ghế ban công.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "What secures the group seats?",
+        "options": [
+          "A list of every singer today",
+          "A choir performance",
+          "Printed tickets",
+          "A deposit"
+        ],
+        "answer": 3,
+        "why": "Khoản đặt cọc bảo đảm giữ đủ số ghế.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "What is uncertain for late additions?",
+        "options": [
+          "Whether the choir sings first",
+          "Whether they need a ticket",
+          "Whether the concert will take place",
+          "Whether they will sit beside the choir"
+        ],
+        "answer": 3,
+        "why": "Adjacent nói đến vị trí sát các ghế khác của nhóm.",
+        "tag": "Suy luận"
+      }
+    ]
+  },
+  {
+    "id": "p7-03",
+    "part": 7,
+    "title": "Making a roof visible",
+    "tags": [
+      "Một đoạn",
+      "Bài báo"
+    ],
+    "passage": "An aerial survey team had trouble identifying the old fish market in its city photographs because four warehouses nearby had similar roofs. Market traders agreed to paint a single yellow square on the market roof. The survey team can now use the square as a reference point without asking the other buildings to change their appearance.",
+    "questions": [
+      {
+        "prompt": "Why did the team have difficulty?",
+        "options": [
+          "The camera could not record color.",
+          "Several roofs looked alike.",
+          "Traders opposed all photographs.",
+          "The market moved weekly."
+        ],
+        "answer": 1,
+        "why": "Bốn nhà kho gần đó có mái tương tự.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "What changed as a result?",
+        "options": [
+          "All warehouses were repainted.",
+          "The market roof received a yellow square.",
+          "The market grew larger.",
+          "The survey was canceled."
+        ],
+        "answer": 1,
+        "why": "Người bán đồng ý vẽ một ô vuông vàng trên mái chợ.",
+        "tag": "Tìm thông tin"
+      }
+    ]
+  },
+  {
+    "id": "p7-04",
+    "part": 7,
+    "title": "A shorter print run",
+    "tags": [
+      "Một đoạn",
+      "Chuỗi tin nhắn"
+    ],
+    "passage": "Jo: Do we really need 500 concert flyers? Last month almost half were left in boxes.\n\nNico: The museum has agreed to display our digital poster. Let's print only 200 and put a code on each linking to the booking page.\n\nJo: Good. The library still wants paper copies for its counter. I'll deliver fifty there on Friday.",
+    "questions": [
+      {
+        "prompt": "Why does Jo question the quantity?",
+        "options": [
+          "The concert has fewer seats.",
+          "Many previous flyers went unused.",
+          "The museum requested 500.",
+          "The printer cannot print 500."
+        ],
+        "answer": 1,
+        "why": "Jo nhắc nhiều tờ tháng trước còn nguyên trong thùng.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "Where will the digital poster appear?",
+        "options": [
+          "On a concert ticket",
+          "At the library counter only",
+          "At the museum",
+          "On the printer's window"
+        ],
+        "answer": 2,
+        "why": "Bảo tàng đã đồng ý hiển thị áp phích điện tử.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "What will Jo do Friday?",
+        "options": [
+          "Collect unused museum posters",
+          "Open the booking page",
+          "Take fifty flyers to the library",
+          "Print five hundred tickets"
+        ],
+        "answer": 2,
+        "why": "Jo nhận mang năm mươi bản giấy đến quầy thư viện.",
+        "tag": "Tìm thông tin"
+      }
+    ]
+  },
+  {
+    "id": "p7-05",
+    "part": 7,
+    "title": "Outboard motor rental",
+    "tags": [
+      "Một đoạn",
+      "Hướng dẫn"
+    ],
+    "passage": "Record the fuel level before leaving the dock with a rental motor. Return the tank at the same level; any difference is billed at the dock rate. The rental includes a spare safety cord, which should stay in the tool pouch unless the main cord is lost. Staff will test the motor with you when you return.",
+    "questions": [
+      {
+        "prompt": "Which cost can be added at return?",
+        "options": [
+          "A standard motor test",
+          "One tool pouch",
+          "Use of the original cord",
+          "A fuel shortfall"
+        ],
+        "answer": 3,
+        "why": "Nếu mức nhiên liệu thấp hơn ban đầu thì tính tiền phần thiếu.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "Where should the spare cord normally stay?",
+        "options": [
+          "In the tool pouch",
+          "On the fuel cap",
+          "Around the dock post",
+          "At the ticket desk"
+        ],
+        "answer": 0,
+        "why": "Hướng dẫn yêu cầu giữ dây dự phòng trong túi dụng cụ.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "What will staff do with the customer?",
+        "options": [
+          "Test the returned motor",
+          "Photograph the safety cord",
+          "Issue a new dock rate",
+          "Refill every tank free"
+        ],
+        "answer": 0,
+        "why": "Nhân viên thử máy cùng khách khi trả.",
+        "tag": "Tìm thông tin"
+      }
+    ]
+  },
+  {
+    "id": "p7-06",
+    "part": 7,
+    "title": "A textile maker's open day",
+    "tags": [
+      "Một đoạn",
+      "Lịch trình"
+    ],
+    "passage": "Larch Weaving House • 10:00 dye garden tour, outdoors; 11:00 loom demonstration, main studio; 12:30 packed lunch, lawn; 13:15 pattern workshop, east room. A heavy shower will move lunch into the east room. The pattern workshop will start fifteen minutes later if that happens, allowing the tables to be cleared. The loom demonstration is unaffected.",
+    "questions": [
+      {
+        "prompt": "Which activity starts in the main studio?",
+        "options": [
+          "The garden tour",
+          "The packed lunch",
+          "The pattern workshop",
+          "The loom demonstration"
+        ],
+        "answer": 3,
+        "why": "Lịch ghi trình diễn máy dệt lúc 11:00 ở main studio.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "Where will guests eat during a heavy shower?",
+        "options": [
+          "In the dye garden",
+          "In the east room",
+          "In the main studio",
+          "On the lawn"
+        ],
+        "answer": 1,
+        "why": "Khi mưa to, bữa trưa chuyển vào phòng phía đông.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "At what time would the workshop start after a rainy lunch?",
+        "options": [
+          "13:00",
+          "12:45",
+          "13:15",
+          "13:30"
+        ],
+        "answer": 3,
+        "why": "Thời gian ban đầu 13:15 lùi mười lăm phút.",
+        "tag": "Suy luận"
+      }
+    ]
+  },
+  {
+    "id": "p7-07",
+    "part": 7,
+    "title": "Watercolor course review",
+    "tags": [
+      "Một đoạn",
+      "Bài đánh giá"
+    ],
+    "passage": "I joined Mira's one-day watercolor class to learn how to paint reflections. Our small group practiced on paper before walking to the canal. The instructor showed each person how to correct one painting. I appreciated that individual attention, though I would advise bringing a folding stool; the stone wall beside the water was uncomfortable after an hour. Paint and paper were supplied.",
+    "questions": [
+      {
+        "prompt": "What skill did the reviewer seek?",
+        "options": [
+          "Painting reflections",
+          "Stretching canvases",
+          "Framing photographs",
+          "Making paper"
+        ],
+        "answer": 0,
+        "why": "Người viết muốn học cách vẽ hình phản chiếu.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "What aspect did the writer appreciate?",
+        "options": [
+          "A longer canal walk",
+          "A heated outdoor wall",
+          "A free folding stool",
+          "Individual guidance"
+        ],
+        "answer": 3,
+        "why": "Giảng viên chỉ cho từng người cách sửa một bức.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "What does the writer recommend bringing?",
+        "options": [
+          "A stone sample",
+          "A folding stool",
+          "Watercolor paints",
+          "Drawing paper"
+        ],
+        "answer": 1,
+        "why": "Bức tường ngồi không thoải mái nên tác giả đề xuất mang ghế xếp.",
+        "tag": "Tìm thông tin"
+      }
+    ]
+  },
+  {
+    "id": "p7-08",
+    "part": 7,
+    "title": "A spare delivery key",
+    "tags": [
+      "Một đoạn",
+      "Email"
+    ],
+    "passage": "The key we keep for the milk driver went missing on Monday. Until a replacement arrives, please meet the delivery at the back gate at 6:30. There is no need to unlock the front door for the driver. On Thursday I will meet the delivery myself, as the early shift will be attending a first-aid session. — Sylvia",
+    "questions": [
+      {
+        "prompt": "Why has the delivery routine changed?",
+        "options": [
+          "A key cannot be found.",
+          "The front door is broken.",
+          "The driver changed companies.",
+          "The milk order has doubled."
+        ],
+        "answer": 0,
+        "why": "Chìa khóa để riêng cho tài xế giao sữa bị mất.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "Where should staff meet the driver?",
+        "options": [
+          "At the back gate",
+          "At the training room",
+          "At the front door",
+          "In the main road"
+        ],
+        "answer": 0,
+        "why": "Thư chỉ rõ back gate.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "Why will Sylvia handle Thursday's delivery?",
+        "options": [
+          "A replacement key is arriving.",
+          "The driver will be late.",
+          "The early shift has training.",
+          "The front door will be painted."
+        ],
+        "answer": 2,
+        "why": "Ca sớm có buổi học sơ cứu hôm thứ Năm.",
+        "tag": "Tìm thông tin"
+      }
+    ]
+  },
+  {
+    "id": "p7-09",
+    "part": 7,
+    "title": "Express alterations",
+    "tags": [
+      "Một đoạn",
+      "Quảng cáo"
+    ],
+    "passage": "Hem House offers same-day trouser shortening for items received before ten on weekdays. Express service covers ordinary hems only. Lined trousers or cuffs require a fitting and take three working days. The express fee is waived for customers who bring two eligible pairs together; the regular alteration charge still applies to each pair.",
+    "questions": [
+      {
+        "prompt": "Which item is eligible for express service?",
+        "options": [
+          "A jacket sleeve",
+          "Ordinary unlined trousers",
+          "Trousers with cuffs",
+          "Any lined trousers"
+        ],
+        "answer": 1,
+        "why": "Dịch vụ nhanh chỉ áp dụng cho gấu thường.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "When must eligible items arrive?",
+        "options": [
+          "Before noon on Sunday",
+          "After a fitting on Saturday",
+          "Before ten on a weekday",
+          "Three days before collection"
+        ],
+        "answer": 2,
+        "why": "Quảng cáo nêu thời hạn nhận trước mười giờ ngày thường.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "What must customers still pay for two qualifying pairs?",
+        "options": [
+          "Two express fees",
+          "A fitting fee for cuffs",
+          "The regular charge for each pair",
+          "A weekend collection fee"
+        ],
+        "answer": 2,
+        "why": "Chỉ miễn phụ phí làm nhanh; tiền sửa thường vẫn tính từng chiếc.",
+        "tag": "Suy luận"
+      }
+    ]
+  },
+  {
+    "id": "p7-10",
+    "part": 7,
+    "title": "Safe access to the roof garden",
+    "tags": [
+      "Một đoạn",
+      "Thông báo"
+    ],
+    "passage": "The roof garden reopens this week after tile repairs. Staff can use it during lunch, but the stairwell door must close behind each visitor to protect the building's fire barrier. A bench now stands near the southern wall. Leave the strip between the bench and the marked exit clear. Facilities will remove any planter left on this strip and keep it for one week at the ground-floor office.",
+    "questions": [
+      {
+        "prompt": "What work has just been completed?",
+        "options": [
+          "Stairwell painting",
+          "Replacement of all planters",
+          "Construction of a new office",
+          "Tile repairs"
+        ],
+        "answer": 3,
+        "why": "Thông báo nhắc tới sửa gạch trước khi mở lại.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "Why must the stairwell door close?",
+        "options": [
+          "To keep the garden warm",
+          "To protect floor paint",
+          "To reserve the bench",
+          "To maintain a fire barrier"
+        ],
+        "answer": 3,
+        "why": "Cửa khép giúp bảo vệ ngăn cháy của tòa nhà.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "Which area must be kept clear?",
+        "options": [
+          "The strip between the bench and exit",
+          "Every part of the ground floor",
+          "The whole southern wall",
+          "The entire stairwell roof"
+        ],
+        "answer": 0,
+        "why": "Thông báo chỉ rõ dải giữa ghế và lối thoát.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "How long will removed planters be stored?",
+        "options": [
+          "One lunch period",
+          "One month",
+          "One week",
+          "Until the next inspection only"
+        ],
+        "answer": 2,
+        "why": "Facilities giữ chậu tại văn phòng tầng trệt một tuần.",
+        "tag": "Tìm thông tin"
+      }
+    ]
+  },
+  {
+    "id": "p7-11",
+    "part": 7,
+    "title": "Getting posters to the courthouse",
+    "tags": [
+      "Nhiều đoạn",
+      "Bảng dịch vụ và email"
+    ],
+    "passage": "DELIVERY SERVICES • Cycle Local: same day, flat items up to 50 cm long, $8. Cargo Van: next working day, items up to 150 cm, $18. Counter Collect: recipient collects, free. Orders close at noon. Please measure protective packaging as well as the object inside. Our cyclists use enclosed boxes and cannot carry a long item strapped to a rack. Van deliveries are signed for at the address on the order; you can name a specific reception desk if the building has more than one entrance.\n\nEMAIL, Tuesday 09:10 • Six framed posters are packed in one crate 92 cm long. The courthouse staff cannot leave their desks to collect it. Delivery by Wednesday afternoon is fine. Please use the cheapest service that meets those requirements. We had considered unframing the posters and putting them in short mailing tubes, but the frames are part of the installation. The facilities manager would rather receive the whole crate at the service entrance, where a guard can sign for it.",
+    "questions": [
+      {
+        "prompt": "How long is the crate?",
+        "options": [
+          "150 cm",
+          "18 cm",
+          "92 cm",
+          "50 cm"
+        ],
+        "answer": 2,
+        "why": "Email nêu kích thước thùng là 92 cm.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "Why is Cycle Local unsuitable?",
+        "options": [
+          "It serves only courthouses.",
+          "It arrives too late.",
+          "It costs more than the van.",
+          "The crate exceeds the length limit."
+        ],
+        "answer": 3,
+        "why": "92 cm vượt giới hạn 50 cm của Cycle Local.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "Which service should be ordered?",
+        "options": [
+          "Cargo Van",
+          "Cycle Local",
+          "Counter Collect",
+          "No service is available"
+        ],
+        "answer": 0,
+        "why": "Xe van chở được 92 cm, giao ngày làm việc kế tiếp và không cần người nhận tự lấy.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "What should delivery cost?",
+        "options": [
+          "$18",
+          "$8",
+          "$26",
+          "Nothing"
+        ],
+        "answer": 0,
+        "why": "Dịch vụ đáp ứng yêu cầu là Cargo Van giá 18 đô.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "What prevents use of Counter Collect?",
+        "options": [
+          "The recipient cannot leave work to collect the crate.",
+          "The courthouse closes on Tuesday.",
+          "The sender missed the noon deadline.",
+          "The crate contains six posters."
+        ],
+        "answer": 0,
+        "why": "Nhân viên tòa án không thể rời bàn để nhận ở quầy.",
+        "tag": "Tìm thông tin"
+      }
+    ]
+  },
+  {
+    "id": "p7-12",
+    "part": 7,
+    "title": "A misplaced room charge",
+    "tags": [
+      "Nhiều đoạn",
+      "Hóa đơn và email"
+    ],
+    "passage": "HOTEL CHECKOUT • Room 407, two nights $220; breakfast vouchers $24; bicycle rental $18; total $262. Account charges appear on the final statement under the room number supplied by the department that provided the service. For bicycle hire, the signed paper sheet at the recreation desk is kept for thirty days. The cashier can check individual entries even after a guest has checked out.\n\nMESSAGE • I used the breakfast vouchers but never rented a bicycle. On the rental sheet I noticed the signature beside room 470 looks like a 7 has been written over a 0. Could you check whether that charge was posted to my room in error? I have already paid by card. — Finn The breakfast vouchers were collected by the two members of my party both mornings, so I am not asking you to look at those. If you find an error on the recreation desk sheet, please credit the same card I used at checkout.",
+    "questions": [
+      {
+        "prompt": "What charge does Finn accept?",
+        "options": [
+          "A parking fine",
+          "Breakfast vouchers",
+          "Late departure",
+          "Bicycle rental"
+        ],
+        "answer": 1,
+        "why": "Finn xác nhận đã dùng phiếu ăn sáng.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "What does Finn suspect?",
+        "options": [
+          "Two room numbers were confused.",
+          "A second bicycle was delivered.",
+          "Breakfast was charged twice.",
+          "His bank card expired."
+        ],
+        "answer": 0,
+        "why": "Thư đối chiếu phòng 407 với số 470 trên phiếu thuê.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "What should the corrected total be if Finn is right?",
+        "options": [
+          "$262",
+          "$244",
+          "$220",
+          "$238"
+        ],
+        "answer": 1,
+        "why": "262 trừ khoản thuê xe 18 còn 244 đô.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "What evidence does Finn mention?",
+        "options": [
+          "Handwriting on the rental sheet",
+          "A breakfast menu",
+          "A bicycle photograph",
+          "A receipt from room service"
+        ],
+        "answer": 0,
+        "why": "Finn mô tả con số có vẻ bị viết đè trên phiếu thuê.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "Why might a refund be needed?",
+        "options": [
+          "Finn has already paid the full amount.",
+          "The stay was canceled early.",
+          "The hotel no longer accepts cards.",
+          "The bicycle was damaged."
+        ],
+        "answer": 0,
+        "why": "Thư nhắc Finn đã thanh toán bằng thẻ.",
+        "tag": "Suy luận"
+      }
+    ]
+  },
+  {
+    "id": "p7-13",
+    "part": 7,
+    "title": "Bookbinding supplies for class",
+    "tags": [
+      "Nhiều đoạn",
+      "Quảng cáo, đăng ký và email"
+    ],
+    "passage": "SUPPLY LIST • One starter pack serves two learners and costs $16. A tutor's demonstration pack is supplied free when at least five starter packs are ordered. Pickup only. Each pack contains two needles, thread and enough paper for two separate notebooks. For an odd number of learners, buy a complete extra pack; we cannot divide packs over the counter. The free demonstration pack is for the tutor and cannot be substituted for a learner's pack.\n\nCLASS ROLL • Saturday class: 9 registered learners, 1 tutor. The tutor will demonstrate separately. Class size is limited by the number of places at the worktables, not by the stock of supplies. One seat was still free when this list was sent to the shop on Monday morning.\n\nEMAIL • One more learner has just confirmed. Please buy exactly enough packs for everyone, including the new learner. I can collect them on Friday. — Ana The new learner will occupy the spare seat on the roll, so there is no need to book another table. Please put the packs under the tutor's name; I will bring the emailed order confirmation when I come.",
+    "questions": [
+      {
+        "prompt": "How many learners are now expected?",
+        "options": [
+          "Ten",
+          "Eleven",
+          "Eight",
+          "Nine"
+        ],
+        "answer": 0,
+        "why": "Danh sách có chín học viên và email bổ sung một.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "How many starter packs are necessary?",
+        "options": [
+          "Four",
+          "Five",
+          "Ten",
+          "Six"
+        ],
+        "answer": 1,
+        "why": "Mỗi bộ dùng cho hai học viên nên mười người cần năm bộ.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "How much will the starter packs cost?",
+        "options": [
+          "$80",
+          "$160",
+          "$96",
+          "$64"
+        ],
+        "answer": 0,
+        "why": "Năm bộ nhân 16 đô bằng 80 đô.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "Why can the tutor receive a separate pack free?",
+        "options": [
+          "The tutor is listed first.",
+          "The class is on Saturday.",
+          "Ana collects the supplies.",
+          "The order meets the five-pack threshold."
+        ],
+        "answer": 3,
+        "why": "Đơn mua năm starter packs đủ điều kiện nhận bộ trình diễn miễn phí.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "How will the supplies reach the class organizer?",
+        "options": [
+          "A learner will deliver them on Saturday.",
+          "The shop will post them.",
+          "The tutor will make them.",
+          "Ana will collect them."
+        ],
+        "answer": 3,
+        "why": "Email nói Ana có thể đến lấy vào thứ Sáu.",
+        "tag": "Tìm thông tin"
+      }
+    ]
+  },
+  {
+    "id": "p7-14",
+    "part": 7,
+    "title": "Quiet sessions at an aquarium",
+    "tags": [
+      "Nhiều đoạn",
+      "Thông báo, lịch và tin nhắn"
+    ],
+    "passage": "VISITOR NOTE • Quiet sessions limit admission and turn off recorded commentary. Live feeding talks run as usual. Places must be reserved. Standard sessions do not require reservations. The feeding talks take place at the open pool, and a keeper answers questions afterward. There are no loudspeakers or recorded music at that pool during a quiet session. A booking covers admission to the entire aquarium for the stated hour.\n\nTUESDAY • 09:00–10:00 Quiet; 10:00–12:00 Standard; 12:00–13:00 Quiet. Turtle feeding talk: 09:30 and 11:30. Visitors may enter the quiet session at any point within the reserved hour. At the end of the hour they may move into the standard visitor areas, where the recorded announcements resume.\n\nCHAT • Dev: My niece wants to hear about turtles but finds recorded announcements upsetting. We can arrive as early as nine and must leave by eleven. Is there a suitable session? She is especially interested in what turtles eat and would like to ask the keeper a question. We are happy to arrive a little before the feeding starts rather than take a chance on a walk-in place.",
+    "questions": [
+      {
+        "prompt": "What is switched off during a quiet session?",
+        "options": [
+          "All lighting",
+          "Recorded commentary",
+          "Live feeding talks",
+          "Admission scanners"
+        ],
+        "answer": 1,
+        "why": "Thông báo nói tắt lời thuyết minh ghi sẵn.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "Which session suits Dev's party?",
+        "options": [
+          "09:00–10:00",
+          "A session after 13:00",
+          "12:00–13:00",
+          "10:00–12:00"
+        ],
+        "answer": 0,
+        "why": "Đợt yên tĩnh 9–10 có buổi nói về rùa 9:30 và kết thúc trước 11 giờ.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "What should Dev do first?",
+        "options": [
+          "Buy a recorded guide",
+          "Wait for the standard session",
+          "Reserve places",
+          "Contact the feeding staff"
+        ],
+        "answer": 2,
+        "why": "Phiên yên tĩnh phải giữ chỗ trước.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "When can Dev's niece hear the talk?",
+        "options": [
+          "09:30",
+          "12:30",
+          "09:00",
+          "11:30"
+        ],
+        "answer": 0,
+        "why": "Chỉ suất 9:30 vừa thuộc phiên yên tĩnh vừa trước lúc phải rời đi.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "What is true of live feeding talks?",
+        "options": [
+          "They run only at noon.",
+          "They continue in quiet sessions.",
+          "They are played as recordings.",
+          "They replace all standard sessions."
+        ],
+        "answer": 1,
+        "why": "Visitor Note nêu các buổi nói trực tiếp vẫn diễn ra như thường.",
+        "tag": "Tìm thông tin"
+      }
+    ]
+  },
+  {
+    "id": "p7-15",
+    "part": 7,
+    "title": "Selecting gloves for a workshop",
+    "tags": [
+      "Nhiều đoạn",
+      "Bảng giá, ghi chú và thư"
+    ],
+    "passage": "GLOVE CHART • GripLite: dry assembly, $4 per pair. AquaGrip: wet handling, $7 per pair. HeatSafe: hot trays, $12 per pair. Sizes S, M, L cost the same. Sold in pairs. Models are sold for the uses listed. A higher price does not mean a glove has been tested for every lower-priced model's task. The supplier recommends choosing by working conditions first, then consulting the size table.\n\nSUPERVISOR NOTE • The tile team works with wet clay, never hot trays. Two staff wear S, three wear M. The clay is rinsed frequently and the benches remain damp through the shift. The firing crew in another room unloads the finished tiles; its equipment is funded from a separate budget.\n\nPURCHASING EMAIL • The team will receive two pairs per person so a clean pair is always available. Use the lowest-priced model recommended for their task. Please show pairs, not individual gloves, on the order request; our last request was accidentally doubled when someone entered a quantity for left and right hands separately. Delivery to the studio is included in the quoted prices.",
+    "questions": [
+      {
+        "prompt": "Which model meets the stated need?",
+        "options": [
+          "HeatSafe",
+          "All three models",
+          "GripLite",
+          "AquaGrip"
+        ],
+        "answer": 3,
+        "why": "AquaGrip được chỉ định cho công việc tiếp xúc ướt như đất sét ướt.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "How many pairs in size M are required?",
+        "options": [
+          "Ten",
+          "Four",
+          "Six",
+          "Three"
+        ],
+        "answer": 2,
+        "why": "Ba người cỡ M nhận hai đôi mỗi người.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "Why are extra pairs being ordered?",
+        "options": [
+          "To test a new size",
+          "To handle hot trays",
+          "To keep a clean pair available",
+          "To distribute them to visitors"
+        ],
+        "answer": 2,
+        "why": "Email nói rõ mua hai đôi để luôn có đôi sạch.",
+        "tag": "Tìm thông tin"
+      },
+      {
+        "prompt": "What is the total cost?",
+        "options": [
+          "$35",
+          "$40",
+          "$70",
+          "$120"
+        ],
+        "answer": 2,
+        "why": "Năm người × hai đôi × 7 đô là 70 đô.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "What affects the listed price per pair?",
+        "options": [
+          "The person's name",
+          "The employee's shift",
+          "The model",
+          "The size"
+        ],
+        "answer": 2,
+        "why": "Bảng cho giá khác nhau theo mẫu và khẳng định mọi cỡ cùng giá.",
+        "tag": "Suy luận"
+      }
+    ]
+  }
+]

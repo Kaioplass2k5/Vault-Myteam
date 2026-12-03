@@ -1,0 +1,361 @@
+{
+  "id": "nature",
+  "title": "Thiên nhiên và môi trường",
+  "words": [
+    {
+      "term": "forest",
+      "ipa": "/ˈfɔrəst/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "rừng",
+      "example": "A narrow path runs through the forest."
+    },
+    {
+      "term": "meadow",
+      "ipa": "/ˈmɛdoʊ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đồng cỏ",
+      "example": "Wildflowers cover the meadow each spring."
+    },
+    {
+      "term": "valley",
+      "ipa": "/ˈvæli/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thung lũng",
+      "example": "A river flows through the valley below us."
+    },
+    {
+      "term": "hill",
+      "ipa": "/hɪl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đồi",
+      "example": "A lone tree stands on top of the hill."
+    },
+    {
+      "term": "mountain",
+      "ipa": "/ˈmaʊntən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "núi",
+      "example": "The mountain stays white with snow until June."
+    },
+    {
+      "term": "cliff",
+      "ipa": "/klɪf/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vách đá dựng đứng",
+      "example": "Seabirds nest on the face of the cliff."
+    },
+    {
+      "term": "cave",
+      "ipa": "/keɪv/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hang động",
+      "example": "We found a small cave behind the waterfall."
+    },
+    {
+      "term": "island",
+      "ipa": "/ˈaɪlənd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đảo",
+      "example": "The island has birds found nowhere else.",
+      "usage": "Chữ s trong island không được phát âm."
+    },
+    {
+      "term": "coast",
+      "ipa": "/koʊst/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vùng ven biển",
+      "example": "Whales pass this coast every winter."
+    },
+    {
+      "term": "beach",
+      "ipa": "/biːtʃ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bãi biển",
+      "example": "Baby turtles crossed the beach at night."
+    },
+    {
+      "term": "shore",
+      "ipa": "/ʃɔr/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bờ nước",
+      "example": "Reeds grow along the shore of the lake."
+    },
+    {
+      "term": "reef",
+      "ipa": "/riːf/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "rạn đá hoặc san hô",
+      "example": "Small fish hide in the reef."
+    },
+    {
+      "term": "dune",
+      "ipa": "/duːn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đụn cát",
+      "example": "The wind shaped a new dune near the sea."
+    },
+    {
+      "term": "desert",
+      "ipa": "/ˈdɛzɚt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sa mạc",
+      "example": "Some plants in the desert bloom after heavy rain.",
+      "usage": "Danh từ desert nhấn âm đầu. Dessert nghĩa là món tráng miệng và nhấn âm sau."
+    },
+    {
+      "term": "glacier",
+      "ipa": "/ˈɡleɪʃɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sông băng",
+      "example": "The glacier slowly moves down the valley."
+    },
+    {
+      "term": "volcano",
+      "ipa": "/vɑlˈkeɪnoʊ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "núi lửa",
+      "example": "Steam rose from the top of the volcano."
+    },
+    {
+      "term": "river",
+      "ipa": "/ˈrɪvɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sông",
+      "example": "The river bends sharply near the village."
+    },
+    {
+      "term": "stream",
+      "ipa": "/striːm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "dòng suối",
+      "example": "Clear water runs through the stream."
+    },
+    {
+      "term": "lake",
+      "ipa": "/leɪk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hồ",
+      "example": "We watched the moon rise over the lake."
+    },
+    {
+      "term": "pond",
+      "ipa": "/pɑnd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ao",
+      "example": "A frog jumped into the pond."
+    },
+    {
+      "term": "waterfall",
+      "ipa": "/ˈwɔtɚˌfɔl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thác nước",
+      "example": "The waterfall is loudest after a storm."
+    },
+    {
+      "term": "wetland",
+      "ipa": "/ˈwɛtˌlænd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vùng đất ngập nước",
+      "example": "This wetland is home to many migrating birds."
+    },
+    {
+      "term": "tide",
+      "ipa": "/taɪd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thủy triều",
+      "example": "The rising tide covered the rocks."
+    },
+    {
+      "term": "wave",
+      "ipa": "/weɪv/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sóng nước",
+      "example": "A large wave broke against the cliff."
+    },
+    {
+      "term": "soil",
+      "ipa": "/sɔɪl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đất trồng",
+      "example": "Earthworms keep the soil loose."
+    },
+    {
+      "term": "pebble",
+      "ipa": "/ˈpɛbəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "viên sỏi",
+      "example": "I found a smooth pebble beside the stream."
+    },
+    {
+      "term": "boulder",
+      "ipa": "/ˈboʊldɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tảng đá lớn",
+      "example": "A fallen boulder blocked the trail."
+    },
+    {
+      "term": "leaf",
+      "ipa": "/liːf/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "lá cây",
+      "example": "A red leaf floated onto the pond.",
+      "usage": "Số nhiều của leaf là leaves."
+    },
+    {
+      "term": "branch",
+      "ipa": "/bræntʃ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cành cây",
+      "example": "The owl rested on a low branch."
+    },
+    {
+      "term": "bark",
+      "ipa": "/bɑrk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vỏ thân cây",
+      "example": "The bark on this birch tree is white."
+    },
+    {
+      "term": "root",
+      "ipa": "/ruːt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "rễ cây",
+      "example": "A thick root lifted the stone beside the path."
+    },
+    {
+      "term": "seed",
+      "ipa": "/siːd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hạt giống",
+      "example": "Each seed needs water before it can grow."
+    },
+    {
+      "term": "fern",
+      "ipa": "/fɝn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cây dương xỉ",
+      "example": "A green fern grew in the shade."
+    },
+    {
+      "term": "moss",
+      "ipa": "/mɔs/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "rêu",
+      "example": "Soft moss covered the old wall."
+    },
+    {
+      "term": "habitat",
+      "ipa": "/ˈhæbəˌtæt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "môi trường sống tự nhiên",
+      "example": "The reeds provide a habitat for small birds."
+    },
+    {
+      "term": "species",
+      "ipa": "/ˈspiːʃiːz/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "loài sinh vật",
+      "example": "This species of butterfly lives only on the island.",
+      "usage": "Species giữ nguyên cách viết ở số ít và số nhiều."
+    },
+    {
+      "term": "wildlife",
+      "ipa": "/ˈwaɪldˌlaɪf/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "động vật hoang dã",
+      "example": "The camera records wildlife after dark.",
+      "usage": "Wildlife là danh từ không đếm được."
+    },
+    {
+      "term": "drought",
+      "ipa": "/draʊt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hạn hán",
+      "example": "The long drought left the riverbed dry."
+    },
+    {
+      "term": "flood",
+      "ipa": "/flʌd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "lũ lụt",
+      "example": "The flood left mud across the whole valley."
+    },
+    {
+      "term": "frost",
+      "ipa": "/frɔst/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sương giá",
+      "example": "A thin layer of frost covered the grass."
+    },
+    {
+      "term": "breeze",
+      "ipa": "/briːz/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "làn gió nhẹ",
+      "example": "A warm breeze carried the smell of pine."
+    },
+    {
+      "term": "mist",
+      "ipa": "/mɪst/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sương mù mỏng",
+      "example": "Morning mist hid the trees across the lake."
+    },
+    {
+      "term": "rainfall",
+      "ipa": "/ˈreɪnˌfɔl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "lượng mưa",
+      "example": "This forest receives heavy rainfall every summer."
+    },
+    {
+      "term": "erode",
+      "ipa": "/ɪˈroʊd/",
+      "partOfSpeech": "Động từ",
+      "meaning": "làm xói mòn",
+      "example": "Strong waves erode the soft rock along this coast."
+    },
+    {
+      "term": "bloom",
+      "ipa": "/bluːm/",
+      "partOfSpeech": "Động từ",
+      "meaning": "nở hoa",
+      "example": "The wild roses bloom in early summer."
+    },
+    {
+      "term": "migrate",
+      "ipa": "/ˈmaɪɡreɪt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "di cư",
+      "example": "These birds migrate south before winter."
+    },
+    {
+      "term": "sprout",
+      "ipa": "/spraʊt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "nảy mầm",
+      "example": "The seeds sprout quickly in warm soil."
+    },
+    {
+      "term": "evergreen",
+      "ipa": "/ˈɛvɚˌɡriːn/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "xanh lá quanh năm",
+      "example": "An evergreen tree keeps green leaves through the winter."
+    },
+    {
+      "term": "shallow",
+      "ipa": "/ˈʃæloʊ/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "nông, không sâu",
+      "example": "Small fish feed in the shallow water near the bank."
+    },
+    {
+      "term": "rocky",
+      "ipa": "/ˈrɑki/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "có nhiều đá",
+      "example": "Few trees grow on the rocky hillside."
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "id": "cafe",
+  "title": "Quán cà phê",
+  "words": [
+    {
+      "term": "tea",
+      "ipa": "/tiː/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "trà",
+      "example": "I let my tea cool before I drink it."
+    },
+    {
+      "term": "coffee",
+      "ipa": "/ˈkɔfi/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cà phê",
+      "example": "The coffee smells wonderful this morning."
+    },
+    {
+      "term": "sugar",
+      "ipa": "/ˈʃʊɡɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đường ăn",
+      "example": "Would you like sugar in your tea?"
+    },
+    {
+      "term": "takeout",
+      "ipa": "/ˈteɪkˌaʊt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đồ ăn, thức uống mua mang đi",
+      "example": "The café only offers takeout after six."
+    },
+    {
+      "term": "card",
+      "ipa": "/kɑrd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thẻ thanh toán",
+      "example": "Can I pay for my latte by card?"
+    },
+    {
+      "term": "bill",
+      "ipa": "/bɪl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hóa đơn cần thanh toán",
+      "example": "Could we have the bill for our table?"
+    },
+    {
+      "term": "milk",
+      "ipa": "/mɪlk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sữa",
+      "example": "Please leave some room for milk."
+    },
+    {
+      "term": "black",
+      "ipa": "/blæk/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "đen, không pha sữa (cà phê)",
+      "example": "He drinks black coffee with breakfast."
+    },
+    {
+      "term": "menu",
+      "ipa": "/ˈmenjuː/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thực đơn",
+      "example": "Could I have the menu, please?",
+      "usage": "Dùng Could I have the menu? khi muốn xem danh sách món.",
+      "credit": {
+        "author": "sundown",
+        "url": "https://tatoeba.org/en/sentences/show/12256540",
+        "license": "CC BY 2.0 FR",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+      }
+    },
+    {
+      "term": "barista",
+      "ipa": "/bəˈristə/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhân viên pha cà phê",
+      "example": "The barista drew a leaf in the foam."
+    },
+    {
+      "term": "counter",
+      "ipa": "/ˈkaʊntɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "quầy phục vụ",
+      "example": "Please collect your drink at the counter."
+    },
+    {
+      "term": "mug",
+      "ipa": "/mʌɡ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cốc có quai",
+      "example": "My mug has a wide handle."
+    },
+    {
+      "term": "cup",
+      "ipa": "/kʌp/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tách, cốc uống nước",
+      "example": "The small cup is for espresso."
+    },
+    {
+      "term": "saucer",
+      "ipa": "/ˈsɔsɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đĩa lót tách",
+      "example": "She placed her spoon on the saucer."
+    },
+    {
+      "term": "lid",
+      "ipa": "/lɪd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nắp đậy",
+      "example": "The lid fits tightly on the paper cup."
+    },
+    {
+      "term": "straw",
+      "ipa": "/strɔ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ống hút",
+      "example": "I use a straw for iced drinks."
+    },
+    {
+      "term": "napkin",
+      "ipa": "/ˈnæpkɪn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "khăn ăn",
+      "example": "I wiped the spilled coffee with a napkin."
+    },
+    {
+      "term": "teapot",
+      "ipa": "/ˈtiːpɑt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ấm pha trà",
+      "example": "The teapot holds enough tea for three cups."
+    },
+    {
+      "term": "coaster",
+      "ipa": "/ˈkoʊstɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "miếng lót cốc",
+      "example": "Set your mug on a coaster to protect the table."
+    },
+    {
+      "term": "foam",
+      "ipa": "/foʊm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bọt sữa hoặc bọt trên đồ uống",
+      "example": "There is a layer of foam on my latte."
+    },
+    {
+      "term": "espresso",
+      "ipa": "/ɛˈsprɛsoʊ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cà phê espresso",
+      "example": "She ordered an espresso after lunch."
+    },
+    {
+      "term": "latte",
+      "ipa": "/ˈlɑteɪ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cà phê latte pha nhiều sữa nóng",
+      "example": "My latte has a thin layer of milk foam."
+    },
+    {
+      "term": "cappuccino",
+      "ipa": "/ˌkæpəˈtʃinoʊ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cà phê cappuccino với sữa và bọt sữa",
+      "example": "He dusted the cappuccino with cocoa."
+    },
+    {
+      "term": "mocha",
+      "ipa": "/ˈmoʊkə/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cà phê pha sô cô la",
+      "example": "The mocha tastes of coffee and chocolate."
+    },
+    {
+      "term": "cocoa",
+      "ipa": "/ˈkoʊkoʊ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ca cao",
+      "example": "The children ordered hot cocoa after skating."
+    },
+    {
+      "term": "caffeine",
+      "ipa": "/kæˈfiːn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "chất kích thích có trong cà phê, trà",
+      "example": "This tea contains less caffeine than coffee."
+    },
+    {
+      "term": "decaf",
+      "ipa": "/ˈdiːkæf/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cà phê đã loại bỏ phần lớn caffeine",
+      "example": "I usually order decaf in the evening."
+    },
+    {
+      "term": "syrup",
+      "ipa": "/ˈsɪrəp/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "xi rô",
+      "example": "They add vanilla syrup to this drink."
+    },
+    {
+      "term": "cream",
+      "ipa": "/kriːm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "kem sữa",
+      "example": "Would you like cream in your coffee?"
+    },
+    {
+      "term": "honey",
+      "ipa": "/ˈhʌni/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "mật ong",
+      "example": "A little honey makes the tea sweeter."
+    },
+    {
+      "term": "bean",
+      "ipa": "/biːn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hạt cà phê",
+      "example": "The barista showed us a roasted coffee bean."
+    },
+    {
+      "term": "roast",
+      "ipa": "/roʊst/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "mức rang hoặc kiểu rang cà phê",
+      "example": "This light roast has a fruity flavor."
+    },
+    {
+      "term": "blend",
+      "ipa": "/blɛnd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hỗn hợp nhiều loại cà phê hoặc trà",
+      "example": "Our breakfast blend combines two black teas."
+    },
+    {
+      "term": "aroma",
+      "ipa": "/əˈroʊmə/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "hương thơm",
+      "example": "The aroma of fresh coffee filled the café."
+    },
+    {
+      "term": "refill",
+      "ipa": "/ˈriːfɪl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "lần rót thêm đồ uống",
+      "example": "The first refill of coffee is free."
+    },
+    {
+      "term": "tip",
+      "ipa": "/tɪp/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "tiền boa",
+      "example": "We left a tip for the friendly server."
+    },
+    {
+      "term": "booth",
+      "ipa": "/buːθ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "chỗ ngồi có ghế băng quây quanh bàn",
+      "example": "We shared a booth by the window."
+    },
+    {
+      "term": "stool",
+      "ipa": "/stuːl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ghế đẩu",
+      "example": "She sat on a tall stool by the counter."
+    },
+    {
+      "term": "iced",
+      "ipa": "/aɪst/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "có đá, ướp lạnh (đồ uống)",
+      "example": "I ordered iced coffee on a hot afternoon."
+    },
+    {
+      "term": "sweet",
+      "ipa": "/swiːt/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "có vị ngọt",
+      "example": "This drink is too sweet for me."
+    },
+    {
+      "term": "bitter",
+      "ipa": "/ˈbɪtɚ/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "có vị đắng",
+      "example": "The dark coffee tasted bitter."
+    },
+    {
+      "term": "mild",
+      "ipa": "/maɪld/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "dịu, không đậm (hương vị)",
+      "example": "This coffee has a mild flavor."
+    },
+    {
+      "term": "strong",
+      "ipa": "/strɔŋ/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "đậm, có vị mạnh (đồ uống)",
+      "example": "I like strong coffee in the morning."
+    },
+    {
+      "term": "frothy",
+      "ipa": "/ˈfrɔθi/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "có nhiều bọt mịn",
+      "example": "The warm milk became frothy."
+    },
+    {
+      "term": "thirsty",
+      "ipa": "/ˈθɝsti/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "khát nước",
+      "example": "I felt thirsty after the long walk."
+    },
+    {
+      "term": "sip",
+      "ipa": "/sɪp/",
+      "partOfSpeech": "Động từ",
+      "meaning": "nhấp từng ngụm",
+      "example": "I sip my tea slowly when it is hot."
+    },
+    {
+      "term": "brew",
+      "ipa": "/bruː/",
+      "partOfSpeech": "Động từ",
+      "meaning": "pha, ủ trà hoặc cà phê",
+      "example": "We brew fresh coffee every morning."
+    },
+    {
+      "term": "grind",
+      "ipa": "/ɡraɪnd/",
+      "partOfSpeech": "Động từ",
+      "meaning": "xay hạt",
+      "example": "We grind the beans just before brewing."
+    },
+    {
+      "term": "steep",
+      "ipa": "/stiːp/",
+      "partOfSpeech": "Động từ",
+      "meaning": "ngâm trà cho ra vị",
+      "example": "Let the leaves steep for three minutes."
+    },
+    {
+      "term": "froth",
+      "ipa": "/frɔθ/",
+      "partOfSpeech": "Động từ",
+      "meaning": "đánh tạo bọt sữa",
+      "example": "The barista will froth the milk for your drink."
+    }
+  ]
+}

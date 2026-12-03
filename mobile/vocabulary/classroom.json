@@ -1,0 +1,356 @@
+{
+  "id": "classroom",
+  "title": "Học tập trên lớp",
+  "words": [
+    {
+      "term": "textbook",
+      "ipa": "/ˈtekstbʊk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sách giáo khoa",
+      "example": "Our science textbook has a map of the night sky."
+    },
+    {
+      "term": "notebook",
+      "ipa": "/ˈnoʊtbʊk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "vở ghi",
+      "example": "I keep new words in a small notebook."
+    },
+    {
+      "term": "homework",
+      "ipa": "/ˈhoʊmwɝːk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bài tập về nhà",
+      "example": "Today's homework is to draw a map of your street."
+    },
+    {
+      "term": "classmate",
+      "ipa": "/ˈklæsmeɪt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bạn cùng lớp",
+      "example": "A classmate lent me a blue pencil."
+    },
+    {
+      "term": "submit",
+      "ipa": "/səbˈmɪt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "nộp bài",
+      "example": "Please submit your essay before Friday."
+    },
+    {
+      "term": "teacher",
+      "ipa": "/ˈtiːtʃɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "giáo viên",
+      "example": "The teacher gave us time to check our answers."
+    },
+    {
+      "term": "student",
+      "ipa": "/ˈstuːdənt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "học sinh, sinh viên",
+      "example": "Each student chooses a book to read."
+    },
+    {
+      "term": "tutor",
+      "ipa": "/ˈtuːtɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "gia sư",
+      "example": "My tutor helps me practice reading aloud."
+    },
+    {
+      "term": "lesson",
+      "ipa": "/ˈlesən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bài học",
+      "example": "Today's lesson is about ocean life."
+    },
+    {
+      "term": "chapter",
+      "ipa": "/ˈtʃæptɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "chương sách",
+      "example": "Read the first chapter before our next class."
+    },
+    {
+      "term": "paragraph",
+      "ipa": "/ˈpærəɡræf/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "đoạn văn",
+      "example": "The final paragraph sums up the writer's opinion."
+    },
+    {
+      "term": "sentence",
+      "ipa": "/ˈsentəns/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "câu văn",
+      "example": "Write one sentence about the picture."
+    },
+    {
+      "term": "syllable",
+      "ipa": "/ˈsɪləbəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "âm tiết",
+      "example": "The word cat has one syllable."
+    },
+    {
+      "term": "vowel",
+      "ipa": "/ˈvaʊəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nguyên âm",
+      "example": "Listen to the vowel in the middle of the word."
+    },
+    {
+      "term": "consonant",
+      "ipa": "/ˈkɑːnsənənt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phụ âm",
+      "example": "The word pen begins with a consonant."
+    },
+    {
+      "term": "dictionary",
+      "ipa": "/ˈdɪkʃəneri/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "từ điển",
+      "example": "Use a dictionary to check the spelling."
+    },
+    {
+      "term": "ruler",
+      "ipa": "/ˈruːlɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "thước kẻ",
+      "example": "Draw the line with a ruler."
+    },
+    {
+      "term": "eraser",
+      "ipa": "/ɪˈreɪsɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cục tẩy",
+      "example": "She used an eraser to remove the pencil marks."
+    },
+    {
+      "term": "marker",
+      "ipa": "/ˈmɑːrkɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bút dạ",
+      "example": "The teacher wrote the date with a green marker."
+    },
+    {
+      "term": "pencil",
+      "ipa": "/ˈpensəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bút chì",
+      "example": "Sketch the shape lightly with a pencil."
+    },
+    {
+      "term": "scissors",
+      "ipa": "/ˈsɪzɚz/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "cái kéo",
+      "example": "Use the scissors to cut out a paper star."
+    },
+    {
+      "term": "worksheet",
+      "ipa": "/ˈwɝːkʃiːt/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "phiếu bài tập",
+      "example": "There are five questions on the worksheet."
+    },
+    {
+      "term": "blackboard",
+      "ipa": "/ˈblækbɔːrd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bảng viết phấn",
+      "example": "The teacher drew a triangle on the blackboard."
+    },
+    {
+      "term": "desk",
+      "ipa": "/desk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bàn học",
+      "example": "I keep my bag under my desk."
+    },
+    {
+      "term": "recess",
+      "ipa": "/ˈriːses/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "giờ ra chơi",
+      "example": "We played outside during recess."
+    },
+    {
+      "term": "semester",
+      "ipa": "/səˈmestɚ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "học kỳ",
+      "example": "The art course lasts one semester."
+    },
+    {
+      "term": "exam",
+      "ipa": "/ɪɡˈzæm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "kỳ thi",
+      "example": "Our final exam takes place in May."
+    },
+    {
+      "term": "quiz",
+      "ipa": "/kwɪz/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bài kiểm tra ngắn",
+      "example": "We took a short quiz on fractions."
+    },
+    {
+      "term": "grade",
+      "ipa": "/ɡreɪd/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "điểm số",
+      "example": "Her grade improved after she revised the essay."
+    },
+    {
+      "term": "mistake",
+      "ipa": "/mɪˈsteɪk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "lỗi sai",
+      "example": "I found a spelling mistake in my answer."
+    },
+    {
+      "term": "feedback",
+      "ipa": "/ˈfiːdbæk/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "nhận xét góp ý",
+      "example": "Your feedback helped me rewrite the ending."
+    },
+    {
+      "term": "example",
+      "ipa": "/ɪɡˈzæmpəl/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "ví dụ",
+      "example": "Please give an example of a word with two syllables."
+    },
+    {
+      "term": "definition",
+      "ipa": "/ˌdefəˈnɪʃən/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "định nghĩa",
+      "example": "The glossary gives a short definition of each term."
+    },
+    {
+      "term": "formula",
+      "ipa": "/ˈfɔːrmjələ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "công thức",
+      "example": "We used a formula to find the area."
+    },
+    {
+      "term": "diagram",
+      "ipa": "/ˈdaɪəɡræm/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "sơ đồ",
+      "example": "The diagram shows how water reaches the leaves."
+    },
+    {
+      "term": "outline",
+      "ipa": "/ˈaʊtlaɪn/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "dàn ý",
+      "example": "Write an outline before you start the essay."
+    },
+    {
+      "term": "draft",
+      "ipa": "/dræft/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bản nháp",
+      "example": "Please bring a draft of your story tomorrow."
+    },
+    {
+      "term": "essay",
+      "ipa": "/ˈeseɪ/",
+      "partOfSpeech": "Danh từ",
+      "meaning": "bài luận",
+      "example": "My essay compares two different endings to the story."
+    },
+    {
+      "term": "solve",
+      "ipa": "/sɑːlv/",
+      "partOfSpeech": "Động từ",
+      "meaning": "giải bài toán",
+      "example": "We used a drawing to solve the problem."
+    },
+    {
+      "term": "explain",
+      "ipa": "/ɪkˈspleɪn/",
+      "partOfSpeech": "Động từ",
+      "meaning": "giải thích",
+      "example": "Can you explain how you found the answer?"
+    },
+    {
+      "term": "compare",
+      "ipa": "/kəmˈper/",
+      "partOfSpeech": "Động từ",
+      "meaning": "so sánh",
+      "example": "We compare two poems in our literature class."
+    },
+    {
+      "term": "underline",
+      "ipa": "/ˌʌndɚˈlaɪn/",
+      "partOfSpeech": "Động từ",
+      "meaning": "gạch chân",
+      "example": "Please underline the main idea in the paragraph."
+    },
+    {
+      "term": "highlight",
+      "ipa": "/ˈhaɪlaɪt/",
+      "partOfSpeech": "Động từ",
+      "meaning": "tô nổi bật",
+      "example": "Use a yellow pen to highlight the key dates."
+    },
+    {
+      "term": "memorize",
+      "ipa": "/ˈmeməraɪz/",
+      "partOfSpeech": "Động từ",
+      "meaning": "học thuộc",
+      "example": "We use songs to memorize new words."
+    },
+    {
+      "term": "summarize",
+      "ipa": "/ˈsʌməraɪz/",
+      "partOfSpeech": "Động từ",
+      "meaning": "tóm tắt",
+      "example": "Can you summarize the story in two sentences?"
+    },
+    {
+      "term": "revise",
+      "ipa": "/rɪˈvaɪz/",
+      "partOfSpeech": "Động từ",
+      "meaning": "chỉnh sửa bài viết",
+      "example": "I'll revise the introduction after class."
+    },
+    {
+      "term": "pronounce",
+      "ipa": "/prəˈnaʊns/",
+      "partOfSpeech": "Động từ",
+      "meaning": "phát âm",
+      "example": "How do you pronounce the last word?"
+    },
+    {
+      "term": "curious",
+      "ipa": "/ˈkjʊriəs/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "ham tìm hiểu",
+      "example": "Maya is curious about how bridges are built."
+    },
+    {
+      "term": "absent",
+      "ipa": "/ˈæbsənt/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "vắng mặt",
+      "example": "Three students were absent on Monday."
+    },
+    {
+      "term": "correct",
+      "ipa": "/kəˈrekt/",
+      "partOfSpeech": "Tính từ",
+      "meaning": "đúng, chính xác",
+      "example": "Which answer is correct?"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 from pathlib import Path
 import urllib.request, zipfile
+import hashlib
+from model_config import MODEL_PATH, MODEL_URL, MODEL_SHA256
 root=Path(__file__).parent/"models"
 root.mkdir(exist_ok=True)
 archive=root/"llama-win.zip"
@@ -11,8 +13,14 @@ if not list(exe.rglob("llama-server.exe")):
             raise ValueError("Invalid archive")
         z.extractall(exe)
     archive.unlink()
-model=root/"qwen2.5-1.5b-instruct-q4_k_m.gguf"
+model=MODEL_PATH
 if not model.exists():
     tmp=model.with_suffix(".part")
-    urllib.request.urlretrieve("https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf",tmp)
+    urllib.request.urlretrieve(MODEL_URL,tmp)
+    digest=hashlib.sha256()
+    with tmp.open("rb") as source:
+        for chunk in iter(lambda: source.read(1024*1024), b""):
+            digest.update(chunk)
+    if digest.hexdigest()!=MODEL_SHA256:
+        raise ValueError("Incomplete or unexpected model download")
     tmp.replace(model)

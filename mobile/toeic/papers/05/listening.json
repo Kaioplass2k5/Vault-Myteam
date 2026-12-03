@@ -1,0 +1,1781 @@
+[
+  {
+    "id": "p1-01",
+    "part": 1,
+    "title": "Photograph 1",
+    "tags": [
+      "Tả người và vật"
+    ],
+    "questions": [
+      {
+        "prompt": "Which statement best describes the photograph?",
+        "options": [
+          "People are sitting in a circle at a briefing.",
+          "A person wearing a hard hat is beside some machinery.",
+          "A machine is being towed along a road.",
+          "A worker is hanging a coat on a peg."
+        ],
+        "answer": 1,
+        "why": "Một người đội mũ bảo hộ đứng cạnh máy móc.",
+        "tag": "Tả người và vật"
+      }
+    ],
+    "photo": "p1-01",
+    "script": "A. People are sitting in a circle at a briefing.\nB. A person wearing a hard hat is beside some machinery.\nC. A machine is being towed along a road.\nD. A worker is hanging a coat on a peg."
+  },
+  {
+    "id": "p1-02",
+    "part": 1,
+    "title": "Photograph 2",
+    "tags": [
+      "Tả người và vật"
+    ],
+    "questions": [
+      {
+        "prompt": "Which statement best describes the photograph?",
+        "options": [
+          "One person is pushing a table through a doorway.",
+          "The computers have been shut and put on a shelf.",
+          "Several people are using laptops around a wooden table.",
+          "A wooden table is being assembled outdoors."
+        ],
+        "answer": 2,
+        "why": "Ảnh từ trên cao cho thấy mọi người dùng máy tính xách tay quanh bàn gỗ.",
+        "tag": "Tả người và vật"
+      }
+    ],
+    "photo": "p1-02",
+    "script": "A. One person is pushing a table through a doorway.\nB. The computers have been shut and put on a shelf.\nC. Several people are using laptops around a wooden table.\nD. A wooden table is being assembled outdoors."
+  },
+  {
+    "id": "p1-03",
+    "part": 1,
+    "title": "Photograph 3",
+    "tags": [
+      "Tả vật"
+    ],
+    "questions": [
+      {
+        "prompt": "Which statement best describes the photograph?",
+        "options": [
+          "A boat is being pulled up a slipway.",
+          "A crowd is swimming toward the shore.",
+          "Floodlights have been piled on a floating platform.",
+          "Lighted buildings are reflected in the water."
+        ],
+        "answer": 3,
+        "why": "Mặt nước phản chiếu những tòa nhà được chiếu sáng.",
+        "tag": "Tả vật"
+      }
+    ],
+    "photo": "p1-03",
+    "script": "A. A boat is being pulled up a slipway.\nB. A crowd is swimming toward the shore.\nC. Floodlights have been piled on a floating platform.\nD. Lighted buildings are reflected in the water."
+  },
+  {
+    "id": "p1-04",
+    "part": 1,
+    "title": "Photograph 4",
+    "tags": [
+      "Tả người và vật"
+    ],
+    "questions": [
+      {
+        "prompt": "Which statement best describes the photograph?",
+        "options": [
+          "The bed is blocking the doorway.",
+          "Someone is removing a door from its frame.",
+          "A guest is rolling up a mattress.",
+          "An open hotel door is being held by its handle."
+        ],
+        "answer": 3,
+        "why": "Bàn tay đang giữ tay nắm của cửa phòng đang mở.",
+        "tag": "Tả người và vật"
+      }
+    ],
+    "photo": "p1-04",
+    "script": "A. The bed is blocking the doorway.\nB. Someone is removing a door from its frame.\nC. A guest is rolling up a mattress.\nD. An open hotel door is being held by its handle."
+  },
+  {
+    "id": "p1-05",
+    "part": 1,
+    "title": "Photograph 5",
+    "tags": [
+      "Tả vật"
+    ],
+    "questions": [
+      {
+        "prompt": "Which statement best describes the photograph?",
+        "options": [
+          "A ladder is being lifted out of a pool.",
+          "Tall cylindrical structures stand against the sky.",
+          "Several storage tanks have been lowered onto their sides.",
+          "Workers are stretching a banner between two towers."
+        ],
+        "answer": 1,
+        "why": "Các kết cấu hình trụ cao đứng nổi bật trên nền trời.",
+        "tag": "Tả vật"
+      }
+    ],
+    "photo": "p1-05",
+    "script": "A. A ladder is being lifted out of a pool.\nB. Tall cylindrical structures stand against the sky.\nC. Several storage tanks have been lowered onto their sides.\nD. Workers are stretching a banner between two towers."
+  },
+  {
+    "id": "p1-06",
+    "part": 1,
+    "title": "Photograph 6",
+    "tags": [
+      "Tả vật"
+    ],
+    "questions": [
+      {
+        "prompt": "Which statement best describes the photograph?",
+        "options": [
+          "A laptop is open on a workbench.",
+          "A laptop is being carried in a closed bag.",
+          "The workbench is being loaded onto a truck.",
+          "Someone is fastening a shelf to the wall."
+        ],
+        "answer": 0,
+        "why": "Máy tính xách tay đang mở trên bàn thao tác.",
+        "tag": "Tả vật"
+      }
+    ],
+    "photo": "p1-06",
+    "script": "A. A laptop is open on a workbench.\nB. A laptop is being carried in a closed bag.\nC. The workbench is being loaded onto a truck.\nD. Someone is fastening a shelf to the wall."
+  },
+  {
+    "id": "p2-01",
+    "part": 2,
+    "title": "Question–response 1",
+    "tags": [
+      "Câu hỏi WHERE"
+    ],
+    "questions": [
+      {
+        "prompt": "Where do the volunteers return the radios?",
+        "options": [
+          "She volunteered last year.",
+          "The radio is on a local station.",
+          "At the tent marked Equipment."
+        ],
+        "answer": 2,
+        "why": "Lều có biển “Equipment” là nơi trả bộ đàm.",
+        "tag": "Câu hỏi WHERE"
+      }
+    ],
+    "script": "Where do the volunteers return the radios?\nA. She volunteered last year.\nB. The radio is on a local station.\nC. At the tent marked Equipment."
+  },
+  {
+    "id": "p2-02",
+    "part": 2,
+    "title": "Question–response 2",
+    "tags": [
+      "Câu hỏi WHAT"
+    ],
+    "questions": [
+      {
+        "prompt": "What's included in the standard repair charge?",
+        "options": [
+          "Please charge my other card.",
+          "The inspection and one hour of labor.",
+          "We repair it on site."
+        ],
+        "answer": 1,
+        "why": "Câu trả lời liệt kê hai hạng mục nằm trong giá.",
+        "tag": "Câu hỏi WHAT"
+      }
+    ],
+    "script": "What's included in the standard repair charge?\nA. Please charge my other card.\nB. The inspection and one hour of labor.\nC. We repair it on site."
+  },
+  {
+    "id": "p2-03",
+    "part": 2,
+    "title": "Question–response 3",
+    "tags": [
+      "Câu hỏi WHAT"
+    ],
+    "questions": [
+      {
+        "prompt": "What did the mechanic say about the noise?",
+        "options": [
+          "A loose belt was rubbing against the cover.",
+          "She called from the workshop.",
+          "The cover is a bright red."
+        ],
+        "answer": 0,
+        "why": "Kỹ thuật viên xác định tiếng động do dây đai lỏng cọ vào vỏ.",
+        "tag": "Câu hỏi WHAT"
+      }
+    ],
+    "script": "What did the mechanic say about the noise?\nA. A loose belt was rubbing against the cover.\nB. She called from the workshop.\nC. The cover is a bright red."
+  },
+  {
+    "id": "p2-04",
+    "part": 2,
+    "title": "Question–response 4",
+    "tags": [
+      "Câu hỏi WHY"
+    ],
+    "questions": [
+      {
+        "prompt": "Why are you filming the assembly steps?",
+        "options": [
+          "The night shift needs a training video.",
+          "They assembled in the hall.",
+          "The film begins at eight."
+        ],
+        "answer": 0,
+        "why": "Video sẽ dùng để hướng dẫn ca đêm.",
+        "tag": "Câu hỏi WHY"
+      }
+    ],
+    "script": "Why are you filming the assembly steps?\nA. The night shift needs a training video.\nB. They assembled in the hall.\nC. The film begins at eight."
+  },
+  {
+    "id": "p2-05",
+    "part": 2,
+    "title": "Question–response 5",
+    "tags": [
+      "Phản hồi lời nhận xét"
+    ],
+    "questions": [
+      {
+        "prompt": "Our postcards still show the old opening hours.",
+        "options": [
+          "I posted your letter yesterday.",
+          "Can we cover them with a printed sticker?",
+          "The door opens inward."
+        ],
+        "answer": 1,
+        "why": "Nhãn dán có thể cập nhật giờ mở cửa trên bưu thiếp.",
+        "tag": "Phản hồi lời nhận xét"
+      }
+    ],
+    "script": "Our postcards still show the old opening hours.\nA. I posted your letter yesterday.\nB. Can we cover them with a printed sticker?\nC. The door opens inward."
+  },
+  {
+    "id": "p2-06",
+    "part": 2,
+    "title": "Question–response 6",
+    "tags": [
+      "Câu hỏi đuôi"
+    ],
+    "questions": [
+      {
+        "prompt": "We booked the larger studio, didn't we?",
+        "options": [
+          "The studio sells framed prints.",
+          "I enjoyed reading the book.",
+          "Check the confirmation; I remember asking for extra space."
+        ],
+        "answer": 2,
+        "why": "Email xác nhận sẽ cho biết họ đã đặt phòng lớn hay chưa.",
+        "tag": "Câu hỏi đuôi"
+      }
+    ],
+    "script": "We booked the larger studio, didn't we?\nA. The studio sells framed prints.\nB. I enjoyed reading the book.\nC. Check the confirmation; I remember asking for extra space."
+  },
+  {
+    "id": "p2-07",
+    "part": 2,
+    "title": "Question–response 7",
+    "tags": [
+      "Yêu cầu và đề nghị"
+    ],
+    "questions": [
+      {
+        "prompt": "Can you check that our map shows the new entrance?",
+        "options": [
+          "Send me the latest version and I'll compare it.",
+          "The map folds into quarters.",
+          "Entrance is free for children."
+        ],
+        "answer": 0,
+        "why": "Cần bản mới để đối chiếu vị trí cửa.",
+        "tag": "Yêu cầu và đề nghị"
+      }
+    ],
+    "script": "Can you check that our map shows the new entrance?\nA. Send me the latest version and I'll compare it.\nB. The map folds into quarters.\nC. Entrance is free for children."
+  },
+  {
+    "id": "p2-08",
+    "part": 2,
+    "title": "Question–response 8",
+    "tags": [
+      "Câu hỏi lựa chọn"
+    ],
+    "questions": [
+      {
+        "prompt": "Would you like the receipt by text or email?",
+        "options": [
+          "The order arrived by mail.",
+          "Text it to the number on the order.",
+          "I read that textbook last year."
+        ],
+        "answer": 1,
+        "why": "Đáp án chọn gửi qua tin nhắn.",
+        "tag": "Câu hỏi lựa chọn"
+      }
+    ],
+    "script": "Would you like the receipt by text or email?\nA. The order arrived by mail.\nB. Text it to the number on the order.\nC. I read that textbook last year."
+  },
+  {
+    "id": "p2-09",
+    "part": 2,
+    "title": "Question–response 9",
+    "tags": [
+      "Câu hỏi WHO"
+    ],
+    "questions": [
+      {
+        "prompt": "Who suggested staggering the start times?",
+        "options": [
+          "It came from one of the bus drivers.",
+          "The starting gate is closed.",
+          "It's time for a break."
+        ],
+        "answer": 0,
+        "why": "Ý tưởng xuất phát từ một tài xế xe buýt.",
+        "tag": "Câu hỏi WHO"
+      }
+    ],
+    "script": "Who suggested staggering the start times?\nA. It came from one of the bus drivers.\nB. The starting gate is closed.\nC. It's time for a break."
+  },
+  {
+    "id": "p2-10",
+    "part": 2,
+    "title": "Question–response 10",
+    "tags": [
+      "Câu hỏi HOW"
+    ],
+    "questions": [
+      {
+        "prompt": "How did the team hear about the closure?",
+        "options": [
+          "They left by the side entrance.",
+          "A notice came through the staff app.",
+          "The team has eight members."
+        ],
+        "answer": 1,
+        "why": "Thông báo trong ứng dụng là kênh truyền tin.",
+        "tag": "Câu hỏi HOW"
+      }
+    ],
+    "script": "How did the team hear about the closure?\nA. They left by the side entrance.\nB. A notice came through the staff app.\nC. The team has eight members."
+  },
+  {
+    "id": "p2-11",
+    "part": 2,
+    "title": "Question–response 11",
+    "tags": [
+      "Câu hỏi HOW"
+    ],
+    "questions": [
+      {
+        "prompt": "How early should the exhibitors arrive?",
+        "options": [
+          "The door is three meters wide.",
+          "At least half an hour before the doors open.",
+          "The exhibition was well attended."
+        ],
+        "answer": 1,
+        "why": "Mốc đến sớm là tối thiểu nửa tiếng.",
+        "tag": "Câu hỏi HOW"
+      }
+    ],
+    "script": "How early should the exhibitors arrive?\nA. The door is three meters wide.\nB. At least half an hour before the doors open.\nC. The exhibition was well attended."
+  },
+  {
+    "id": "p2-12",
+    "part": 2,
+    "title": "Question–response 12",
+    "tags": [
+      "Câu hỏi WHO"
+    ],
+    "questions": [
+      {
+        "prompt": "Who arranged the extra lighting for the show?",
+        "options": [
+          "Our stage manager hired a local company.",
+          "It's an afternoon show.",
+          "The light switch is backstage."
+        ],
+        "answer": 0,
+        "why": "Quản lý sân khấu là người đã thuê đơn vị chiếu sáng.",
+        "tag": "Câu hỏi WHO"
+      }
+    ],
+    "script": "Who arranged the extra lighting for the show?\nA. Our stage manager hired a local company.\nB. It's an afternoon show.\nC. The light switch is backstage."
+  },
+  {
+    "id": "p2-13",
+    "part": 2,
+    "title": "Question–response 13",
+    "tags": [
+      "Câu hỏi WHEN"
+    ],
+    "questions": [
+      {
+        "prompt": "When should I cancel the standby driver?",
+        "options": [
+          "I stood near the exit.",
+          "The driver wears a navy shirt.",
+          "Wait until our regular driver checks in."
+        ],
+        "answer": 2,
+        "why": "Chỉ hủy tài xế dự phòng sau khi tài xế chính báo có mặt.",
+        "tag": "Câu hỏi WHEN"
+      }
+    ],
+    "script": "When should I cancel the standby driver?\nA. I stood near the exit.\nB. The driver wears a navy shirt.\nC. Wait until our regular driver checks in."
+  },
+  {
+    "id": "p2-14",
+    "part": 2,
+    "title": "Question–response 14",
+    "tags": [
+      "Câu hỏi YES/NO"
+    ],
+    "questions": [
+      {
+        "prompt": "Does the holiday timetable apply on Friday?",
+        "options": [
+          "Only after the last commuter train.",
+          "My holiday was three weeks long.",
+          "The tables are in a row."
+        ],
+        "answer": 0,
+        "why": "Lịch ngày lễ chỉ áp dụng sau chuyến tàu đi làm cuối.",
+        "tag": "Câu hỏi YES/NO"
+      }
+    ],
+    "script": "Does the holiday timetable apply on Friday?\nA. Only after the last commuter train.\nB. My holiday was three weeks long.\nC. The tables are in a row."
+  },
+  {
+    "id": "p2-15",
+    "part": 2,
+    "title": "Question–response 15",
+    "tags": [
+      "Câu hỏi WHEN"
+    ],
+    "questions": [
+      {
+        "prompt": "When should we remove the covers from the tables?",
+        "options": [
+          "After the painters finish the ceiling.",
+          "There are six tables here.",
+          "The covers are made of cotton."
+        ],
+        "answer": 0,
+        "why": "Chỉ dỡ tấm phủ sau khi sơn trần xong.",
+        "tag": "Câu hỏi WHEN"
+      }
+    ],
+    "script": "When should we remove the covers from the tables?\nA. After the painters finish the ceiling.\nB. There are six tables here.\nC. The covers are made of cotton."
+  },
+  {
+    "id": "p2-16",
+    "part": 2,
+    "title": "Question–response 16",
+    "tags": [
+      "Yêu cầu và đề nghị"
+    ],
+    "questions": [
+      {
+        "prompt": "Would you pass these menus to the kitchen staff?",
+        "options": [
+          "She passed her driving test.",
+          "I'll take them in when I clear the counter.",
+          "The lunch menu looks good."
+        ],
+        "answer": 1,
+        "why": "Người nghe đồng ý mang thực đơn vào bếp.",
+        "tag": "Yêu cầu và đề nghị"
+      }
+    ],
+    "script": "Would you pass these menus to the kitchen staff?\nA. She passed her driving test.\nB. I'll take them in when I clear the counter.\nC. The lunch menu looks good."
+  },
+  {
+    "id": "p2-17",
+    "part": 2,
+    "title": "Question–response 17",
+    "tags": [
+      "Câu hỏi WHAT"
+    ],
+    "questions": [
+      {
+        "prompt": "Which sample did the buyer take away?",
+        "options": [
+          "The fabric with the narrow gray stripe.",
+          "I bought it online.",
+          "The fabric store is hiring."
+        ],
+        "answer": 0,
+        "why": "Sọc xám hẹp xác định đúng mẫu vải.",
+        "tag": "Câu hỏi WHAT"
+      }
+    ],
+    "script": "Which sample did the buyer take away?\nA. The fabric with the narrow gray stripe.\nB. I bought it online.\nC. The fabric store is hiring."
+  },
+  {
+    "id": "p2-18",
+    "part": 2,
+    "title": "Question–response 18",
+    "tags": [
+      "Câu hỏi WHERE"
+    ],
+    "questions": [
+      {
+        "prompt": "Where will the photographer set up the family portraits?",
+        "options": [
+          "He takes excellent portraits.",
+          "In the courtyard if it stays dry.",
+          "My family arrives at noon."
+        ],
+        "answer": 1,
+        "why": "Sân trong là địa điểm dự kiến nếu trời khô.",
+        "tag": "Câu hỏi WHERE"
+      }
+    ],
+    "script": "Where will the photographer set up the family portraits?\nA. He takes excellent portraits.\nB. In the courtyard if it stays dry.\nC. My family arrives at noon."
+  },
+  {
+    "id": "p2-19",
+    "part": 2,
+    "title": "Question–response 19",
+    "tags": [
+      "Câu hỏi đuôi"
+    ],
+    "questions": [
+      {
+        "prompt": "You can join the safety briefing online, can't you?",
+        "options": [
+          "She joined the company in May.",
+          "The safety helmets are yellow.",
+          "The invitation includes a video link."
+        ],
+        "answer": 2,
+        "why": "Đường dẫn video cho thấy có thể tham gia trực tuyến.",
+        "tag": "Câu hỏi đuôi"
+      }
+    ],
+    "script": "You can join the safety briefing online, can't you?\nA. She joined the company in May.\nB. The safety helmets are yellow.\nC. The invitation includes a video link."
+  },
+  {
+    "id": "p2-20",
+    "part": 2,
+    "title": "Question–response 20",
+    "tags": [
+      "Câu hỏi WHY"
+    ],
+    "questions": [
+      {
+        "prompt": "Why has the museum moved the afternoon tour indoors?",
+        "options": [
+          "Heavy rain is forecast for three o'clock.",
+          "I bought two museum tickets.",
+          "The guide lives nearby."
+        ],
+        "answer": 0,
+        "why": "Dự báo mưa lớn khiến bảo tàng đổi lịch trình.",
+        "tag": "Câu hỏi WHY"
+      }
+    ],
+    "script": "Why has the museum moved the afternoon tour indoors?\nA. Heavy rain is forecast for three o'clock.\nB. I bought two museum tickets.\nC. The guide lives nearby."
+  },
+  {
+    "id": "p2-21",
+    "part": 2,
+    "title": "Question–response 21",
+    "tags": [
+      "Câu hỏi lựa chọn"
+    ],
+    "questions": [
+      {
+        "prompt": "Should the memo go to all staff or just supervisors?",
+        "options": [
+          "Send it to the supervisors first.",
+          "The office has a staff entrance.",
+          "I left a message yesterday."
+        ],
+        "answer": 0,
+        "why": "Câu trả lời chọn nhóm người nhận ban đầu.",
+        "tag": "Câu hỏi lựa chọn"
+      }
+    ],
+    "script": "Should the memo go to all staff or just supervisors?\nA. Send it to the supervisors first.\nB. The office has a staff entrance.\nC. I left a message yesterday."
+  },
+  {
+    "id": "p2-22",
+    "part": 2,
+    "title": "Question–response 22",
+    "tags": [
+      "Phản hồi lời nhận xét"
+    ],
+    "questions": [
+      {
+        "prompt": "The morning train was unusually quiet.",
+        "options": [
+          "I trained at another office.",
+          "A lot of offices are closed for the holiday.",
+          "Her voice was quite loud."
+        ],
+        "answer": 1,
+        "why": "Nhiều văn phòng nghỉ lễ giải thích vì sao tàu vắng.",
+        "tag": "Phản hồi lời nhận xét"
+      }
+    ],
+    "script": "The morning train was unusually quiet.\nA. I trained at another office.\nB. A lot of offices are closed for the holiday.\nC. Her voice was quite loud."
+  },
+  {
+    "id": "p2-23",
+    "part": 2,
+    "title": "Question–response 23",
+    "tags": [
+      "Câu hỏi HOW"
+    ],
+    "questions": [
+      {
+        "prompt": "How far is the annex from the main office?",
+        "options": [
+          "It's a ten-minute walk along the canal.",
+          "The main speaker is late.",
+          "The office is on the left."
+        ],
+        "answer": 0,
+        "why": "Thời gian đi bộ cho biết khoảng cách tương đối.",
+        "tag": "Câu hỏi HOW"
+      }
+    ],
+    "script": "How far is the annex from the main office?\nA. It's a ten-minute walk along the canal.\nB. The main speaker is late.\nC. The office is on the left."
+  },
+  {
+    "id": "p2-24",
+    "part": 2,
+    "title": "Question–response 24",
+    "tags": [
+      "Câu hỏi YES/NO"
+    ],
+    "questions": [
+      {
+        "prompt": "Are these headphones covered by the warranty?",
+        "options": [
+          "Do you still have the purchase receipt?",
+          "The office is covered in dust.",
+          "They come in a blue case."
+        ],
+        "answer": 0,
+        "why": "Biên lai là thông tin cần kiểm tra để xác định quyền bảo hành.",
+        "tag": "Câu hỏi YES/NO"
+      }
+    ],
+    "script": "Are these headphones covered by the warranty?\nA. Do you still have the purchase receipt?\nB. The office is covered in dust.\nC. They come in a blue case."
+  },
+  {
+    "id": "p2-25",
+    "part": 2,
+    "title": "Question–response 25",
+    "tags": [
+      "Câu hỏi WHERE"
+    ],
+    "questions": [
+      {
+        "prompt": "Where can guests refill their bottles?",
+        "options": [
+          "It holds two liters.",
+          "The guest list is full.",
+          "There's a fountain across from the lifts."
+        ],
+        "answer": 2,
+        "why": "Vòi nước đối diện thang máy là nơi châm thêm nước.",
+        "tag": "Câu hỏi WHERE"
+      }
+    ],
+    "script": "Where can guests refill their bottles?\nA. It holds two liters.\nB. The guest list is full.\nC. There's a fountain across from the lifts."
+  },
+  {
+    "id": "p3-01",
+    "part": 3,
+    "title": "Conversation 1",
+    "tags": [
+      "Dịch vụ và khách hàng"
+    ],
+    "script": "A: You've reached the box office. Are you looking for tickets?\nB: Actually I want to exchange my Thursday ticket for Saturday. I received it as a birthday present.\nA: We can do an exchange if I can verify the email address used for the purchase.\nB: My brother bought it. I'll send him a message to find out which address he used.",
+    "questions": [
+      {
+        "prompt": "What is the second speaker trying to obtain?",
+        "options": [
+          "A refund in cash",
+          "Two tickets for the same night",
+          "A ticket exchange",
+          "A birthday voucher"
+        ],
+        "answer": 2,
+        "why": "Khách muốn đổi vé thứ Năm sang thứ Bảy.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "What does the first speaker need to verify?",
+        "options": [
+          "The original buyer's email address",
+          "The number printed on a seat",
+          "The date the customer received the gift",
+          "The birthday on an identity card"
+        ],
+        "answer": 0,
+        "why": "Nhân viên cần email đã dùng khi mua.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What will the second speaker do next?",
+        "options": [
+          "Ask a theater manager for a refund.",
+          "Contact a relative.",
+          "Look up the time of a performance.",
+          "Buy a ticket for Thursday."
+        ],
+        "answer": 1,
+        "why": "Người nhận vé sẽ hỏi anh hoặc em trai.",
+        "tag": "Hành động tiếp theo"
+      }
+    ]
+  },
+  {
+    "id": "p3-02",
+    "part": 3,
+    "title": "Conversation 2",
+    "tags": [
+      "Sản phẩm và thiết kế"
+    ],
+    "script": "A: I read the comments on our art trail. Parents said children couldn't see the labels without being lifted up.\nB: We could add a second set lower down, as long as it doesn't hide the sculptures.\nA: I'll make a scale drawing showing possible label heights.\nB: Then we can ask a few families to check the proposal on site.",
+    "questions": [
+      {
+        "prompt": "What are the speakers planning to improve?",
+        "options": [
+          "The placement of outdoor sculptures",
+          "The route taken by family tours",
+          "The size of the art trail",
+          "Labels along an art trail"
+        ],
+        "answer": 3,
+        "why": "Họ cải tiến nhãn dọc tuyến xem nghệ thuật.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "What evidence influenced their decision?",
+        "options": [
+          "Parents said the trail was too long.",
+          "The sculptures blocked a path.",
+          "Parents said the labels were too high.",
+          "Families wanted more sculptures."
+        ],
+        "answer": 2,
+        "why": "Trẻ phải được bế lên mới đọc được nhãn.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What will the first speaker prepare?",
+        "options": [
+          "A new route around the park",
+          "A scaled drawing",
+          "A poster for a family tour",
+          "A list of sculptures to move"
+        ],
+        "answer": 1,
+        "why": "Người thứ nhất sẽ vẽ sơ đồ đúng tỉ lệ.",
+        "tag": "Hành động tiếp theo"
+      }
+    ]
+  },
+  {
+    "id": "p3-03",
+    "part": 3,
+    "title": "Conversation 3",
+    "tags": [
+      "Lịch làm việc"
+    ],
+    "script": "A: We promised to collect the display cases at four, but our van has failed its inspection. Could we get them some other way?\nB: The supplier runs a delivery route downtown on Mondays. They could drop the cases off here.\nA: Monday is fine; the exhibition doesn't open until Wednesday.\nB: Then I'll add our address to their delivery request.",
+    "questions": [
+      {
+        "prompt": "Why does the first speaker want to change an arrangement?",
+        "options": [
+          "A driver is unfamiliar with downtown.",
+          "The supplier has sold the display cases.",
+          "A vehicle failed an inspection.",
+          "An exhibition is opening earlier."
+        ],
+        "answer": 2,
+        "why": "Xe của họ không vượt qua kiểm định.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What alternative do the speakers agree on?",
+        "options": [
+          "Collecting the cases in a hired truck",
+          "Opening the exhibition on Monday",
+          "Having the supplier deliver the cases",
+          "Moving the exhibition to the supplier's shop"
+        ],
+        "answer": 2,
+        "why": "Nhà cung cấp có thể giao tủ vào thứ Hai.",
+        "tag": "Yêu cầu và gợi ý"
+      },
+      {
+        "prompt": "What will the second speaker do next?",
+        "options": [
+          "Collect the cases on Wednesday.",
+          "Inspect the van at four.",
+          "Replace the glass in a case.",
+          "Provide a delivery address"
+        ],
+        "answer": 3,
+        "why": "Người thứ hai sẽ thêm địa chỉ vào yêu cầu giao hàng.",
+        "tag": "Hành động tiếp theo"
+      }
+    ]
+  },
+  {
+    "id": "p3-04",
+    "part": 3,
+    "title": "Conversation 4",
+    "tags": [
+      "Ấn phẩm và truyền thông"
+    ],
+    "script": "A: I'm checking the listing for your night market before our tourism newsletter goes out. Are you still advertising free entry?\nB: Entry is free, but the cooking demonstration now requires a separate ticket. Last month people assumed everything was free.\nA: I'd better make that distinction clear. Could I have the ticket price in writing?\nB: I'll send you our price sheet as soon as we hang up.",
+    "questions": [
+      {
+        "prompt": "Why does the first speaker contact the second speaker?",
+        "options": [
+          "To promote a newsletter subscription",
+          "To reserve tickets for a demonstration",
+          "To verify information for a tourism newsletter",
+          "To request a new location for a market"
+        ],
+        "answer": 2,
+        "why": "Người đầu tiên xác minh tin về chợ đêm.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "What detail needs attention?",
+        "options": [
+          "The market date has moved.",
+          "Free samples have run out.",
+          "One activity requires a separate ticket.",
+          "The entire market now charges admission."
+        ],
+        "answer": 2,
+        "why": "Vào chợ miễn phí nhưng hoạt động nấu ăn có vé riêng.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What does the second speaker promise to send?",
+        "options": [
+          "A price sheet",
+          "Last month's newsletter",
+          "A menu for the demonstration",
+          "A map of the stalls"
+        ],
+        "answer": 0,
+        "why": "Người nghe sẽ gửi bảng giá sau cuộc gọi.",
+        "tag": "Hành động tiếp theo"
+      }
+    ]
+  },
+  {
+    "id": "p3-05",
+    "part": 3,
+    "title": "Conversation 5",
+    "tags": [
+      "Mua hàng và lập kế hoạch"
+    ],
+    "script": "A: Our guests are leaving the stadium after the nine o'clock match and want a meal together. We won't reach the restaurant before ten.\nB: Will there be many people? Some places only take eight at a table.\nA: There are ten of us. Pick a restaurant that seats us together and still serves food after ten. Please tell them one guest needs a high chair.\nB: Certainly.",
+    "questions": [
+      {
+        "prompt": "What is the first speaker's main concern?",
+        "options": [
+          "Finding a late meal for a whole group",
+          "Reaching the stadium before nine",
+          "Finding a table before the match",
+          "Booking a meal for eight people"
+        ],
+        "answer": 0,
+        "why": "Họ cần ăn muộn và ngồi chung bàn mười người.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "Look at the graphic. Which item will the speakers choose?",
+        "options": [
+          "Oak Deli",
+          "River Grill",
+          "Park Kitchen",
+          "Luna Café"
+        ],
+        "answer": 1,
+        "why": "River Grill nhận bàn 12 người, bếp đóng 23:00; những nơi khác đóng sớm hoặc bàn quá nhỏ.",
+        "tag": "Kết hợp bảng biểu"
+      },
+      {
+        "prompt": "What is the second speaker asked to do?",
+        "options": [
+          "Order food before kick-off.",
+          "Mention that a high chair is needed.",
+          "Ask the stadium when the match ends.",
+          "Book two separate tables."
+        ],
+        "answer": 1,
+        "why": "Người thứ hai cần báo nhà hàng chuẩn bị ghế trẻ em.",
+        "tag": "Yêu cầu và gợi ý"
+      }
+    ],
+    "graphic": "DINNER GUIDE\nOak Deli — largest table 12, kitchen closes 21:30\nRiver Grill — 12, closes 23:00\nLuna Café — 8, closes 23:30\nPark Kitchen — 10, closes 22:00"
+  },
+  {
+    "id": "p3-06",
+    "part": 3,
+    "title": "Conversation 6",
+    "tags": [
+      "Chăm sóc khách hàng"
+    ],
+    "script": "A: I'll fit your skates before you go onto the ice. Did you bring the thick socks we recommend?\nB: I did, but the right boot presses against my toes when I stand up. I don't think I could wear it for an hour.\nA: Let's try the next size up, then tighten the ankle strap before you walk in them.\nB: Thanks. The left boot could use more room as well.",
+    "questions": [
+      {
+        "prompt": "Who most likely is the first speaker?",
+        "options": [
+          "A sporting goods customer",
+          "A skating competition judge",
+          "A skating rink attendant",
+          "An ice show performer"
+        ],
+        "answer": 2,
+        "why": "Người đầu tiên phụ trách thử giày trước khi khách ra sân băng.",
+        "tag": "Người nói và địa điểm"
+      },
+      {
+        "prompt": "Why is the second speaker concerned?",
+        "options": [
+          "A boot feels too tight.",
+          "The rink might close too soon.",
+          "The skater has forgotten thick socks.",
+          "A strap is torn."
+        ],
+        "answer": 0,
+        "why": "Giày chèn ngón chân khi khách đứng.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What does the first speaker recommend?",
+        "options": [
+          "Skating without an ankle strap",
+          "Using thin socks with the same boots",
+          "Trying larger skates",
+          "Trying a smaller size"
+        ],
+        "answer": 2,
+        "why": "Nhân viên muốn thử cỡ lớn hơn và chỉnh dây cổ chân.",
+        "tag": "Yêu cầu và gợi ý"
+      }
+    ]
+  },
+  {
+    "id": "p3-07",
+    "part": 3,
+    "title": "Conversation 7",
+    "tags": [
+      "Đi lại và vận chuyển"
+    ],
+    "script": "A: The ferry is loading bicycles before foot passengers from tomorrow. We used to hand out the numbered tags on board.\nB: That would leave bicycles unmarked while they're being loaded. What if we hand out tags at the ticket hut?\nA: Good idea. We need to avoid mixing up the bicycles when people collect them.\nB: I'll have a tray of numbered tags waiting at the hut in the morning.",
+    "questions": [
+      {
+        "prompt": "What has changed for the speakers?",
+        "options": [
+          "The bicycle boarding order is changing.",
+          "Bicycles will travel on a different ferry.",
+          "Cyclists must now buy tickets on board.",
+          "Foot passengers will board first tomorrow."
+        ],
+        "answer": 0,
+        "why": "Từ ngày mai xe đạp lên phà trước hành khách đi bộ.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What do the speakers want to avoid?",
+        "options": [
+          "Giving passengers the wrong fare",
+          "Sending cyclists to another pier",
+          "Returning bicycles to the wrong owners",
+          "Running the ferry with empty seats"
+        ],
+        "answer": 2,
+        "why": "Gắn số để tránh trả nhầm xe.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What will the second speaker arrange?",
+        "options": [
+          "A later sailing for bicycle owners",
+          "A second queue for foot passengers",
+          "Numbered tags at a ticket hut",
+          "A bicycle rack on the ferry"
+        ],
+        "answer": 2,
+        "why": "Người thứ hai chuẩn bị thẻ số ở chòi bán vé.",
+        "tag": "Hành động tiếp theo"
+      }
+    ]
+  },
+  {
+    "id": "p3-08",
+    "part": 3,
+    "title": "Conversation 8",
+    "tags": [
+      "Mua sắm và dịch vụ"
+    ],
+    "script": "A: I'm comparing these two headsets for our telephone team. The lighter model costs more; is there a reason?\nB: It has softer ear cushions as well. How long do staff wear them each day?\nA: Usually a full shift. Comfort comes before appearance or the color of the casing.\nB: Would you like to borrow one for a day and ask the staff how it feels?",
+    "questions": [
+      {
+        "prompt": "What does the first speaker want to compare?",
+        "options": [
+          "Two telephone plans",
+          "Two employee shift schedules",
+          "Two colors of desk casing",
+          "Two telephone headsets"
+        ],
+        "answer": 3,
+        "why": "Họ so hai mẫu tai nghe cho tổng đài.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "Which consideration matters most to the first speaker?",
+        "options": [
+          "Reducing the time staff spend on calls",
+          "Getting the lower purchase price",
+          "The color of the casing",
+          "Comfort over a full working shift"
+        ],
+        "answer": 3,
+        "why": "Nhân viên phải đeo trọn ca nên ưu tiên sự thoải mái.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What does the second speaker suggest?",
+        "options": [
+          "Asking callers which headset sounds louder",
+          "Comparing the headsets only by weight",
+          "Borrowing a headset for a day",
+          "Ordering the cheaper model at once"
+        ],
+        "answer": 2,
+        "why": "Người bán đề nghị mượn tai nghe thử một ngày.",
+        "tag": "Yêu cầu và gợi ý"
+      }
+    ]
+  },
+  {
+    "id": "p3-09",
+    "part": 3,
+    "title": "Conversation 9",
+    "tags": [
+      "Lịch trình và bảng thông tin"
+    ],
+    "script": "A: We need a workshop for visitors who can only come after lunch. They want to make something from paper, and everyone has to leave by three.\nB: Shall I check the craft center timetable?\nA: Yes. A class that finishes at three is fine, but not one that starts then.\nB: Once I find the right one, I'll ask how many places are left.",
+    "questions": [
+      {
+        "prompt": "What do the speakers need to arrange?",
+        "options": [
+          "A new class for craft center employees",
+          "A morning tour of a craft market",
+          "An afternoon workshop for visitors",
+          "A room for teaching after three"
+        ],
+        "answer": 2,
+        "why": "Khách muốn dự lớp đồ giấy buổi chiều và phải đi lúc 15 giờ.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "Look at the graphic. Which option meets their requirements?",
+        "options": [
+          "Book covers",
+          "Paper lanterns",
+          "Clay bowls",
+          "Paper folding"
+        ],
+        "answer": 3,
+        "why": "Paper folding diễn ra 13:30–14:30; lớp giấy lúc 15 giờ quá muộn, làm bìa sách diễn ra buổi sáng.",
+        "tag": "Kết hợp bảng biểu"
+      },
+      {
+        "prompt": "What will the second speaker do next?",
+        "options": [
+          "Ask about the number of places available.",
+          "Reserve a morning cooking class.",
+          "Make a new timetable for the center.",
+          "Deliver paper to the instructor."
+        ],
+        "answer": 0,
+        "why": "Người thứ hai sẽ hỏi số chỗ còn trống.",
+        "tag": "Hành động tiếp theo"
+      }
+    ],
+    "graphic": "CRAFT CENTER\nClay bowls — 13:00–14:00\nPaper folding — 13:30–14:30\nPaper lanterns — 15:00–16:00\nBook covers — 10:30–11:30"
+  },
+  {
+    "id": "p3-10",
+    "part": 3,
+    "title": "Conversation 10",
+    "tags": [
+      "Cơ sở vật chất"
+    ],
+    "script": "A: People keep returning books through the wrong slot. Is the new sign too small to read?\nB: It's big enough, but a plant hides it when you come in through the main doors.\nA: Oh, I see. Can you move the plant next to the newspaper rack? Then we'll watch whether the returns go into the right bin.\nB: I'll move it before the reading group arrives.",
+    "questions": [
+      {
+        "prompt": "Where are the speakers most likely working?",
+        "options": [
+          "At a library",
+          "At a printing service",
+          "At a bookshop opening",
+          "At a plant nursery"
+        ],
+        "answer": 0,
+        "why": "Trả sách và nhóm đọc sách gợi địa điểm thư viện.",
+        "tag": "Người nói và địa điểm"
+      },
+      {
+        "prompt": "What do the speakers learn about the problem?",
+        "options": [
+          "A plant hides a sign from arriving visitors.",
+          "One return bin is locked.",
+          "The lettering on a sign is too small.",
+          "The newspaper rack is empty."
+        ],
+        "answer": 0,
+        "why": "Bảng đủ lớn nhưng cây che tầm nhìn từ cửa chính.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What is the second speaker asked to do?",
+        "options": [
+          "Meet a reading group at the entrance.",
+          "Move a plant to a different spot.",
+          "Put newspapers into the returns bin.",
+          "Make a larger sign immediately."
+        ],
+        "answer": 1,
+        "why": "Người thứ hai được nhờ chuyển cây đến cạnh kệ báo.",
+        "tag": "Yêu cầu và gợi ý"
+      }
+    ]
+  },
+  {
+    "id": "p3-11",
+    "part": 3,
+    "title": "Conversation 11",
+    "tags": [
+      "Đào tạo và nhân sự"
+    ],
+    "script": "A: The theater wants us to run a sound desk lesson for the ushers. Can they follow along on their own computers?\nB: The software only works with our special control panel. The practice room has just one of those.\nA: Then let them take turns at the panel while the others follow a printed diagram.\nB: Good. I'll enlarge the diagram so people at the back can follow.",
+    "questions": [
+      {
+        "prompt": "What are the speakers trying to arrange?",
+        "options": [
+          "Training in selling theater tickets",
+          "A lesson on operating a sound desk",
+          "A class on drawing technical diagrams",
+          "A rehearsal for a stage performance"
+        ],
+        "answer": 1,
+        "why": "Nhân viên dẫn chỗ sẽ học vận hành bàn âm thanh.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "What limitation does the second speaker mention?",
+        "options": [
+          "Every trainee needs a different software license.",
+          "The practice room has no electrical sockets.",
+          "Ushers cannot read printed diagrams.",
+          "Only one suitable control panel is available."
+        ],
+        "answer": 3,
+        "why": "Phần mềm đòi hỏi bảng điều khiển chuyên dụng duy nhất.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What do they decide to do?",
+        "options": [
+          "Schedule a lecture without any practice.",
+          "Have learners take turns using the panel.",
+          "Teach the class only by video call.",
+          "Have ushers buy their own panels."
+        ],
+        "answer": 1,
+        "why": "Từng người thực hành, người khác xem sơ đồ.",
+        "tag": "Hành động tiếp theo"
+      }
+    ]
+  },
+  {
+    "id": "p3-12",
+    "part": 3,
+    "title": "Conversation 12",
+    "tags": [
+      "Dịch vụ cộng đồng"
+    ],
+    "script": "A: We have enough marshals for the charity run. I was going to hand them printed instructions on the morning of the event.\nB: A few are posted at junctions outside the town and won't come to the starting point first.\nA: I hadn't thought of that. I'll email everyone a copy tonight so they can read it before leaving home.\nB: Great. I'll still bring spare copies for the volunteers at the start.",
+    "questions": [
+      {
+        "prompt": "What event are the speakers discussing?",
+        "options": [
+          "A school running lesson",
+          "A volunteer awards evening",
+          "A charity run",
+          "A town road inspection"
+        ],
+        "answer": 2,
+        "why": "Họ đang phân công người điều phối cho cuộc chạy gây quỹ.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "What does the second speaker point out?",
+        "options": [
+          "The start has moved outside town.",
+          "Some volunteers go straight to distant posts.",
+          "The printed instructions have mistakes.",
+          "Too few marshals have registered."
+        ],
+        "answer": 1,
+        "why": "Một số người đến thẳng chốt xa, không qua vạch xuất phát.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What action does the first speaker decide on?",
+        "options": [
+          "Ask every marshal to report to the start.",
+          "Print new signs at the distant junctions.",
+          "Email instructions in advance.",
+          "Deliver uniforms to every volunteer."
+        ],
+        "answer": 2,
+        "why": "Người thứ nhất gửi email trước để tất cả nhận chỉ dẫn.",
+        "tag": "Hành động tiếp theo"
+      }
+    ]
+  },
+  {
+    "id": "p3-13",
+    "part": 3,
+    "title": "Conversation 13",
+    "tags": [
+      "Đơn hàng và giao nhận"
+    ],
+    "script": "A: I tried the new jackets for the ferry crew. The sleeves are fine, but the reflective strips stop at the sides.\nB: Our order said the strips had to go all the way around. Can you show me one?\nA: Sure. I set aside a medium here, and the other sizes look identical.\nB: I'll check the approved sample in our storeroom before we contact the maker.",
+    "questions": [
+      {
+        "prompt": "What are the speakers discussing?",
+        "options": [
+          "A change to the ferry timetable",
+          "Crew training on board a ferry",
+          "Uniforms for a ferry crew",
+          "An increase in uniform prices"
+        ],
+        "answer": 2,
+        "why": "Họ kiểm tra áo khoác mới của nhân viên phà.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "What problem does the first speaker describe?",
+        "options": [
+          "The sleeves are shorter than requested.",
+          "The wrong sizes were delivered.",
+          "A safety feature differs from the order.",
+          "A reflective strip has come loose."
+        ],
+        "answer": 2,
+        "why": "Dải phản quang phải bao quanh áo nhưng lại dừng ở hai bên.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What does the second speaker offer to do?",
+        "options": [
+          "Shorten the sleeves of a jacket.",
+          "Send every jacket back immediately.",
+          "Ask the crew to choose a new color.",
+          "Examine an approved sample"
+        ],
+        "answer": 3,
+        "why": "Người nghe sẽ đối chiếu áo mẫu trong kho.",
+        "tag": "Hành động tiếp theo"
+      }
+    ]
+  },
+  {
+    "id": "p4-01",
+    "part": 4,
+    "title": "Talk 1",
+    "tags": [
+      "Thông báo và lịch trình"
+    ],
+    "script": "A reminder for participants in this afternoon's harbor race. The crew collecting the yellow boat should be at the dock twenty minutes before its departure, as shown on the sailing list. That gives you time to adjust your seats and check your equipment. When you report to the marshal, you'll receive a waterproof route map. Please keep it with you even if you know the harbor well.",
+    "questions": [
+      {
+        "prompt": "What is the purpose of the announcement?",
+        "options": [
+          "To announce the winning boat crew",
+          "To assign new colors to each boat",
+          "To tell a boat crew when to report",
+          "To change the departure time of all boats"
+        ],
+        "answer": 2,
+        "why": "Người nói nhắc giờ tập trung cho đội đi thuyền vàng.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "Look at the graphic. At what time should the listeners report?",
+        "options": [
+          "14:00",
+          "13:40",
+          "13:20",
+          "13:00"
+        ],
+        "answer": 2,
+        "why": "Thuyền vàng rời bến 13:40, trừ hai mươi phút là 13:20.",
+        "tag": "Kết hợp bảng biểu"
+      },
+      {
+        "prompt": "What will listeners receive?",
+        "options": [
+          "A timetable for next month's race",
+          "A spare yellow life jacket",
+          "A refund for harbor admission",
+          "A waterproof route map"
+        ],
+        "answer": 3,
+        "why": "Đội nhận bản đồ lộ trình chống nước.",
+        "tag": "Chi tiết"
+      }
+    ],
+    "graphic": "SAILING LIST\nRed boat — 13:20\nYellow boat — 13:40\nBlue boat — 14:00\nWhite boat — 14:20"
+  },
+  {
+    "id": "p4-02",
+    "part": 4,
+    "title": "Talk 2",
+    "tags": [
+      "Trích đoạn cuộc họp"
+    ],
+    "script": "Here's what we learned from the trial of both checkout layouts. Customers liked the wider aisles in the second layout, but the average queue was longer because the bagging area was smaller. We timed twenty sales at each layout during the same busy hour. The design team will now draw a third version with the wider aisles and a larger bagging surface before we move any permanent fixtures.",
+    "questions": [
+      {
+        "prompt": "What is the purpose of the speaker's update?",
+        "options": [
+          "To announce the closure of all checkout desks",
+          "To change the length of checkout shifts",
+          "To review two checkout layouts",
+          "To recruit customers for a sales campaign"
+        ],
+        "answer": 2,
+        "why": "Họ đánh giá hai cách bố trí quầy tính tiền.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "What evidence does the speaker give?",
+        "options": [
+          "Staff timed only the quickest transactions.",
+          "The second layout had more bagging space.",
+          "Every customer preferred narrower aisles.",
+          "The team timed sales during comparable busy periods."
+        ],
+        "answer": 3,
+        "why": "Đội đã đo thời gian hai mươi giao dịch cho mỗi phương án vào cùng giờ đông.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What will happen next?",
+        "options": [
+          "All permanent fixtures will be moved immediately.",
+          "The store will remove the bagging area.",
+          "A third layout will be drawn.",
+          "The original layout will be kept without changes."
+        ],
+        "answer": 2,
+        "why": "Bộ phận thiết kế sẽ vẽ phương án thứ ba.",
+        "tag": "Hành động tiếp theo"
+      }
+    ]
+  },
+  {
+    "id": "p4-03",
+    "part": 4,
+    "title": "Talk 3",
+    "tags": [
+      "Quảng cáo"
+    ],
+    "script": "At Bright Route, our walking tours are led by people who work in the neighborhood. Meet a baker before the shops open, or hear a boat builder describe the old harbor from her own workshop. Each tour is limited to six guests. This week, local residents receive a discount at the visitor center. Show a recent bill with your home address when you buy your ticket there.",
+    "questions": [
+      {
+        "prompt": "What service is being advertised?",
+        "options": [
+          "Bicycle rentals at a visitor center",
+          "Small neighborhood walking tours",
+          "Training courses for local bakers",
+          "Evening boat trips in a historic harbor"
+        ],
+        "answer": 1,
+        "why": "Quảng cáo các chuyến đi bộ tham quan khu phố.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "What distinguishes the service?",
+        "options": [
+          "Local people explain places connected to their work.",
+          "Visitors always lead the tours themselves.",
+          "Each guest must work in the neighborhood.",
+          "The harbor workshop is visited only after it closes."
+        ],
+        "answer": 0,
+        "why": "Người làm việc trong khu vực trực tiếp giới thiệu nơi của họ.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "How can listeners take advantage of the offer?",
+        "options": [
+          "Book six places in the same group.",
+          "Visit a bakery before buying a ticket.",
+          "Show proof of address when buying a ticket.",
+          "Send an address after taking the tour."
+        ],
+        "answer": 2,
+        "why": "Người dân địa phương đưa hóa đơn có địa chỉ để được giảm giá.",
+        "tag": "Yêu cầu và gợi ý"
+      }
+    ]
+  },
+  {
+    "id": "p4-04",
+    "part": 4,
+    "title": "Talk 4",
+    "tags": [
+      "Tin nhắn thoại"
+    ],
+    "script": "Hi, Anya. This is George from the bike repair shop. Your wheel is ready, but I'm calling about this evening's collection. Work on the pavement has blocked our front door. Come to the side gate in Bell Lane and ring the brass bell; I'll bring the wheel out to you. Please bring your yellow job ticket so our mechanic can match it to the correct repair.",
+    "questions": [
+      {
+        "prompt": "Why is the speaker calling?",
+        "options": [
+          "To change the price of a bicycle repair",
+          "To arrange a home collection for a bicycle",
+          "To explain where to collect a repaired wheel",
+          "To request payment for a new bicycle"
+        ],
+        "answer": 2,
+        "why": "Cửa hàng giải thích đường nhận bánh xe đã sửa.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "What caused the change described by the speaker?",
+        "options": [
+          "A mechanic is on leave.",
+          "The side gate has a broken bell.",
+          "The wheel has failed a repair check.",
+          "Pavement work is blocking an entrance."
+        ],
+        "answer": 3,
+        "why": "Cửa chính bị chặn do đang làm vỉa hè.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What is the listener asked to do?",
+        "options": [
+          "Bring a repair ticket.",
+          "Take a key to the shop's front door.",
+          "Return a spare wheel.",
+          "Print a new invoice."
+        ],
+        "answer": 0,
+        "why": "Khách phải mang phiếu màu vàng để đối chiếu.",
+        "tag": "Yêu cầu và gợi ý"
+      }
+    ]
+  },
+  {
+    "id": "p4-05",
+    "part": 4,
+    "title": "Talk 5",
+    "tags": [
+      "Hướng dẫn và đào tạo"
+    ],
+    "script": "Thanks for joining the outdoor sound crew. When a microphone stops working during a performance, it is tempting to turn the volume up immediately. That can produce a sudden loud burst if a loose cable reconnects. Before touching the volume control, mute the channel with the square button. Then check the cable and signal the stage manager before restoring sound.",
+    "questions": [
+      {
+        "prompt": "Who is the speaker addressing?",
+        "options": [
+          "People buying tickets to a concert",
+          "Members of a sound crew",
+          "Performers choosing a microphone",
+          "Workers installing outdoor seating"
+        ],
+        "answer": 1,
+        "why": "Hướng dẫn dành cho đội âm thanh biểu diễn ngoài trời.",
+        "tag": "Người nói và địa điểm"
+      },
+      {
+        "prompt": "What problem is the instruction intended to prevent?",
+        "options": [
+          "A sudden burst of loud sound",
+          "A performer walking offstage too soon",
+          "Cables being confused after a concert",
+          "A delay in printing stage instructions"
+        ],
+        "answer": 0,
+        "why": "Dây lỏng nối lại sau khi tăng âm có thể gây tiếng lớn đột ngột.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What should listeners do first in the situation described?",
+        "options": [
+          "Restore sound before checking the cable.",
+          "Unplug all microphones at once.",
+          "Increase the volume immediately.",
+          "Mute the affected channel."
+        ],
+        "answer": 3,
+        "why": "Bấm nút vuông để tắt tiếng kênh trước khi xử lý.",
+        "tag": "Yêu cầu và gợi ý"
+      }
+    ]
+  },
+  {
+    "id": "p4-06",
+    "part": 4,
+    "title": "Talk 6",
+    "tags": [
+      "Hướng dẫn và bảng biểu"
+    ],
+    "script": "A reminder for delegates attending the first-time speakers' briefing. The printed program lists the main speeches, but this short briefing is being held at the presentation support desk. Use the directory to find that desk before the hall opens. Bring your slides on a removable drive, even if you have already emailed them. We'll test the copy on the drive using the actual presentation computer.",
+    "questions": [
+      {
+        "prompt": "Who is the announcement intended for?",
+        "options": [
+          "Delegates speaking for the first time",
+          "Visitors arriving only for an evening meal",
+          "Workers setting up the lunch room",
+          "Journalists interviewing conference delegates"
+        ],
+        "answer": 0,
+        "why": "Thông báo dành cho đại biểu lần đầu làm diễn giả.",
+        "tag": "Người nói và địa điểm"
+      },
+      {
+        "prompt": "Look at the graphic. Where should listeners go?",
+        "options": [
+          "Room 14",
+          "Room 11",
+          "Room 16",
+          "Room 18"
+        ],
+        "answer": 0,
+        "why": "Presentation support nằm ở Room 14.",
+        "tag": "Kết hợp bảng biểu"
+      },
+      {
+        "prompt": "What should listeners bring?",
+        "options": [
+          "A drive containing presentation slides",
+          "A completed press application",
+          "A copy of a seating plan",
+          "A printed lunch menu"
+        ],
+        "answer": 0,
+        "why": "Cần mang ổ lưu trữ có các slide để thử trên máy trình chiếu.",
+        "tag": "Yêu cầu và gợi ý"
+      }
+    ],
+    "graphic": "CONFERENCE DIRECTORY\nRoom 11 — main speeches\nRoom 14 — presentation support\nRoom 16 — press office\nRoom 18 — lunch"
+  },
+  {
+    "id": "p4-07",
+    "part": 4,
+    "title": "Talk 7",
+    "tags": [
+      "Thông báo công cộng"
+    ],
+    "script": "Welcome to Maple Exchange. The cash machine beside the main door is being replaced today. You can still withdraw cash at any staffed window inside, and we have opened an extra window to reduce the wait. If your card was retained by the old machine yesterday, please take a numbered slip from the customer service stand. The adviser will call your number privately.",
+    "questions": [
+      {
+        "prompt": "Where is the announcement most likely being made?",
+        "options": [
+          "At a cash handling workshop",
+          "At a bank branch",
+          "At a restaurant's payment counter",
+          "At a card printing factory"
+        ],
+        "answer": 1,
+        "why": "Máy rút tiền, thẻ và các ô giao dịch là ngữ cảnh ngân hàng.",
+        "tag": "Người nói và địa điểm"
+      },
+      {
+        "prompt": "What are listeners told is still available?",
+        "options": [
+          "An outdoor service for retained cards",
+          "Cash withdrawals at staffed windows",
+          "New cards from every staffed window",
+          "A cash machine beside the main door"
+        ],
+        "answer": 1,
+        "why": "Khách vẫn có thể rút tiền ở ô có nhân viên.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "What should listeners do if they need help?",
+        "options": [
+          "Ask another customer to check the machine.",
+          "Use the replacement machine immediately.",
+          "Take a numbered slip from customer service.",
+          "Wait by the main door without a number."
+        ],
+        "answer": 2,
+        "why": "Ai bị máy giữ thẻ thì lấy số ở quầy dịch vụ.",
+        "tag": "Yêu cầu và gợi ý"
+      }
+    ]
+  },
+  {
+    "id": "p4-08",
+    "part": 4,
+    "title": "Talk 8",
+    "tags": [
+      "Giới thiệu và tham quan"
+    ],
+    "script": "Welcome to our printmaking demonstration. You'll see an image built up from several different colored blocks. When you look at the two proofs on the side table, take your time. The difference is only a few millimeters, but it shows what happens when a block is not aligned properly. After we've examined the proofs, the printer will pull a final copy and invite everyone to sign the margin.",
+    "questions": [
+      {
+        "prompt": "What is the speaker introducing?",
+        "options": [
+          "A competition for gallery designers",
+          "A demonstration of printmaking",
+          "A sale of picture frames",
+          "A course on making printer ink"
+        ],
+        "answer": 1,
+        "why": "Người nói giới thiệu buổi trình diễn in bằng các bản màu.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "What does the speaker mean by saying that visitors should take their time?",
+        "options": [
+          "A small difference between samples is easy to overlook.",
+          "The ink on both proofs is still wet.",
+          "Only one person may view a proof at a time.",
+          "The visitor must copy the image by hand."
+        ],
+        "answer": 0,
+        "why": "Hai bản in chỉ lệch vài milimét nên cần xem kỹ.",
+        "tag": "Hàm ý"
+      },
+      {
+        "prompt": "What is the last activity mentioned?",
+        "options": [
+          "Framing two proofs for display",
+          "Signing the margin of a finished print",
+          "Choosing a color for a new print",
+          "Aligning every block independently"
+        ],
+        "answer": 1,
+        "why": "Hoạt động cuối là ký lên lề của bản in hoàn chỉnh.",
+        "tag": "Chi tiết"
+      }
+    ]
+  },
+  {
+    "id": "p4-09",
+    "part": 4,
+    "title": "Talk 9",
+    "tags": [
+      "Bản tin địa phương"
+    ],
+    "script": "A food rescue scheme is starting at the central market. Stallholders often have fresh produce left over when the market closes, but the old collection van arrived before the final sales were made. A new evening collection will take that surplus to community kitchens. Anyone who can help sort the produce can sign up for an evening shift using the form at the market information desk.",
+    "questions": [
+      {
+        "prompt": "What is the main topic of the report?",
+        "options": [
+          "An extra morning market for growers",
+          "An evening collection of surplus food",
+          "A new delivery service for market customers",
+          "Changes to the price of market produce"
+        ],
+        "answer": 1,
+        "why": "Chương trình thu gom thực phẩm dư cho bếp cộng đồng vào buổi tối.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "Why was the initiative introduced?",
+        "options": [
+          "The previous collection took place too early.",
+          "Community kitchens had stopped cooking in the evening.",
+          "The old van had too little storage space.",
+          "Stallholders wanted to finish selling earlier."
+        ],
+        "answer": 0,
+        "why": "Xe cũ đến trước khi sạp bán xong nên bỏ lỡ phần dư.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "How can members of the public participate?",
+        "options": [
+          "Pay for a place at the information desk.",
+          "Register for a sorting shift at the information desk.",
+          "Drive a personal van to a kitchen.",
+          "Buy produce before the last market sale."
+        ],
+        "answer": 1,
+        "why": "Người dân có thể đăng ký ca phân loại ở quầy thông tin.",
+        "tag": "Yêu cầu và gợi ý"
+      }
+    ]
+  },
+  {
+    "id": "p4-10",
+    "part": 4,
+    "title": "Talk 10",
+    "tags": [
+      "Chỉ dẫn tại nơi làm việc"
+    ],
+    "script": "When you close the ceramics studio, empty the ordinary rinse water into the settling tank. Keep the blue glaze water in its own sealed bucket; it goes to a specialist collector. Note the bucket weight on the collection sheet each week. The collector bills us by weight, so we'll compare the sheet with the amount on the invoice before we approve payment.",
+    "questions": [
+      {
+        "prompt": "What is the speaker discussing?",
+        "options": [
+          "Displaying pottery in a gallery",
+          "Teaching visitors how to make pots",
+          "Arranging a delivery of new glazes",
+          "Closing procedures at a ceramics studio"
+        ],
+        "answer": 3,
+        "why": "Đây là các bước đóng cửa xưởng gốm.",
+        "tag": "Chủ đề và mục đích"
+      },
+      {
+        "prompt": "Which item is singled out for special treatment?",
+        "options": [
+          "Water containing blue glaze",
+          "Every unfinished item of pottery",
+          "Empty buckets from a delivery",
+          "Ordinary water from rinsing pots"
+        ],
+        "answer": 0,
+        "why": "Nước men xanh được tách riêng trong xô kín.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "Why does the speaker ask listeners to keep a record?",
+        "options": [
+          "To check a collector's invoice against actual weights",
+          "To calculate how long a class takes",
+          "To measure the size of a new studio",
+          "To decide which color sells best"
+        ],
+        "answer": 0,
+        "why": "Nhân viên ghi khối lượng để đối chiếu hóa đơn tính theo cân.",
+        "tag": "Hàm ý"
+      }
+    ]
+  }
+]
