@@ -25,6 +25,8 @@ Nếu yêu cầu và prototype dẫn đến hai hành vi khác nhau, nêu mã US
 
 ## 2. Kiểm tra trước khi triển khai
 
+Khi BA giao story, kích hoạt [QA agent](../.agents/skills/lingocraft-qa/SKILL.md) ở bước lập kế hoạch. Chuyển mã US, AC và phạm vi sprint để QA chuẩn bị test case và dữ liệu trong khi Dev chia task.
+
 - Xác định đường dẫn Knowledge Vault và repo ứng dụng. Trong repo app, tìm điểm vào Expo/React Native, package manager, script chạy app/test và backend đang dùng. Nếu mới có Vault, vẫn phân tích được story và chia task; hỏi vị trí mã nguồn trước khi bắt đầu sửa code. Chỉ khởi tạo app khi đó là phần việc được giao.
 - Đọc checklist review nếu nhóm đã có. Báo mục còn mở và AC bị ảnh hưởng. Giữ dấu duyệt của reviewer nguyên trạng. Nếu một mục là điều kiện bàn giao bắt buộc, chờ quyết định cho phần phụ thuộc.
 - Xác định cách tái hiện luồng ban đầu, dữ liệu test và dịch vụ cần có. Với tích hợp AI, kiểm tra cấu hình ở backend và giữ khóa dịch vụ phía server.
@@ -46,6 +48,8 @@ Thực hiện task theo thứ tự phụ thuộc. Với lỗi đã tái hiện �
 Sau mỗi task, chạy phép kiểm tra đã ghi. Đánh dấu `[x]` trong danh sách task triển khai khi đã có kết quả xác nhận. Nếu một task lỗi, giữ nó mở, ghi cách tái hiện và thử sửa trước khi chạy lại. Task phụ thuộc chờ kết quả; các task độc lập có thể tiếp tục. Nếu dùng dữ liệu mẫu để phát triển giao diện, ghi rõ phép thử nào còn cần dịch vụ thật.
 
 ## 4. Nghiệm thu và bàn giao
+
+Khi có bản chạy được, giao QA agent mã US, phiên bản hoặc commit, cách mở tính năng và các thay đổi cần kiểm tra. Trong Codex có thể giao cho agent `lingocraft_qa`; trong IDE khác, dùng cùng skill QA. QA chạy kế hoạch đã lập, trả bằng chứng và lỗi theo từng AC. Sau khi Dev sửa, giao lại cùng mã lỗi để QA tái kiểm. Thành viên nhóm review kết quả và quyết định nghiệm thu.
 
 Chạy các script kiểm tra liên quan của repo rồi đi qua toàn bộ luồng trên cùng bản build. Đối chiếu từng Given/When/Then và Definition of Done trong backlog. Với yêu cầu lưu tiến độ, mở lại ứng dụng để kiểm tra; với yêu cầu độ trễ, ghi thời gian đo và điều kiện thử.
 

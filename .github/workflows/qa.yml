@@ -1,0 +1,39 @@
+name: LingoCraft QA
+
+on:
+  pull_request:
+    paths:
+      - 'mobile/**'
+      - 'qa/**'
+      - '03-requirements/user-stories/us-03-*.md'
+      - '.github/workflows/qa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  us-03:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            mobile/package-lock.json
+            qa/package-lock.json
+      - run: npm ci --prefix mobile
+      - run: npm ci --prefix qa
+      - run: npx playwright install --with-deps chromium
+        working-directory: qa
+      - run: npm test
+        working-directory: qa
+      - name: Lưu báo cáo kiểm thử
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-us-03
+          path: qa/playwright-report/

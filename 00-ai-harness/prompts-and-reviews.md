@@ -47,7 +47,13 @@ Tài liệu này ghi lại cách nhóm **SBTC (VKU)** sử dụng các bộ Kit/
 
 **Nội dung cần kiểm tra khi review US-03.** Với AC-01, nộp đáp án sai từ màn hình bài học và kiểm tra nút giải thích trong bảng phản hồi. Với AC-02, gọi API thật và đối chiếu lời giải thích tiếng Việt với lỗi vừa mắc, kể cả giới hạn bốn dòng. Với AC-03, ngắt mạng khi gọi API rồi thử bấm “Tiếp tục” để sang câu kế. Kiểm tra thêm trường hợp hết lượt nếu hạn mức đang áp dụng.
 
-**Trạng thái ghi nhận:** Phần trên ghi lại việc hoàn thiện skill. US-03 là ví dụ trong skill và chưa có kết quả chạy app trong nhật ký này. Sau khi thử, ghi phiên bản build, mã AC, thao tác, kết quả quan sát và trạng thái **Đạt / Chưa đạt / Chưa kiểm tra**. Nếu phát hiện lỗi, bổ sung phản hồi của người review, cách sửa và kết quả thử lại.
+### QA agent trong tuần Vibe Code
+
+Khi BA chốt user story, giao [QA agent](../.agents/skills/lingocraft-qa/SKILL.md) đọc AC và soạn ca thử, dữ liệu, kết quả mong đợi. Khi Dev bàn giao, QA chạy lại từ điểm vào của người học, đối chiếu bằng chứng với AC và trả lỗi về Dev. Thành viên nhóm xem báo cáo trước khi quyết định nghiệm thu.
+
+- **Lúc nhận yêu cầu** — “Dùng $lingocraft-qa lập kế hoạch US-03 cho cả lời giải có sẵn, truy vấn trợ giảng và lỗi kết nối.”
+- **Lúc nhận bản chạy được** — “Giao lingocraft_qa kiểm thử US-03 trên bản hiện tại. Ghi kết quả thực tế từng ca, mở lỗi nếu lệch thiết kế và chỉ rõ phần cần review trên điện thoại.”
+- **Lần chạy 12/12/2026** — [Kế hoạch, dữ liệu thử và báo cáo US-03](../qa/reports/US-03.md). Bốn ca tự động đã chạy trên Expo Web. QA ghi nhận khác biệt giữa phản hồi trong trang và bảng bật lên trong đặc tả. Phần đánh giá câu trả lời Gemini thật trên điện thoại còn mở.
 
 ---
 

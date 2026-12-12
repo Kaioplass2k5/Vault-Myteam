@@ -116,6 +116,8 @@ flowchart LR
    * `Sơ đồ Luồng Tương tác (Mermaid flowchart / sequenceDiagram)`
    * `Tiêu chí Nghiệm thu (Acceptance Criteria — Gherkin Given/When/Then)`
 
+3. Khi story sẵn sàng triển khai, bàn giao mã US, AC và các điều kiện còn mở cho Dev và [QA agent](../.agents/skills/lingocraft-qa/SKILL.md). QA dùng các AC để chuẩn bị dữ liệu và ca thử trong lúc Dev lập kế hoạch.
+
 ---
 
 ## 5. Cách Gọi BA Skill Trong IDE / AI Agent (Usage Commands)
