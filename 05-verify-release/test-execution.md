@@ -1,6 +1,6 @@
 # Báo cáo chạy kiểm thử LingoCraft AI
 
-**Ngày 15/12/2026.** Mã ứng viên [b8d8e16](https://github.com/Kaioplass2k5/Vault-Myteam/commit/b8d8e16b41411544c3dad6907c02ce7ebc3cfebf) trên Windows. Đã chạy 34 ca tự động, 34 đạt. Lint và kiểm tra TypeScript thành công, tính riêng khỏi số ca. Kết quả này áp dụng cho những đường đi của mã được thử. Riêng APK cũ gặp lỗi khi mở và cần đối chiếu bản sửa.
+**Ngày 15/12/2026.** Mã ứng viên [b8d8e16](https://github.com/Kaioplass2k5/Vault-Myteam/commit/b8d8e16b41411544c3dad6907c02ce7ebc3cfebf) trên Windows. Đã chạy 34 ca tự động, 34 đạt. Lint và kiểm tra TypeScript thành công, tính riêng khỏi số ca. Bản Android mới đã qua hai lần khởi động nguội trên máy ảo. Phần kiểm tra Android được báo cáo riêng.
 
 | Bộ kiểm thử | Đạt / đã chạy | Môi trường và dữ liệu |
 | --- | ---: | --- |
@@ -16,7 +16,7 @@
 
 - Kết nối Supabase đã hoạt động. Truy vấn tổng hợp và kết quả nằm trong [đánh giá sản phẩm](../06-showcase/product-value.md).
 - Trên dự án hiện có, chức năng `lingocraft-ai` phiên bản 3 có trạng thái `ACTIVE`. Đường dẫn `/functions/v1/lingocraft-ai/health` trả về `configured`. Đây là kiểm tra cấu hình, chưa chứng minh chất lượng phản hồi thật. Mã Edge cục bộ có thêm kiểm tra đầu ra rỗng và chưa được triển khai lại trong đợt này.
-- Bản cài Android ngày 04/12 và kết quả kiểm tra khởi động nằm trong [biên bản Android](android.md). Kết quả trên web không thay thế kết quả của phiên bản cài đặt.
+- Bản cài Android ngày 04/12 dừng trước màn hình tài khoản. Với bản ngày 15/12, nhóm đã kiểm tra khởi động, chuyển thẻ và gửi biểu mẫu trống trên Android 15 giả lập. Xem [biên bản cùng ba ảnh minh chứng](android.md).
 - [TC-05 và UAT](uat.md) vẫn cần điện thoại thật và người học tham gia. Chưa có chữ ký nghiệm thu của PO hay phản hồi người học đủ cơ sở để kết luận chất lượng giảng dạy.
 
 ## Chạy lại từ kho mới
@@ -46,6 +46,6 @@ Nếu dùng Chromium của Playwright, bỏ biến môi trường chọn Edge v�
 
 ## Quyết định trước khi demo
 
-**Kiểm tra độc lập trên Linux.** [Lần chạy GitHub Actions số 1](https://github.com/Kaioplass2k5/Vault-Myteam/actions/runs/49436314364) cho PR số 1 đã thành công trên mã `b8d8e16`. Quy trình cài lại phụ thuộc, chạy kiểm tra kiểu, lint, các ca Node và giao diện trên Chromium. Hai gói Python chỉ chạy cục bộ trong đợt này.
+**Kiểm tra độc lập trên Linux.** [Lần chạy GitHub Actions số 1](https://github.com/Kaioplass2k5/Vault-Myteam/actions/runs/49436314364) trên mã `b8d8e16` và [lần số 2](https://github.com/Kaioplass2k5/Vault-Myteam/actions/runs/49437555913) trên `ae94882` đều thành công. Quy trình cài lại phụ thuộc, chạy kiểm tra kiểu, lint, các ca Node và giao diện trên Chromium. Hai gói Python chỉ chạy cục bộ trong đợt này.
 
 Có thể trình diễn luồng US-03 trên web với dữ liệu thử và công bố đúng phạm vi. Khi trình diễn trực tiếp cần kiểm tra quyền mở bằng tài khoản của thành viên, chọn bài đồng bộ chưa có lời giải và đối chiếu câu trả lời thật với tiêu chí AC-02. Chỉ xác nhận một nền tảng sau khi đã thử đúng bản đó.

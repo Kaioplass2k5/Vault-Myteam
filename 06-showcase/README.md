@@ -39,7 +39,7 @@ Nhóm SBTC, VKU. Đợt rà soát ngày 15/12/2026 dựa trên 36 mục của h�
 | 25 | Test Execution Report | [Báo cáo 34 ca](../05-verify-release/test-execution.md) và [chi tiết US-03](../qa/reports/US-03.md) |
 | 26 | Defect Log | [Ba lỗi web và kiểm tra khởi động](../qa/reports/defect-log.md) |
 | 27 | UAT Results | [Kịch bản và biểu mẫu](../05-verify-release/uat.md). Chưa có kết quả người học thật. |
-| 28 | Deployed MVP | [Các phiên bản](../05-verify-release/release-notes.md) và [biên bản Android](../05-verify-release/android.md). Đối chiếu đúng bản trước khi cài. |
+| 28 | Deployed MVP | [Các phiên bản](../05-verify-release/release-notes.md) và [biên bản Android](../05-verify-release/android.md). Bản thử cục bộ 15/12 đã mở được trên máy ảo. Bản sửa chưa phát hành lại qua EAS. |
 | 29 | Release Notes | [Ghi chú phát hành](../05-verify-release/release-notes.md) |
 | 30 | Product Usage Guide | [Hướng dẫn sử dụng](../05-verify-release/user-guide.md) |
 | 31 | Final Working Product | [Luồng minh họa](demo-web-mo-phong.mp4). Cần thử toàn bộ trên thiết bị trình chiếu. |

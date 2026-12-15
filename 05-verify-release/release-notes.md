@@ -35,6 +35,7 @@ Các điểm trên mô tả mã đã kiểm tra. Hồ sơ chưa có đối chi�
 
 | Hạng mục | Bằng chứng hoặc việc còn lại |
 | --- | --- |
+| Android 15 giả lập | [Bản APK cục bộ ngày 15/12](android.md) đã mở thành công hai lần, chuyển được sang Đăng nhập và hiển thị lỗi khi bỏ trống biểu mẫu. Bản này ký bằng chứng chỉ thử nghiệm. Cần kiểm tra đăng nhập và luồng học trên điện thoại thật. |
 | Kiểm thử trên máy ngày 15/12 | 10/10 ca trong [bộ kiểm thử TOEIC và từ vựng](../mobile/tests/) đạt. 1/1 ca tổng hợp trong [bộ kiểm thử Edge Function](../supabase/tests/tutor.test.mjs) đạt với phản hồi dịch vụ mô phỏng. |
 | Giao diện US-03 | [5/5 ca tự động đạt trên Expo Web ngày 15/12](../qa/reports/evidence/us-03-web.json) với các dịch vụ mô phỏng. Đã kiểm tra lại [lỗi QA-US03-01](../qa/reports/defect-log.md) trên web. [Báo cáo QA](../qa/reports/US-03.md) ghi kết quả theo từng tiêu chí. |
 | Máy thật và Gemini | TC-05 còn mở. Cần chọn câu sai chưa có lời giải soạn sẵn, mở lời giải trên điện thoại, đối chiếu tính đúng, độ trễ và giới hạn hiển thị. |

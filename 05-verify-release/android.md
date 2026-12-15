@@ -19,4 +19,32 @@ Set-Location android
 .\gradlew.bat :app:assembleRelease "-PreactNativeArchitectures=x86_64,arm64-v8a" --max-workers=2 --no-daemon
 ```
 
-Khi kiểm tra bản mới, đối chiếu thư viện đã đóng gói, cài trên máy thử sạch và thực hiện khởi động nguội. Chỉ xác nhận đến màn hình thực sự quan sát. Dùng [TC-05 và UAT](uat.md) cho đăng nhập, giải thích AI và nghiệm thu người học. Không xóa dữ liệu hay gỡ ứng dụng trên máy của thành viên để thử bản ký khác.
+## Kết quả kiểm tra lại ngày 15/12/2026
+
+**Bản mới đã qua hai lần khởi động nguội trên Pixel 8 Pro giả lập, Android 15, API 35, x86_64.** Cả hai lần Android đều ghi nhận `Status: ok` và `LaunchState: COLD` cho `com.sbtc.lingocraft/.MainActivity`. Trên máy thử này, lỗi `QA-ANDROID-01` ở bản 04/12 không còn tái hiện.
+
+| Bước | Quan sát | Bằng chứng |
+| --- | --- | --- |
+| Kiểm tra sau khi R8 tối ưu mã | Tệp `classes.dex` trong bản mới có lại hàm khởi tạo công khai không đối số của `WorkDatabase_Impl`. Bản cũ không có hàm này. | So sánh danh sách phương thức `<init>` của cùng lớp ở hai APK. |
+| Cài mới và mở ứng dụng | Cài đặt thành công. Android báo `TotalTime` 1.794 ms. Ứng dụng mở tới thẻ Đăng ký. | [Ảnh lần đầu](android-register.png) |
+| Dừng tiến trình và mở lại | Android tạo tiến trình mới và báo `TotalTime` 2.656 ms. Chuyển sang thẻ Đăng nhập được. | [Ảnh lần hai](android-login.png) |
+| Nhấn Đăng nhập bằng email khi chưa điền dữ liệu | Hiện “Nhập địa chỉ email hợp lệ.” và “Nhập mật khẩu.” ngay dưới các ô tương ứng. | [Ảnh kiểm tra biểu mẫu](android-validation.png) |
+
+Thời gian trên do lệnh `am start -W` trả về, chỉ dùng để tái hiện lần chạy trên máy ảo. Chưa đo thời gian tải bài học. Nhật ký lỗi nghiêm trọng không ghi nhận ứng dụng bị đóng trong phiên thử bản mới.
+
+### Nhận diện bản thử
+
+- APK dung lượng 121.480.492 byte. SHA-256 của tệp là `92610740637e7039792450c051ad03b7e4b8033bcf1321831db0ba394041d2ec`.
+- Công cụ `apksigner` xác nhận chữ ký APK v2 với chứng chỉ Android Debug. Đây là bản build cục bộ dùng để thử nội bộ. Bản này chưa được phát hành qua EAS. Không dùng để cập nhật đè lên bản ký bằng khóa khác.
+- Đã xác nhận gói cài có thư viện cho cả x86_64 và arm64-v8a. Lần thử này chỉ chạy trên x86_64. Khi thử trên điện thoại, ưu tiên thiết bị thử sạch. Giữ nguyên ứng dụng và dữ liệu cá nhân nếu máy đã có bản ký khác.
+
+### Cách kiểm tra lại
+
+Sau khi cài bản thử trên thiết bị kiểm tra, chạy hai lệnh sau cho mỗi lần mở. Đợi màn hình tài khoản hiển thị, kiểm tra cả hai thẻ rồi mới dừng tiến trình để thử lần tiếp theo.
+
+```powershell
+adb shell am force-stop com.sbtc.lingocraft
+adb shell am start -W -n com.sbtc.lingocraft/.MainActivity
+```
+
+Chưa nhập thông tin xác thực hay tạo tài khoản. Đăng nhập thật, tải bài, lưu tiến độ và lời giải Gemini vẫn cần [TC-05 và UAT](uat.md) trên thiết bị của nhóm.
