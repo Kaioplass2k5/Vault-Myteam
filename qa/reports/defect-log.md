@@ -53,6 +53,10 @@
 | Kiểm tra lại | [Cả 5 ca web](evidence/us-03-web.json) kiểm tra sau 500 ms. Câu cũ đã biến mất, [câu 2](evidence/next-question.png) chỉ xuất hiện một lần và không ghi nhận cảnh báo trùng khóa. |
 | Việc còn lại | Kiểm tra lại thao tác chuyển câu trong lúc chạy TC-05 trên điện thoại. |
 
+## QA-ANDROID-01. APK cũ đóng ngay khi khởi động
+
+**Mức chặn trình diễn trên bản Android 04/12.** Ngày 15/12, cài APK này trên Pixel 8 Pro giả lập API 35 và mở ứng dụng hai lần. Hệ thống dừng khi khởi tạo WorkDatabase trước khi tới màn hình tài khoản. Dev đã bổ sung quy tắc giữ lớp Room trong cấu hình Expo. Xem [bản thử Android và cách tái kiểm](../../05-verify-release/android.md) để phân biệt trạng thái từng phiên bản. Việc phát hành lại và xác nhận trên điện thoại của nhóm cần theo dõi riêng.
+
 ## Theo dõi lỗi mới
 
 Mỗi lỗi cần có bước tái hiện, kết quả mong đợi và thực tế, tác động, người xử lý, phiên bản sửa cùng bằng chứng kiểm tra lại.

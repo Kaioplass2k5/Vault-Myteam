@@ -2,6 +2,15 @@
 
 LingoCraft AI là ứng dụng học tiếng Anh cho người Việt của nhóm SBTC – VKU. Người học có thể chọn lộ trình giao tiếp hằng ngày, giao tiếp công sở hoặc ôn TOEIC/B1. Kho mã gồm ứng dụng Expo, dịch vụ trợ giảng Python, các tệp SQL cho Supabase và tài liệu thiết kế sản phẩm.
 
+## Hồ sơ báo cáo cuối kỳ
+
+[Mục lục 36 yêu cầu và minh chứng](06-showcase/README.md) nối hồ sơ 6 tuần với tài liệu, mã nguồn, bản thử và kết quả kiểm tra.
+
+- [Slide báo cáo](06-showcase/LingoCraft-AI.pptx), [kịch bản thuyết trình](06-showcase/demo.md) và [video demo trên web với dịch vụ mô phỏng](06-showcase/demo-web-mo-phong.mp4).
+- [Hướng dẫn người học](05-verify-release/user-guide.md), [ghi chú bản ứng viên](05-verify-release/release-notes.md) và [kiểm tra Android](05-verify-release/android.md).
+- [Bộ skill PO, BA, Developer và QA](00-ai-harness/skills-kit.md), [kiến trúc bản hiện tại](04-architecture/current-architecture.md) và [truy vết 8 user story](03-requirements/mvp-traceability.md).
+- [Báo cáo kiểm thử](05-verify-release/test-execution.md), [đánh giá giá trị](06-showcase/product-value.md) và [sổ kiểm tra và phiếu UAT](06-showcase/LingoCraft-Checklist-36.xlsx).
+
 ## Các chức năng chính
 
 | Mục trong ứng dụng | Trải nghiệm học |
@@ -28,7 +37,9 @@ Trong `.env.local`, đặt `EXPO_PUBLIC_SUPABASE_URL` và `EXPO_PUBLIC_SUPABASE_
 - **Trên trình duyệt:** chạy `npm run web`.
 - **Trên điện thoại:** kết nối cùng Wi-Fi với máy tính, chạy `npm run go` rồi quét mã QR bằng Expo Go tương thích SDK 58.
 
-Để dùng các chức năng AI, khởi chạy thêm dịch vụ Python trong `tutor/`. Khi thử qua Expo Go, Metro chuyển tiếp yêu cầu tới dịch vụ ở cổng 8091 trên máy phát triển. Các bước dựng database, cấu hình đăng nhập Google và tải mô hình nằm trong [hướng dẫn ứng dụng](mobile/README.md).
+## AI và từ điển cho bản EAS
+
+Trợ giảng chạy bằng Gemini qua Supabase Edge Function `lingocraft-ai`. Thành viên dùng chung dự án chỉ cần hai biến Supabase công khai để chạy Expo hoặc tạo bản EAS. Quản trị viên lưu một lần `GEMINI_API_KEY` trong Supabase Edge Function Secrets. Tra từ và câu ví dụ dùng Free Dictionary API và Tatoeba. [Hướng dẫn cấu hình và kiểm tra](mobile/README.md)
 
 ## Cấu trúc kho
 
@@ -42,6 +53,10 @@ Trong `.env.local`, đặt `EXPO_PUBLIC_SUPABASE_URL` và `EXPO_PUBLIC_SUPABASE_
 | [02-design-system](02-design-system) | Tài liệu về token giao diện, component và màn hình. |
 | [03-requirements](03-requirements) | PRD, backlog và user story. |
 | [04-architecture](04-architecture) | Kiến trúc hệ thống, mô hình dữ liệu và các script SQL. |
+| [supabase](supabase) | Edge Function và migration của trợ giảng. Dùng `node supabase/prepare-tutor.mjs` từ gốc kho để tạo lại học liệu trước khi kiểm thử hoặc đóng gói hàm. |
+| [qa](qa) | Kịch bản Playwright và minh chứng của US-03. |
+| [05-verify-release](05-verify-release) | Kiểm thử, review, hướng dẫn và ghi chú phát hành. |
+| [06-showcase](06-showcase) | Bộ hồ sơ báo cáo và phương pháp đo giá trị. |
 
 ## Kiểm tra
 
