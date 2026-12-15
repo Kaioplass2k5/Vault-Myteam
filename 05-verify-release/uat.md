@@ -2,9 +2,15 @@
 
 **Trạng thái ngày 15/12/2026**. Nhóm đã kiểm tra kỹ thuật trên web. Chưa có phiếu quan sát của người học thực hoặc kết luận nghiệm thu của PO. Số liệu từ [bảng tiến độ](../06-showcase/product-value.md) và [kiểm thử tự động](../qa/reports/US-03.md) được báo cáo riêng.
 
+## Kết quả diễn tập trước UAT
+
+[Playwright đã chạy 4/4 kịch bản bổ sung](../qa/reports/acceptance.md) trên giao diện thật với dịch vụ mô phỏng. [Kiểm tra tích hợp riêng](integration-evidence.md) sử dụng 22 hồ sơ tạm đã hoàn tác. Cả hai đợt có 0 người học tham gia.
+
+Trong [sổ theo dõi](../06-showcase/LingoCraft-Checklist-36-v2.xlsx), trang **Mô phỏng** có sáu phiếu giả định để thử phép tính khi có người cần hỗ trợ, bỏ dở hoặc chưa xem lời giải. Điểm hài lòng ở đó do kịch bản đặt trước. Không dùng các dòng này làm phản hồi hoặc trích dẫn của người thật. Trang **UAT** giữ riêng dữ liệu quan sát trực tiếp.
+
 ## Chuẩn bị một buổi thử
 
-- Người điều phối mở [sổ theo dõi](../06-showcase/LingoCraft-Checklist-36.xlsx), lưu một bản riêng và chọn trang **UAT**. Không đưa phiếu có thông tin nhận dạng lên GitHub.
+- Người điều phối mở [sổ theo dõi](../06-showcase/LingoCraft-Checklist-36-v2.xlsx), lưu một bản riêng và chọn trang **UAT**. Không đưa phiếu có thông tin nhận dạng lên GitHub.
 - Ghi ngày, phiên bản hoặc commit, thiết bị, loại tài khoản thử và môi trường. Mỗi người dùng một mã riêng, chẳng hạn U01. Chọn sinh viên đúng đối tượng và hỏi họ có đồng ý tham gia hay không. Không lấy tên, địa chỉ email, mật khẩu, mã OTP hay bản thu.
 - Dùng cùng một bài ngắn đã đồng bộ, cùng hướng dẫn và tiêu chí. Người điều phối quan sát, ghi thời gian và chỉ giúp khi người tham gia yêu cầu. Tách trường hợp không vào được app khỏi người đã bắt đầu học.
 - Có thể bắt đầu với 10–15 người theo điều kiện nhóm. Đây là đề xuất tổ chức. Ghi đúng số người thực tế, cả những người bỏ dở.

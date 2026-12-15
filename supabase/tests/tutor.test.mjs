@@ -40,6 +40,13 @@ test('Hosted tutor uses the learner identity, server key, curriculum and bounded
   assert.deepEqual(await (await call('explain',{question_id:'00000000-0000-4000-8000-000000000001'})).json(),answer);
   answer={text:'   '};
   assert.equal((await call('explain',{question_id:'00000000-0000-4000-8000-000000000001'})).status,502);
+  assert.equal((await call('grammar/hint',{question_id:id,choice:q.distractor})).status,502);
+  answer={feedback:' \t ',verdict:'correct'};
+  assert.equal((await call('grammar/writing',{draft:'I have finished my homework.',lesson:'Present perfect'})).status,502);
+  answer={phrase:'bank',meaning:'  ',reason:'Gần một con sông.',pos:'noun'};
+  assert.equal((await call('dictionary/context',{sentence:'We sat on the river bank.',index:5})).status,502);
+  answer={reply:' \n ',achieved:false,feedback:'Thử lại.',example:'One latte.'};
+  assert.equal((await call('dialogue/turn',{scene:'a1-daily',turns:[{partner:'Hello!',learner:'One latte.'}]})).status,502);
   answer={feedback:'Đúng thì',verdict:'correct'};
   assert.deepEqual(await (await call('grammar/writing',{draft:'I have finished my homework.',lesson:'Present perfect'})).json(),answer);
   answer={phrase:'bank',meaning:'bờ',reason:'Gần một con sông.',pos:'noun'};
@@ -49,6 +56,8 @@ test('Hosted tutor uses the learner identity, server key, curriculum and bounded
   assert.equal(turn.achieved,false); assert.equal(turn.finished,false);
   const audio=new TextEncoder().encode('0000ftypM4A testing');
   assert.equal(audioPart(audio).inlineData.mimeType,'audio/m4a');
+  answer={text:'  '};
+  assert.deepEqual(await (await call('dialogue/transcribe',audio)).json(),{text:''});
   answer={text:'Good morning. Nice to meet you.'};
   assert.deepEqual(await (await call('dialogue/transcribe',audio)).json(),answer);
   const assessment=await (await call('speech/daily',audio)).json();

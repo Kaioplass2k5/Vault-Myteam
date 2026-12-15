@@ -58,7 +58,7 @@ sequenceDiagram
         A->>D: explain_my_answer(qid)
         alt Đã có lời giải phù hợp
             D-->>A: Lời giải soạn sẵn
-        else RPC không trả về chuỗi
+        else RPC không có lời giải sau khi bỏ khoảng trắng
             A->>F: POST /explain với question_id
             F->>S: Xác minh Bearer token
             S-->>F: Danh tính học viên
@@ -79,7 +79,7 @@ sequenceDiagram
 
 1. Chương trình xác định đúng sai trước khi người học yêu cầu lời giải. Trong lượt học mới của bài đồng bộ, [LessonPractice](../mobile/LessonPractice.tsx) mở [bảng phản hồi](../mobile/FeedbackBottomSheet.tsx) có nút giải thích nếu người học trả lời sai. Màn hình xem lại các câu sai cũng có nút này.
 2. [Thành phần Explain](../mobile/Tutor.tsx) gọi [explain_my_answer](starter-tutor-hints.sql). Hàm tìm lời giải có sẵn trong `tutor_hints` theo câu, lựa chọn sai và đáp án chuẩn, đối chiếu với lượt trả lời của `auth.uid()`. Khi khớp, hàm ghi nhận lần xem trong `ai_explanation_logs`. Đây là kho lời giải soạn sẵn. Nhánh Gemini hiện không tự ghi nội dung vừa sinh vào kho này.
-3. Nếu RPC trả về dữ liệu không phải chuỗi, [tutorClient](../mobile/tutorClient.ts) gửi mã câu hỏi đến `/functions/v1/lingocraft-ai/explain`. [Hàm xử lý](../supabase/functions/lingocraft-ai/handler.js) gọi [my_mistake_context](mistake-context-and-directions.sql) bằng phiên của học viên. Chỉ lượt sai của chính tài khoản đó được trả về. Không có bản ghi phù hợp thì hàm trả 404 và dừng trước khi gọi mô hình.
+3. Nếu RPC không trả về chuỗi có nội dung sau khi bỏ khoảng trắng, [tutorClient](../mobile/tutorClient.ts) gửi mã câu hỏi đến `/functions/v1/lingocraft-ai/explain`. [Hàm xử lý](../supabase/functions/lingocraft-ai/handler.js) gọi [my_mistake_context](mistake-context-and-directions.sql) bằng phiên của học viên. Chỉ lượt sai của chính tài khoản đó được trả về. Không có bản ghi phù hợp thì hàm trả 404 và dừng trước khi gọi mô hình.
 4. [Mã gọi Gemini](../supabase/functions/lingocraft-ai/ai.js) gửi đề, lựa chọn và đáp án kèm yêu cầu giải thích bằng tiếng Việt trong tối đa hai câu. Mã kiểm tra phản hồi theo cấu trúc JSON, ứng dụng hiển thị tối đa bốn dòng. Chỉ dẫn về độ dài không bảo đảm nội dung đúng hoặc vừa trên mọi cỡ màn hình. TC-05 cần kiểm tra điều này với phản hồi thật.
 5. Khi gặp lỗi, nút giải thích cho phép thử lại, người học vẫn có thể chuyển câu. Mô hình chỉ sinh lời giải theo yêu cầu. Việc chọn hàm, truy vấn dữ liệu, chấm điểm và tính XP do mã ứng dụng, Edge Function và SQL quyết định.
 

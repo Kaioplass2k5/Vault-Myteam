@@ -6,7 +6,9 @@ Nhóm SBTC, VKU. Đợt rà soát ngày 15/12/2026 dựa trên 36 mục của h�
 
 1. [Slide PowerPoint có ghi chú](LingoCraft-AI.pptx) và [kịch bản chia vai](demo.md).
 2. [Video trình diễn khi không có mạng](demo-web-mo-phong.mp4). Luồng web thật, dữ liệu cùng dịch vụ AI mô phỏng.
-3. [Bảng theo dõi 36 yêu cầu](LingoCraft-Checklist-36.xlsx). Dùng trang Checklist để cập nhật người phụ trách. Điền phiếu UAT vào bản sao riêng, chỉ đưa kết quả tổng hợp đã ẩn danh vào báo cáo.
+3. [Bảng theo dõi 36 yêu cầu](LingoCraft-Checklist-36-v2.xlsx). Dùng trang Checklist để cập nhật người phụ trách. Điền phiếu UAT vào bản sao riêng, chỉ đưa kết quả tổng hợp đã ẩn danh vào báo cáo.
+
+**Đợt kiểm tra bổ sung ngày 15/12.** [Bản tổng hợp tích hợp](../05-verify-release/integration-evidence.md) đối chiếu 22 bài trên cơ sở dữ liệu thật với 9 ca giao diện dùng phản hồi mô phỏng. Sổ Excel có riêng trang Mô phỏng để thử công thức và trang UAT để ghi quan sát thật. Không gộp hai nguồn khi báo cáo.
 
 ## Đối chiếu sáu tuần
 
@@ -15,7 +17,7 @@ Nhóm SBTC, VKU. Đợt rà soát ngày 15/12/2026 dựa trên 36 mục của h�
 | 1 | Opportunity Backlog | [Bốn vấn đề và lý do chọn](../01-discovery/06-opportunity-backlog.md) |
 | 2 | Problem Statement | [Vấn đề của người học](../01-discovery/02-problem-statement.md) |
 | 3 | Target User / Persona | [Sinh viên](../01-discovery/personas/persona-01-student.md) và [người đi làm](../01-discovery/personas/persona-02-working-pro.md) |
-| 4 | Evidence of problem validation | [Tổng hợp khảo sát 36 sinh viên](../01-discovery/01-market-and-needs.md). Cần đối chiếu nguồn khảo sát gốc đã ẩn danh. |
+| 4 | Evidence of problem validation | [Đối chiếu 4 chỉ số khảo sát qua lịch sử Git](../01-discovery/07-validation-evidence.md). Số liệu ở mức tổng hợp, chưa có phiếu gốc. |
 | 5 | Business Goal & Expected Outcome | [Mục tiêu của sản phẩm](../01-discovery/03-product-vision.md) |
 | 6 | Initial Product Opportunity Canvas | [Product Canvas](../01-discovery/04-product-canvas.md) |
 | 7 | Product Vision | [Tầm nhìn](../01-discovery/03-product-vision.md) |
@@ -30,24 +32,24 @@ Nhóm SBTC, VKU. Đợt rà soát ngày 15/12/2026 dựa trên 36 mục của h�
 | 16 | Repository and project structure | [Cấu trúc kho](../README.md) |
 | 17 | Database and API foundation | [Hàm SQL làm bài](../04-architecture/lesson-practice.sql), [Edge Function](../supabase/functions/lingocraft-ai/) và [migration](../supabase/migrations/) |
 | 18 | Initial working application | [Phiên bản đầu ngày 28/11](https://github.com/Kaioplass2k5/Vault-Myteam/commit/73a741fbab674ffa9fcecdedf8e9e673485fff7d) và [biên bản cũ](../mobile/ACCEPTANCE.md) |
-| 19 | Pull Requests and code review records | [PR số 1](https://github.com/Kaioplass2k5/Vault-Myteam/pull/1) và [review bằng AI](../05-verify-release/code-review.md). Chưa có phê duyệt của thành viên. |
+| 19 | Pull Requests and code review records | [PR số 1](https://github.com/Kaioplass2k5/Vault-Myteam/pull/1), [lần review ban đầu](../05-verify-release/code-review.md) và [kết quả kiểm tra lại của AI](../05-verify-release/pr-review-independent.md). Thành viên chưa phê duyệt PR. |
 | 20 | Core MVP features | [Ứng dụng](../mobile/) và [phạm vi](../03-requirements/mvp-traceability.md) |
-| 21 | Integrated frontend and backend | [Luồng làm bài](../mobile/LessonPractice.tsx), [trợ giảng](../mobile/Tutor.tsx), [kết quả kỹ thuật](../05-verify-release/test-execution.md). Cần kiểm tra lời giải trực tiếp trên máy thật. |
+| 21 | Integrated frontend and backend | [Kiểm tra Auth và 22 bài trên Supabase](../05-verify-release/integration-evidence.md), [trợ giảng](../mobile/Tutor.tsx). TC-05 còn cần điện thoại thật. |
 | 22 | Test Cases and Test Data | [Kịch bản và dữ liệu thử](../qa/tests/us-03.spec.js) |
 | 23 | Unit and Integration Test Results | [Kết quả cục bộ](../05-verify-release/test-execution.md) và [CI trên Linux](https://github.com/Kaioplass2k5/Vault-Myteam/actions/runs/49436314364) |
 | 24 | Updated technical documentation | [Cấu hình ứng dụng](../mobile/README.md) và [luồng dữ liệu](../04-architecture/current-architecture.md) |
-| 25 | Test Execution Report | [Báo cáo 34 ca](../05-verify-release/test-execution.md) và [chi tiết US-03](../qa/reports/US-03.md) |
+| 25 | Test Execution Report | [Báo cáo 38 ca](../05-verify-release/test-execution.md), [5 ca US-03](../qa/reports/US-03.md), [4 ca diễn tập](../qa/reports/acceptance.md) và [22 bài kiểm tra riêng trên Supabase](../05-verify-release/check-lessons.sql). |
 | 26 | Defect Log | [Ba lỗi web và kiểm tra khởi động](../qa/reports/defect-log.md) |
-| 27 | UAT Results | [Kịch bản và biểu mẫu](../05-verify-release/uat.md). Chưa có kết quả người học thật. |
+| 27 | UAT Results | [Kết quả 4 ca tự động với dữ liệu mô phỏng](../qa/reports/acceptance.md) và [phiếu UAT](../05-verify-release/uat.md). Chưa có kết quả người học thật. |
 | 28 | Deployed MVP | [Các phiên bản](../05-verify-release/release-notes.md) và [biên bản Android](../05-verify-release/android.md). Bản thử cục bộ 15/12 đã mở được trên máy ảo. Bản sửa chưa phát hành lại qua EAS. |
 | 29 | Release Notes | [Ghi chú phát hành](../05-verify-release/release-notes.md) |
 | 30 | Product Usage Guide | [Hướng dẫn sử dụng](../05-verify-release/user-guide.md) |
-| 31 | Final Working Product | [Luồng minh họa](demo-web-mo-phong.mp4). Cần thử toàn bộ trên thiết bị trình chiếu. |
-| 32 | Complete SDLC Artifact Repository | [Kho hồ sơ](../README.md) và [sổ rà soát](LingoCraft-Checklist-36.xlsx). Những phần cần xác nhận nêu bên dưới. |
+| 31 | Final Working Product | [Ứng dụng trên máy thử và phạm vi đã xác minh](../05-verify-release/integration-evidence.md), [luồng diễn tập](../qa/reports/acceptance.md) và [video](demo-web-mo-phong.mp4). |
+| 32 | Complete SDLC Artifact Repository | [Kho hồ sơ](../README.md) và [sổ rà soát](LingoCraft-Checklist-36-v2.xlsx). Những phần cần xác nhận nêu bên dưới. |
 | 33 | AI Skills Kit | [Bộ skill cho PO, BA, Dev và QA](../00-ai-harness/skills-kit.md) |
 | 34 | Product Value Assessment | [Phân tích 7 lượt bài](product-value.md) và [truy vấn tổng hợp](learning-metrics.sql) |
 | 35 | Final Presentation | [14 slide](LingoCraft-AI.pptx) và [lời dẫn](demo.md) |
-| 36 | Team Retrospective | [Sự kiện và đề xuất cải tiến](retrospective.md). Cần biên bản xác nhận của nhóm. |
+| 36 | Team Retrospective | [Tổng kết theo từng giai đoạn, hành động và kiểm tra lại](retrospective.md). Ý kiến và quyết định chung còn chờ thành viên xác nhận. |
 
 ## Việc cần xác nhận trước khi nộp
 

@@ -4,7 +4,7 @@ Dàn ý cho nhóm SBTC, VKU. Gợi ý diễn tập khoảng 9 phút, điều ch�
 
 - [Mở slide có ghi chú từng trang](LingoCraft-AI.pptx)
 - [Mở video minh họa khoảng 20 giây](demo-web-mo-phong.mp4). Đây là bản ghi ứng dụng Expo Web chạy kịch bản US-03 với tài khoản thử, Supabase và lời giải AI mô phỏng.
-- [Mở danh sách bằng chứng](README.md) và [bảng 36 mục](LingoCraft-Checklist-36.xlsx)
+- [Mở danh sách bằng chứng](README.md) và [bảng 36 mục](LingoCraft-Checklist-36-v2.xlsx)
 
 ## Trình tự
 
@@ -14,7 +14,7 @@ Dàn ý cho nhóm SBTC, VKU. Gợi ý diễn tập khoảng 9 phút, điều ch�
 | 1 phút | BA | 4–5 | Nêu lý do ưu tiên học tiếp, giải thích lỗi và ôn lại. Mở một quyết định trong backlog và lịch sử thay đổi liên quan. |
 | 1 phút 30 giây | BA và Dev | 6–8 | Đưa ra cùng một yêu cầu cho Dev và QA. Mở bộ skill, cho xem tiêu chí US-03, cách chấm đáp án, tra lời giải và điều kiện gọi Gemini. |
 | 2 phút | Dev | 9 | Mở bài đã chuẩn bị, chọn sai, xem lời giải và tiếp tục. Mời người xem trả lời câu thứ hai. |
-| 1 phút 30 giây | QA | 10–11 | Mở ảnh lỗi trước và sau. Nêu khác biệt giữa test mô phỏng, thử trên máy và nghiệm thu của học viên. |
+| 1 phút 30 giây | QA | 10–11 | Mở ảnh lỗi trước và sau. Trong 38 ca tự động có 9 ca web mô phỏng. Nêu riêng kết quả 22 bài chạy trên Supabase, đã hoàn tác. |
 | 1 phút | PO | 12–13 | Giải thích cách đếm 7 lượt bài. Nếu có UAT, trình bày riêng số đã thử và số vận dụng đúng, nêu giới hạn. |
 | 1 phút | Đại diện nhóm | 14 | Chọn một cải tiến dựa trên bằng chứng và nêu ai sẽ làm gì. Nêu đúng tình trạng xác nhận của nhóm. |
 

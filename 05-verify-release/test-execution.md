@@ -1,6 +1,6 @@
 # Báo cáo chạy kiểm thử LingoCraft AI
 
-**Ngày 15/12/2026.** Mã ứng viên [b8d8e16](https://github.com/Kaioplass2k5/Vault-Myteam/commit/b8d8e16b41411544c3dad6907c02ce7ebc3cfebf) trên Windows. Đã chạy 34 ca tự động, 34 đạt. Lint và kiểm tra TypeScript thành công, tính riêng khỏi số ca. Bản Android mới đã qua hai lần khởi động nguội trên máy ảo. Phần kiểm tra Android được báo cáo riêng.
+**Cập nhật ngày 15/12/2026.** Tổng hợp các lần chạy trên Windows có **38/38 ca tự động đạt**. Đợt đầu có 34 ca. Lần mở rộng chạy lại 5 ca giao diện cũ cùng 4 ca mới, nên chỉ cộng 4 vào tổng. Mã mobile dùng cho hai đợt giống nhau. Phần Edge đã chạy lại sau khi sửa lỗi nội dung trống. [Bản cài Android và kiểm tra 22 bài trên Supabase](integration-evidence.md) được báo cáo riêng.
 
 | Bộ kiểm thử | Đạt / đã chạy | Môi trường và dữ liệu |
 | --- | ---: | --- |
@@ -9,8 +9,9 @@
 | [Dịch vụ trợ giảng Python](../tutor/) | 16/16 | Kiểm thử gói dịch vụ tùy chọn bằng unittest. |
 | [Tra cứu Python](../content/test_reference_health.py) | 2/2 | Kiểm tra trạng thái chỉ mục bằng dữ liệu tạm. |
 | [Kịch bản US-03](../qa/tests/us-03.spec.js) | 5/5 | Expo Web và Microsoft Edge, dịch vụ giả lập, màn hình 390 × 844 và 320 × 568. Dùng cổng 8198 cho lần chạy cục bộ. |
+| [Kịch bản diễn tập bổ sung](../qa/reports/acceptance.md) | 4/4 | Edge, Expo Web, dịch vụ giả lập. Đăng nhập và chọn mục tiêu, làm bài và ôn lại, khôi phục tiến độ, thử lại khi đồng bộ lỗi. |
 
-[Chi tiết kết quả từng ca](../qa/reports/US-03.md) và [dữ liệu Playwright](../qa/reports/evidence/us-03-web.json) lưu trạng thái, thời gian, mã băm nguồn và ảnh. [Nhật ký lỗi](../qa/reports/defect-log.md) có bằng chứng trước và sau sửa. Số lần chạy lại, thao tác quay minh họa và kết quả CI không cộng vào 34 ca.
+[Chi tiết 5 ca US-03](../qa/reports/US-03.md) và [dữ liệu Playwright](../qa/reports/evidence/us-03-web.json) lưu trạng thái, thời gian, mã băm nguồn và ảnh. [Nhật ký lỗi](../qa/reports/defect-log.md) có bằng chứng trước và sau sửa. Số lần chạy lại, thao tác quay minh họa và kết quả CI không cộng vào 38 ca. [Kết quả cả 9 ca web](../qa/reports/acceptance/results.json) và [review bổ sung](pr-review-independent.md) lưu phạm vi kiểm tra. Lint theo cấu hình dự án đạt. ESLint quét rộng hơn vẫn phát hiện 6 lỗi và 1 cảnh báo tại 5 tệp có từ trước PR.
 
 ## Phép kiểm tra độc lập với bộ mô phỏng
 

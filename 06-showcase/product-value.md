@@ -42,4 +42,4 @@ Mốc lọc là trước 00 giờ ngày 16/12/2026 theo giờ Việt Nam, tại 
 
 ## Phép thử còn cần người học
 
-Dùng [kịch bản nghiệm thu](../05-verify-release/uat.md) và trang **UAT** trong [sổ theo dõi](LingoCraft-Checklist-36.xlsx). Báo cáo cả số đạt và mẫu số của từng chỉ số. Người chưa xem lời giải không tham gia mẫu số cho câu chuyển giao. Một lần làm đúng sau khi xem lời giải chỉ cho thấy khả năng vận dụng tức thời. Muốn đánh giá tác dụng riêng của AI, cần so sánh với nhóm đọc lời giải soạn sẵn trên bài tương đương.
+Dùng [kịch bản nghiệm thu](../05-verify-release/uat.md) và trang **UAT** trong [sổ theo dõi](LingoCraft-Checklist-36-v2.xlsx). Báo cáo cả số đạt và mẫu số của từng chỉ số. Người chưa xem lời giải không tham gia mẫu số cho câu chuyển giao. Một lần làm đúng sau khi xem lời giải chỉ cho thấy khả năng vận dụng tức thời. Muốn đánh giá tác dụng riêng của AI, cần so sánh với nhóm đọc lời giải soạn sẵn trên bài tương đương.

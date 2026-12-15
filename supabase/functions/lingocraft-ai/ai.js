@@ -77,6 +77,11 @@ export async function generate(instruction, input, fields, audio) {
     const data=JSON.parse(candidate.content.parts.filter(p=>!p.thought).map(p=>p.text??'').join(''));
     for(const [k,v] of Object.entries(fields)) {
       if(Array.isArray(v)?!v.includes(data[k]):v==='BOOLEAN'?typeof data[k]!=='boolean':typeof data[k]!=='string') throw Error();
+      if(v==='STRING') {
+        data[k]=data[k].trim();
+        // Silence is a valid transcription. Other required text must be usable on the next turn.
+        if(!data[k] && !(audio && k==='text')) throw Error();
+      }
     }
     return Object.fromEntries(Object.keys(fields).map(k=>[k,data[k]]));
   } catch { throw new HttpError(502,'Gemini trả về dữ liệu chưa hợp lệ. Hãy thử lại.'); }

@@ -1,0 +1,147 @@
+{
+  "source": "Playwright JSON reporter, selected fields from all nine web tests",
+  "platform": "Expo Web on Windows, Microsoft Edge 159.0.4402.55",
+  "node": "v22.19.0",
+  "playwright": "1.66.0",
+  "scope": "Synthetic UI scenarios. No human participants. Supabase, authentication and tutor responses mocked.",
+  "baseCommit": "f9cf6c72072bfdb957747784ae2c590ffbce3be0",
+  "workingTree": "Added qa/tests/acceptance.spec.js to the base commit",
+  "sha256Utf8Lf": {
+    "mobile/App.tsx": "bf0be6aea4836a0201b0512d52fd9e8eb02b5dfad9b851fe04f60ba3b1126865",
+    "mobile/src/app/index.tsx": "047c6fef3a5333b6925b4c91fc0c18bfd93d71ff9a747f5ed940ae415be88524",
+    "mobile/LessonPractice.tsx": "83b4895d57d24d4acb032778eb429f29bb6419475099aba1088b1f33c96bc957",
+    "mobile/Tutor.tsx": "4b1878e8b16d54c4d47df8638ac4a285c64ae38d59101c036924e50574ed4e9f",
+    "mobile/FeedbackBottomSheet.tsx": "120a65d6df41c1dca0b455c1639173378fdf8e799735e6c792d32f1de0a10ad9",
+    "qa/playwright.config.js": "446f075b36ad4f96b48852fc51e61224af78f22b65259757607b6c58a076deb1",
+    "qa/tests/us-03.spec.js": "86221076c19008f7438acbc6834af04524adb58ca92dff91f998432fcdc54252",
+    "qa/tests/acceptance.spec.js": "785735def74d1959bcb1b9cc76146a29441e5e7eaa3c6b3a8a9cc46a05876202"
+  },
+  "stats": {
+    "startTime": "2026-12-15T06:06:03.344Z",
+    "duration": 28287.976,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "durationUnit": "ms"
+  },
+  "cases": [
+    {
+      "file": "acceptance.spec.js",
+      "title": "SIM-01 · Chặn email sai, đăng nhập và lưu lộ trình",
+      "ok": true,
+      "runs": [
+        {
+          "status": "passed",
+          "startTime": "2026-12-15T06:06:06.271Z",
+          "durationMs": 3500,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "file": "acceptance.spec.js",
+      "title": "SIM-02 · Đọc lời giải, làm câu tương tự, xem lỗi và luyện lại",
+      "ok": true,
+      "runs": [
+        {
+          "status": "passed",
+          "startTime": "2026-12-15T06:06:10.114Z",
+          "durationMs": 2390,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "file": "acceptance.spec.js",
+      "title": "SIM-03 · Tải lại khi đang học và sau khi hoàn thành",
+      "ok": true,
+      "runs": [
+        {
+          "status": "passed",
+          "startTime": "2026-12-15T06:06:12.509Z",
+          "durationMs": 2809,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "file": "acceptance.spec.js",
+      "title": "SIM-04 · Thử lại sau lỗi đồng bộ và hoàn thành bài năm câu",
+      "ok": true,
+      "runs": [
+        {
+          "status": "passed",
+          "startTime": "2026-12-15T06:06:15.323Z",
+          "durationMs": 2851,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "file": "us-03.spec.js",
+      "title": "TC-01 · AC-01 · chỉ hiện nút giải thích khi trả lời sai",
+      "ok": true,
+      "runs": [
+        {
+          "status": "passed",
+          "startTime": "2026-12-15T06:06:18.194Z",
+          "durationMs": 2294,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "file": "us-03.spec.js",
+      "title": "TC-02 · AC-01/02 · sai đáp án, bấm giải thích và dùng lời giải đã lưu",
+      "ok": true,
+      "runs": [
+        {
+          "status": "passed",
+          "startTime": "2026-12-15T06:06:20.495Z",
+          "durationMs": 2323,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "file": "us-03.spec.js",
+      "title": "TC-03 · AC-02 · thiếu lời giải, hỏi trợ giảng đúng câu và hiển thị kết quả",
+      "ok": true,
+      "runs": [
+        {
+          "status": "passed",
+          "startTime": "2026-12-15T06:06:22.823Z",
+          "durationMs": 2329,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "file": "us-03.spec.js",
+      "title": "TC-04 · AC-03 · thử lại khi lời giải rỗng và đi tiếp khi mất kết nối",
+      "ok": true,
+      "runs": [
+        {
+          "status": "passed",
+          "startTime": "2026-12-15T06:06:25.156Z",
+          "durationMs": 2483,
+          "retry": 0
+        }
+      ]
+    },
+    {
+      "file": "us-03.spec.js",
+      "title": "TC-06 · AC-01/02 · mở lại bảng khi đang chờ và khi đã có lời giải",
+      "ok": true,
+      "runs": [
+        {
+          "status": "passed",
+          "startTime": "2026-12-15T06:06:27.644Z",
+          "durationMs": 3234,
+          "retry": 0
+        }
+      ]
+    }
+  ]
+}

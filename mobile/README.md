@@ -97,7 +97,7 @@ Database lingocraft-dev đã áp dụng lesson-practice.sql và có 4 bài mẫu
 
 ## Bản demo Vibe Code
 
-Sau khi dựng schema và áp dụng các migration nền, chạy `expanded-curriculum.sql`, `guided-practice.sql`, `a1-chapter-reviews.sql` rồi `lesson-titles.sql`. Hàm chấm điểm dùng `verified-rewards.sql`, còn bảng tiến độ dùng `resume-and-review.sql`.
+Với cơ sở dữ liệu mới, áp dụng các migration nền và `resume-and-review.sql`. Sau `starter-tutor-hints.sql`, cần chạy `verified-rewards.sql` để tạo cột `pro_expires_at` trước `guided-practice.sql`. Nạp `expanded-curriculum.sql`, sau đó chạy `guided-practice.sql`, `a1-chapter-reviews.sql` và `lesson-titles.sql`. Giữ phiên bản `check_lesson_answer` trong `guided-practice.sql` để chấm được cả bài xếp từ và điền khuyết. Với dự án đã có dữ liệu, kiểm tra những migration đã áp dụng trước khi chạy thêm. Không chạy lại script khởi tạo.
 
 Chạy tiếp `04-architecture/track-expansion-1.sql` trong SQL Editor của dự án để thêm 12 chặng, 36 bài và 216 câu vào cuối ba lộ trình. Có thể chạy lại tệp này. Với đủ dữ liệu nền, Giao tiếp hằng ngày có 24 bài, Giao tiếp công sở và Ôn TOEIC/B1 mỗi lộ trình có 17 bài. Khi Supabase đã có các bài mới, app dùng cách lưu tiến độ và tính XP như các bài trước. Trong lúc chờ nhập dữ liệu, bản Expo cho luyện qua dịch vụ tutor và lưu riêng kết quả theo tài khoản trên thiết bị. Các lượt luyện trên thiết bị không được nhập vào bảng XP.
 
