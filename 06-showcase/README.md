@@ -6,7 +6,10 @@ Nhóm SBTC, VKU. Đợt rà soát ngày 15/12/2026 dựa trên 36 mục của h�
 
 1. [Slide PowerPoint có ghi chú](LingoCraft-AI.pptx) và [kịch bản chia vai](demo.md).
 2. [Video trình diễn khi không có mạng](demo-web-mo-phong.mp4). Luồng web thật, dữ liệu cùng dịch vụ AI mô phỏng.
-3. [Bảng theo dõi 36 yêu cầu](LingoCraft-Checklist-36-v2.xlsx). Dùng trang Checklist để cập nhật người phụ trách. Điền phiếu UAT vào bản sao riêng, chỉ đưa kết quả tổng hợp đã ẩn danh vào báo cáo.
+3. [Bảng theo dõi 36 yêu cầu](LingoCraft-Checklist-36-v3.xlsx). Dùng trang Checklist để cập nhật người phụ trách. Điền phiếu UAT vào bản sao riêng, chỉ đưa kết quả tổng hợp đã ẩn danh vào báo cáo.
+4. [Năm buổi báo cáo](meeting-notes.md) và [bài học của nhóm](retrospective.md). Ba buổi có ghi âm. Hai buổi cuối đã xác nhận đủ 10 người, còn ngày và nội dung là dự thảo.
+
+**35 mục có minh chứng, 1 mục cần bổ sung.** Mục 27 chờ quan sát người học. Mục 36 đã có tổng kết dựa trên góp ý và việc sửa lỗi. Trạng thái phản ánh mức độ có tài liệu, chưa thể hiện quyết định nghiệm thu hay điểm chấm của thầy.
 
 **Đợt kiểm tra bổ sung ngày 15/12.** [Bản tổng hợp tích hợp](../05-verify-release/integration-evidence.md) đối chiếu 22 bài trên cơ sở dữ liệu thật với 9 ca giao diện dùng phản hồi mô phỏng. Sổ Excel có riêng trang Mô phỏng để thử công thức và trang UAT để ghi quan sát thật. Không gộp hai nguồn khi báo cáo.
 
@@ -40,20 +43,20 @@ Nhóm SBTC, VKU. Đợt rà soát ngày 15/12/2026 dựa trên 36 mục của h�
 | 24 | Updated technical documentation | [Cấu hình ứng dụng](../mobile/README.md) và [luồng dữ liệu](../04-architecture/current-architecture.md) |
 | 25 | Test Execution Report | [Báo cáo 38 ca](../05-verify-release/test-execution.md), [5 ca US-03](../qa/reports/US-03.md), [4 ca diễn tập](../qa/reports/acceptance.md) và [22 bài kiểm tra riêng trên Supabase](../05-verify-release/check-lessons.sql). |
 | 26 | Defect Log | [Ba lỗi web và kiểm tra khởi động](../qa/reports/defect-log.md) |
-| 27 | UAT Results | [Kết quả 4 ca tự động với dữ liệu mô phỏng](../qa/reports/acceptance.md) và [phiếu UAT](../05-verify-release/uat.md). Chưa có kết quả người học thật. |
+| 27 | UAT Results | [Đối chiếu U1–U6 và lịch học thử dự kiến](../05-verify-release/uat.md). Chưa có phiếu người học. [Bốn ca tự động](../qa/reports/acceptance.md) được tính riêng. |
 | 28 | Deployed MVP | [Các phiên bản](../05-verify-release/release-notes.md) và [biên bản Android](../05-verify-release/android.md). Bản thử cục bộ 15/12 đã mở được trên máy ảo. Bản sửa chưa phát hành lại qua EAS. |
 | 29 | Release Notes | [Ghi chú phát hành](../05-verify-release/release-notes.md) |
 | 30 | Product Usage Guide | [Hướng dẫn sử dụng](../05-verify-release/user-guide.md) |
 | 31 | Final Working Product | [Ứng dụng trên máy thử và phạm vi đã xác minh](../05-verify-release/integration-evidence.md), [luồng diễn tập](../qa/reports/acceptance.md) và [video](demo-web-mo-phong.mp4). |
-| 32 | Complete SDLC Artifact Repository | [Kho hồ sơ](../README.md) và [sổ rà soát](LingoCraft-Checklist-36-v2.xlsx). Những phần cần xác nhận nêu bên dưới. |
+| 32 | Complete SDLC Artifact Repository | [Kho hồ sơ](../README.md) và [sổ rà soát](LingoCraft-Checklist-36-v3.xlsx). Những phần cần xác nhận nêu bên dưới. |
 | 33 | AI Skills Kit | [Bộ skill cho PO, BA, Dev và QA](../00-ai-harness/skills-kit.md) |
 | 34 | Product Value Assessment | [Phân tích 7 lượt bài](product-value.md) và [truy vấn tổng hợp](learning-metrics.sql) |
 | 35 | Final Presentation | [14 slide](LingoCraft-AI.pptx) và [lời dẫn](demo.md) |
-| 36 | Team Retrospective | [Tổng kết theo từng giai đoạn, hành động và kiểm tra lại](retrospective.md). Ý kiến và quyết định chung còn chờ thành viên xác nhận. |
+| 36 | Team Retrospective | [Năm buổi của SBTC](meeting-notes.md) và [bài học, kết quả sửa lỗi và kế hoạch 16–18/12](retrospective.md). Dự thảo phân công theo vai trò chờ nhóm xác nhận. |
 
 ## Việc cần xác nhận trước khi nộp
 
 - **PO và BA** đối chiếu số liệu khảo sát gốc. Chỉ lưu bản đã ẩn danh. Mục tiêu 70% và 4/5 là ngưỡng đánh giá trong kế hoạch.
 - **Dev và người review** xác nhận [bản trình diễn](../05-verify-release/android.md) khởi động được trên máy sẽ sử dụng và hoàn thành review PR bằng tài khoản của mình.
 - **QA và người học** chạy TC-05, sau đó thực hiện UAT. Ghi số đã quan sát kèm kết quả, kể cả khi có lỗi chặn.
-- **Cả nhóm** chốt biên bản họp, cập nhật số liệu trên slide 12–14 và thống nhất người trả lời cho từng vai trò.
+- **Cả nhóm** đối chiếu hai bản dự thảo cuối, xác nhận ngày và phân công, thống nhất người trả lời. Chỉ cập nhật số liệu trên slide 12–14 khi có kết quả.

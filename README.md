@@ -9,7 +9,8 @@ LingoCraft AI là ứng dụng học tiếng Anh cho người Việt của nhóm
 - [Slide báo cáo](06-showcase/LingoCraft-AI.pptx), [kịch bản thuyết trình](06-showcase/demo.md) và [video demo trên web với dịch vụ mô phỏng](06-showcase/demo-web-mo-phong.mp4).
 - [Hướng dẫn người học](05-verify-release/user-guide.md), [ghi chú bản ứng viên](05-verify-release/release-notes.md) và [kiểm tra Android](05-verify-release/android.md).
 - [Bộ skill PO, BA, Developer và QA](00-ai-harness/skills-kit.md), [kiến trúc bản hiện tại](04-architecture/current-architecture.md) và [truy vết 8 user story](03-requirements/mvp-traceability.md).
-- [Báo cáo kiểm thử](05-verify-release/test-execution.md), [đánh giá giá trị](06-showcase/product-value.md) và [sổ kiểm tra và phiếu UAT](06-showcase/LingoCraft-Checklist-36-v2.xlsx).
+- [Báo cáo kiểm thử](05-verify-release/test-execution.md), [đánh giá giá trị](06-showcase/product-value.md) và [sổ kiểm tra và phiếu UAT](06-showcase/LingoCraft-Checklist-36-v3.xlsx).
+- [Năm buổi báo cáo của SBTC](06-showcase/meeting-notes.md) và [tổng kết nhóm](06-showcase/retrospective.md).
 
 ## Các chức năng chính
 

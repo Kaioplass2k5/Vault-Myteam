@@ -1,16 +1,16 @@
 # Kịch bản bảo vệ LingoCraft AI
 
-Dàn ý cho nhóm SBTC, VKU. Gợi ý diễn tập khoảng 9 phút, điều chỉnh theo thời lượng thầy giao. Mỗi vai trò có thể do một hoặc nhiều thành viên đảm nhiệm.
+Dàn ý cho nhóm SBTC, VKU. Đề xuất dùng khung 15 phút trên bảng điểm danh cho 9 phút báo cáo, 4 phút hỏi đáp và 2 phút chốt việc tiếp theo. Xem [năm buổi báo cáo](meeting-notes.md) để đối chiếu câu hỏi của thầy.
 
 - [Mở slide có ghi chú từng trang](LingoCraft-AI.pptx)
 - [Mở video minh họa khoảng 20 giây](demo-web-mo-phong.mp4). Đây là bản ghi ứng dụng Expo Web chạy kịch bản US-03 với tài khoản thử, Supabase và lời giải AI mô phỏng.
-- [Mở danh sách bằng chứng](README.md) và [bảng 36 mục](LingoCraft-Checklist-36-v2.xlsx)
+- [Mở danh sách bằng chứng](README.md) và [bảng 36 mục](LingoCraft-Checklist-36-v3.xlsx)
 
 ## Trình tự
 
 | Thời lượng | Người nói | Slide | Ý chính |
 | --- | --- | --- | --- |
-| 1 phút | PO | 1–3 | “Khi chọn sai giữa go và goes, người học có thể vẫn chưa hiểu vì sao. Nhóm em muốn giúp bạn ấy sửa lỗi ngay trong bài.” Trình bày nhu cầu khảo sát của 36 sinh viên và phạm vi mẫu. |
+| 1 phút | PO | 1–3 | “Khi chọn sai giữa go và goes, người học có thể vẫn chưa hiểu vì sao. Nhóm em muốn giúp bạn ấy sửa lỗi ngay trong bài.” Nêu nguồn là bản tổng hợp của nhóm với mẫu ghi 36 sinh viên, chưa có phiếu gốc. |
 | 1 phút | BA | 4–5 | Nêu lý do ưu tiên học tiếp, giải thích lỗi và ôn lại. Mở một quyết định trong backlog và lịch sử thay đổi liên quan. |
 | 1 phút 30 giây | BA và Dev | 6–8 | Đưa ra cùng một yêu cầu cho Dev và QA. Mở bộ skill, cho xem tiêu chí US-03, cách chấm đáp án, tra lời giải và điều kiện gọi Gemini. |
 | 2 phút | Dev | 9 | Mở bài đã chuẩn bị, chọn sai, xem lời giải và tiếp tục. Mời người xem trả lời câu thứ hai. |
@@ -26,6 +26,14 @@ Dàn ý cho nhóm SBTC, VKU. Gợi ý diễn tập khoảng 9 phút, điều ch�
 4. Trước khi dùng slide 12–14, bổ sung kết quả UAT và quyết định họp nhóm nếu có. Nếu chưa có, báo rõ đây là kế hoạch đo và đề xuất cải tiến.
 
 ## Câu hỏi thường gặp
+
+**Sau mỗi lần thầy góp ý, nhóm đã thay đổi gì?**
+
+“Ngày 14/11, thầy hỏi đầu vào cho AI. Nhóm em đã lần lại các số liệu trong kho và ghi rõ phần chưa có phiếu gốc. Ngày 21/11, thầy yêu cầu cả nhóm giải thích được quyết định giao diện. Ví dụ, sinh viên có thể dừng sau một câu nên nhóm đã kiểm tra mở lại đúng câu đang dở. Ngày 05/12, thầy hỏi cách QA tham gia. Khi rà lại US-03, nhóm phát hiện bốn ca web đều đạt mà lời giải vẫn hiện sai vị trí. Nhóm đã sửa giao diện, thêm kiểm tra và chạy lại.”
+
+**Mười người dự họp đã nghiệm thu ứng dụng chưa?**
+
+“Cả hai buổi cuối đều có 10 thành viên dự họp. Hiện nhóm chưa có phiếu học thử. Nhóm đã chuẩn bị sáu nhiệm vụ, trong đó có việc mời người học tự giải thích quy tắc rồi thử một câu mới. Khi có kết quả, nhóm sẽ báo số người làm đúng trên số người thực sự thử câu đó.”
 
 **Nhóm vibe code như thế nào?**
 

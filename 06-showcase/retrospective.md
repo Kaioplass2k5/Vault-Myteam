@@ -4,13 +4,13 @@
 
 Ngày 12/12, cả bốn ca kiểm thử web đều đạt nhưng người học vẫn phải tìm lời giải ở sai vị trí. Sau đó, bản Android được báo đóng gói thành công lại dừng ngay khi mở. **Bài học chung là kiểm tra điều người học thực sự thấy và làm được ở từng bước.**
 
-Bản tổng kết này dựa trên lịch sử Git, kết quả kiểm thử và ba lần chạy CI đầu tiên của [PR số 1](https://github.com/Kaioplass2k5/Vault-Myteam/pull/1), đến mã `f9cf6c7`. Phần cuối dành cho ý kiến và cam kết của thành viên trong buổi họp thực tế.
+Nhóm có [ba buổi trao đổi với thầy và hai buổi được xác nhận đủ thành viên](meeting-notes.md). Phần tổng kết dùng nội dung đã ghi âm, lịch sử Git, kết quả kiểm thử và ba lượt CI đầu của [PR số 1](https://github.com/Kaioplass2k5/Vault-Myteam/pull/1). Hai phần dự thảo cuối dùng ngày theo mốc công việc. Vai trò và hạn xử lý dưới đây là đề xuất.
 
 ## Điều đã thay đổi trong sáu tuần
 
 | Giai đoạn | Việc đã làm và căn cứ | Điều cần rút kinh nghiệm |
 | --- | --- | --- |
-| 1 · Tìm vấn đề | [Hồ sơ nhu cầu ban đầu](https://github.com/Kaioplass2k5/Vault-Myteam/commit/64e9bdc4d210d90c2c74774ddb61a913899527d1) và [đối chiếu khảo sát](../01-discovery/07-validation-evidence.md) cho thấy 25/36 sinh viên dễ bỏ dở. | Giữ cả câu hỏi, số người trả lời từng câu và dữ liệu tổng hợp ẩn danh khi chốt khảo sát. |
+| 1 · Tìm vấn đề | [Hồ sơ nhu cầu ban đầu](https://github.com/Kaioplass2k5/Vault-Myteam/commit/64e9bdc4d210d90c2c74774ddb61a913899527d1) và [đối chiếu khảo sát](../01-discovery/07-validation-evidence.md) ghi nhận con số 25/36 trong tài liệu về động lực học. Nhóm chưa có phiếu gốc để kiểm chứng. | Giữ cả câu hỏi, số người trả lời từng câu và dữ liệu tổng hợp ẩn danh khi chốt khảo sát. |
 | 2 · Xác định phạm vi | [Thiết kế và user story](https://github.com/Kaioplass2k5/Vault-Myteam/commit/ca06b36a2a5a9f0e792bcd1fff17bb9b734db90b) mô tả cách phản hồi sau đáp án sai. | Với tiêu chí giao diện, BA, Dev và QA cần thống nhất cả vị trí lẫn thao tác tiếp theo để kiểm tra. |
 | 3 · Xây luồng đầu tiên | [Bản học với Supabase](https://github.com/Kaioplass2k5/Vault-Myteam/commit/73a741fbab674ffa9fcecdedf8e9e673485fff7d) đã có [bước học tiếp và ôn lỗi](https://github.com/Kaioplass2k5/Vault-Myteam/commit/e6ab7a4168f8e1fb8f6b4578d98f876b389661a7). | Giữ một bài ngắn làm mẫu kiểm tra từ lúc bắt đầu đến khi xem lại tiến độ. |
 | 4 · Mở rộng sản phẩm | [Kho học liệu ngày 04/12](https://github.com/Kaioplass2k5/Vault-Myteam/commit/c12fb37a28b17958c6944770645a0598ed2c1c0e) thêm lộ trình, đề thi và từ đơn. Cùng ngày có [một lần hoàn tác tài liệu](https://github.com/Kaioplass2k5/Vault-Myteam/commit/945d6ef024cb677353d07605cf650ba035a258f2) liên quan 26 tệp. | Tách bản thiết kế ban đầu và tài liệu mô tả sản phẩm hiện hành. Nêu rõ phần học nào được đồng bộ và phần nào lưu trên máy. |
@@ -39,19 +39,16 @@ Bản tổng kết này dựa trên lịch sử Git, kết quả kiểm thử v�
 
 | Hành động đề xuất | Phụ trách đề xuất | Lần xem lại | Cách ghi kết quả và xử lý |
 | --- | --- | --- | --- |
-| 1. Diễn tập trên máy khác máy phát triển | Dev và QA | Trước buổi bảo vệ | Ghi phiên bản, thiết bị, số lần mở thành công trên hai lần thử và kết quả đăng nhập, làm bài, xem lại tiến độ. Nếu vướng, ghi bước lỗi, dùng [video có dữ liệu mô phỏng](demo-web-mo-phong.mp4) dự phòng và nêu rõ giới hạn. |
-| 2. Quan sát khả năng tự sửa lỗi | PO và QA | Ngay sau buổi thử với người học | Theo [U2–U4](../05-verify-release/uat.md), ghi tỷ lệ tự hoàn thành và số câu mới đúng trên số người đã xem lời giải rồi tự trả lời. Nếu chưa có người đủ điều kiện, ghi thiếu dữ liệu. Nếu sai lặp lại, rà soát lời giải và ví dụ. |
-| 3. Tách PR theo hành vi | Dev và người duyệt | Khi xem PR tiếp theo | So sánh số tệp đổi, số hành vi cần kiểm tra và thời gian đến nhận xét đầu tiên. Ghi quyết định giữ hoặc đổi cách chia sau khi có phản hồi từ người duyệt. |
+| 1. Diễn tập trên máy khác máy phát triển | Dev và QA | 16/12/2026 | Ghi phiên bản, thiết bị, số lần mở thành công trên hai lần thử và kết quả đăng nhập, làm bài, xem lại tiến độ. Nếu vướng, ghi bước lỗi, dùng [video có dữ liệu mô phỏng](demo-web-mo-phong.mp4) dự phòng và nêu rõ giới hạn. |
+| 2. Quan sát khả năng tự sửa lỗi | PO và QA | 17/12 thử, 18/12/2026 xem lại | Theo [U2–U4](../05-verify-release/uat.md), ghi tỷ lệ tự hoàn thành và số câu mới đúng trên số người đã xem lời giải rồi tự trả lời. Nếu chưa có người đủ điều kiện, ghi thiếu dữ liệu. Nếu sai lặp lại, rà soát lời giải và ví dụ. |
+| 3. Tách PR theo hành vi | Dev và người duyệt | 18/12/2026 lập cách chia, áp dụng ở PR tiếp theo | So sánh số tệp đổi, số hành vi cần kiểm tra và thời gian đến nhận xét đầu tiên. Ghi quyết định giữ hoặc đổi cách chia sau khi có phản hồi từ người duyệt. |
 
-## Phần nhóm xác nhận trong buổi họp
+## Góp ý trong các buổi báo cáo đã dẫn tới điều gì?
 
-Các đề xuất trên chưa có xác nhận phân công của thành viên. Gợi ý dành 15 phút để mỗi người nêu một ví dụ cụ thể, sau đó chọn tối đa hai việc có thể đo lại. Ghi cả ý kiến chưa thống nhất nếu ảnh hưởng tới phạm vi sản phẩm.
-
-| Ngày họp | Người tham dự | Người ghi | Liên kết tới bảng công việc |
+| Buổi và người nêu vấn đề | Điều cần cải thiện | Thay đổi đã có thể kiểm tra | Việc còn mở |
 | --- | --- | --- | --- |
-| | | | |
+| 14/11 · Đại diện nhóm và thầy, 00:44–02:18 | Nhóm dùng AI để tổng hợp, trao đổi khoảng ba ngày một lần và chạy sprint một tuần. Cần kiểm tra đầu vào và kết thúc buổi họp bằng việc cụ thể. | [Đối chiếu bốn tỷ lệ](../01-discovery/07-validation-evidence.md) đã chỉ ra chỗ thiếu mẫu số. Bảng hành động ở trên ghi người phụ trách theo vai trò và cách kiểm tra. | PO tìm lại câu hỏi và dữ liệu ẩn danh trước khi khẳng định kết quả khảo sát. |
+| 21/11 · Thầy và nhóm thiết kế, 02:10–06:02 | Cả nhóm cần giải thích được vì sao giao diện phù hợp với người dùng. | [Ca SIM-03](../qa/reports/acceptance.md) kiểm tra một tình huống cụ thể. Sinh viên đóng bài sau câu đầu và mở lại đúng câu thứ hai. | Hỏi người học có tự tìm được bài đang dở qua nhiệm vụ U5. |
+| 05/12 · Thầy, 05:55–10:09 | Làm rõ khi nào AI Tutor được gọi. Cho QA chuẩn bị ca và dữ liệu từ tiêu chí trong lúc Dev triển khai. | [Sơ đồ AI Tutor](../04-architecture/current-architecture.md) mô tả từng nhánh. [Bộ skill QA](../.agents/skills/lingocraft-qa/SKILL.md) và kết quả US-03 cho thấy vì sao cần kiểm tra cả vị trí lời giải. | QA và Dev thử nhánh Gemini trên điện thoại thật. Chưa có nhật ký đủ để kết luận Dev và QA đã làm song song từ đầu. |
 
-| Ý kiến thực tế và ví dụ | Quyết định của nhóm | Người nhận | Hạn hoàn thành | Kết quả khi xem lại |
-| --- | --- | --- | --- | --- |
-| | | | | |
-| | | | | |
+**Điểm danh và phạm vi xác nhận.** Nhóm bắt đầu ngày 14/11/2026. Số lượt đã xác nhận lần lượt là 10, 8, 8, 10 và 10. Bốn ô còn trống chưa xác định tình trạng. Đại diện nhóm xác nhận hai buổi cuối đều đủ 10 người và chưa có số liệu học thử. [Hai dự thảo cuối](meeting-notes.md) gợi ý cách đối chiếu lỗi trước và sau sửa, phân vai trình diễn và kiểm tra lại. Chưa ghi nhận biểu quyết, cam kết cá nhân hay kết luận nghiệm thu.
