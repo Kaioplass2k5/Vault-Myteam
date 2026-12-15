@@ -14,7 +14,7 @@ Trong báo cáo khảo sát của nhóm, **25/36 sinh viên** cho biết họ d�
 
 Các mốc trên là ngày ghi tài liệu vào Git. Cả ba dòng cùng dẫn về **một khảo sát**. Chưa có phiếu phản hồi ẩn danh, nguyên văn câu hỏi, ngày thu thập, cách chọn mẫu hay số phiếu bỏ trống để kiểm tra độc lập từng phản hồi.
 
-Trong [buổi 14/11, đoạn 00:44–01:15](../06-showcase/meeting-notes.md), đại diện nhóm cho biết AI hỗ trợ tạo một phần nội dung khi chưa có đủ thông tin đối chiếu bên ngoài. Đoạn này không xác định những con số nào liên quan. Vì vậy, khi báo cáo, hãy ghi “theo bản tổng hợp của nhóm” và nêu rõ mức độ đã kiểm tra. Việc số liệu khớp qua các bản Git chỉ xác nhận tính nhất quán của tài liệu.
+Trong [buổi báo cáo ngày 14/11/2026](../06-showcase/meeting-notes.md), đại diện nhóm cho biết AI hỗ trợ tạo một phần nội dung khi chưa có đủ thông tin đối chiếu bên ngoài. Nhóm chưa xác định rõ những con số nào thuộc phần đó. Vì vậy, khi báo cáo, hãy ghi “theo bản tổng hợp của nhóm” và nêu rõ mức độ đã kiểm tra. Việc số liệu khớp qua các bản Git chỉ xác nhận tính nhất quán của tài liệu.
 
 ## Tính lại bốn tỷ lệ
 
