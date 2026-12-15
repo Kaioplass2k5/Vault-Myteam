@@ -1,10 +1,11 @@
 import {StoreOffers} from './StoreOffers';
 import {Arrival,DeckButton,Meter} from './StudioUI';
 import {Explain} from './Tutor';
+import {FeedbackBottomSheet} from './FeedbackBottomSheet';
 import {CafeReference} from './LibraryPractice';
 import {ComposeAnswer,ListeningCue,QuickReview,type Exercise} from './GuidedPractice';
 import React, {useEffect, useState} from 'react';
-import {Image, Pressable, Text, useWindowDimensions, View} from 'react-native';
+import {Image, Keyboard, Pressable, Text, useWindowDimensions, View} from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import {db} from './supabase';
 import type {AppTheme} from './theme';
@@ -136,6 +137,7 @@ export function LessonPractice({track, theme, onRefresh,uid,hearts,quiet,onQuiet
     finally {setBusy(false);}
   }
   async function check() {
+    Keyboard.dismiss();
     if(replay){
       const item=questions[index],previous=replay.get(item.id)!;
       const freeText=item.exercise.kind==='blank'||item.exercise.kind==='tiles';
@@ -164,12 +166,15 @@ export function LessonPractice({track, theme, onRefresh,uid,hearts,quiet,onQuiet
     return <DeckButton key={title} title={title} theme={theme} onPress={fn} variant={variant} icon={icon} disabled={busy||disabled}/>;
   }
   function leave(){setLesson(null);setReplay(null);setError('');reload(v=>v+1);}
+  function advance(){setIndex(i=>i+1);setChoice('');setFeedback(null);}
   const started=lessons.filter(l=>l.answered>0&&l.answered<l.total)
     .sort((a,b)=>(b.last_answer_at??'').localeCompare(a.last_answer_at??''));
   const resume=started[0];
   const next=resume??lessons.find(l=>l.score_percent===null);
   const completed=lessons.filter(l=>l.score_percent!==null).length;
   const question=questions[index];
+  const reference=question&&lesson&&/gọi đồ uống|gọi món|quán cà phê/i.test(lesson.title)
+    ? <CafeReference key={'ref-'+question.id} prompt={question.prompt_text} theme={theme}/> : null;
   const extra=expansion[track as keyof typeof expansion]??[];
   const base=maps[track]??maps['a1-daily'];
   const firstExtra=lessons.findIndex(l=>l.id===extra[0]?.lessons[0].id);
@@ -198,11 +203,13 @@ export function LessonPractice({track, theme, onRefresh,uid,hearts,quiet,onQuiet
         question.options_json.map(option=><DeckButton key={option} theme={theme} title={option} align="left" variant="choice" selected={option===(feedback?.choice??choice)}
           disabled={busy||!!feedback} onPress={()=>setChoice(option)}/>)}
       </Arrival>
-      {feedback ? <>
+      {feedback && !feedback.correct && !replay ?
+        <FeedbackBottomSheet key={'feedback-'+question.id} theme={theme} qid={question.id} answer={feedback.answer}
+          busy={busy} last={index+1===questions.length} onContinue={advance}>{reference}</FeedbackBottomSheet>
+      : feedback ? <>
         <AnswerFeedback theme={theme} correct={feedback.correct} text={feedback.correct?(replay?'Chính xác!':'Chính xác! +10 XP'):'Đáp án đúng: '+feedback.answer}/>
-        {!feedback.correct&&!replay&&<Explain key={question.id} qid={question.id} theme={theme}/>}
-        {/gọi đồ uống|gọi món|quán cà phê/i.test(lesson.title)&&<CafeReference key={'ref-'+question.id} prompt={question.prompt_text} theme={theme}/>}
-        {action(index+1===questions.length?'Xem kết quả':'Câu tiếp theo',()=>{setIndex(i=>i+1);setChoice('');setFeedback(null);},'primary',false,'arrow-forward')}
+        {reference}
+        {action(index+1===questions.length?'Xem kết quả':'Câu tiếp theo',advance,'primary',false,'arrow-forward')}
       </> : action('Kiểm tra đáp án',check,'primary',!choice.trim(),'checkmark')}
       {action('Về lộ trình',leave,'quiet',false,'arrow-back')}
     </> : replay ? <>

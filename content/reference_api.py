@@ -1,6 +1,7 @@
 """Read-only English reference service for the Expo library."""
-from contextlib import closing
+from contextlib import closing, contextmanager
 import json
+import os
 from pathlib import Path
 import sqlite3
 from typing import Literal
@@ -9,7 +10,8 @@ from urllib.parse import quote
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 
-INDEX = Path(__file__).resolve().parent / "corpus-cache" / "reference.sqlite"
+DEFAULT_INDEX = Path(__file__).resolve().parent / "corpus-cache" / "reference.sqlite"
+INDEX = Path(os.environ.get("REFERENCE_INDEX", DEFAULT_INDEX)).resolve()
 PAGE = 12
 app = FastAPI()
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["GET"])
@@ -20,15 +22,32 @@ LICENSES = {
 }
 
 
+@contextmanager
+def open_index():
+    try:
+        with closing(sqlite3.connect(INDEX.as_uri() + "?mode=ro", uri=True)) as db:
+            yield db
+    except sqlite3.DatabaseError as error:
+        raise HTTPException(503, "Reference index unavailable") from error
+
+
+@app.get("/health")
+def health():
+    with open_index() as db:
+        word = db.execute("SELECT pos, gloss, ipa, alternate FROM senses WHERE word='the' LIMIT 1").fetchone()
+        sentence = db.execute("SELECT text, author, cc0 FROM sentences WHERE sentences MATCH 'the' LIMIT 1").fetchone()
+    if word is None or sentence is None:
+        raise HTTPException(503, "Reference corpus incomplete")
+    return {"status": "ok"}
+
+
 @app.get("/reference")
 def lookup(kind: Literal["word", "sentence"], q: str = Query(min_length=1, max_length=80),
            after: int = Query(default=0, ge=0, le=2**63-1)):
     term = q.strip()
     if not term or not any(c.isalnum() for c in term):
         raise HTTPException(422, "Enter a word or phrase")
-    if not INDEX.is_file():
-        raise HTTPException(503, "Build the reference index first")
-    with closing(sqlite3.connect(INDEX.as_uri() + "?mode=ro", uri=True)) as db:
+    with open_index() as db:
         if kind == "word":
             rows = db.execute("""SELECT rowid, word, pos, gloss, ipa, alternate FROM senses
                 WHERE word=? AND rowid>? ORDER BY rowid LIMIT ?""", (term, after, PAGE+1)).fetchall()

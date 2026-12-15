@@ -1,0 +1,25 @@
+# EAS archives the Git root. The two Python services are deployed separately.
+/*
+!/mobile
+
+node_modules
+.expo
+.claude
+dist
+web-build
+/mobile/android
+/mobile/ios
+.kotlin
+.env
+.env.*
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+credentials.json
+*.orig.*
+*.log
+*.tsbuildinfo

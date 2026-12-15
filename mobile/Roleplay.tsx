@@ -118,6 +118,7 @@ function DialogueSession({theme,track,request,exit}:Props) {
     {!finished&&<>
       <TextInput accessibilityLabel="Câu trả lời tiếng Anh" placeholder="Trả lời bằng tiếng Anh" placeholderTextColor={c.textSecondary} value={draft}
         editable={!busy&&!recording} onChangeText={write} maxLength={240} style={{padding:14,color:c.textPrimary,borderWidth:1,borderColor:c.border,borderRadius:14}}/>
+    {!process.env.EXPO_PUBLIC_TUTOR_URL && <Text style={{color:c.textSecondary}}>Khi bạn dừng thu, Gemini sẽ nhận bản ghi để chuyển lời nói thành văn bản.</Text>}
       {button(recording?'Dừng thu':busy?'Đang xử lý…':'Thu câu trả lời',toggle)}
       {!!clip&&button('Nghe lại bản thu',()=>{void player.seekTo(0).then(()=>player.play());},false,recording)}
       {button('Gửi câu trả lời',send,true,!draft.trim()||recording)}

@@ -1,4 +1,5 @@
 import json
+import os
 import re
 from contextlib import closing
 from pathlib import Path
@@ -7,7 +8,7 @@ import sqlite3
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
-INDEX = Path(__file__).resolve().parent.parent / "content/corpus-cache/reference.sqlite"
+INDEX = Path(os.getenv("REFERENCE_INDEX") or Path(__file__).resolve().parents[1] / "content/corpus-cache/reference.sqlite").resolve()
 TOKENS = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿ]+(?:['’‑-][A-Za-zÀ-ÖØ-öø-ÿ]+)*")
 PARTS = ["noun", "verb", "adjective", "adverb", "article", "pronoun", "preposition",
          "conjunction", "determiner", "interjection", "numeral", "particle", "other"]

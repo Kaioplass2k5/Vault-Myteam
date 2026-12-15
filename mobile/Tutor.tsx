@@ -13,15 +13,33 @@ export {tutorRequest};
 export function Action({title,run,theme,disabled=false}:{title:string;run:()=>void;theme:AppTheme;disabled?:boolean}) {
   return <DeckButton theme={theme} title={title} onPress={run} disabled={disabled}/>;
 }
-export function Explain({qid,theme}:{qid:string;theme:AppTheme}) {
+export function useExplanation(qid:string) {
   const [text,setText]=useState(''),[busy,setBusy]=useState(false);
-  async function explain(){setBusy(true);try{
-    const cached=await db!.rpc('explain_my_answer',{qid});
-    if (typeof cached.data==='string'){setText(cached.data);return;}
-    const r=await tutorRequest('/explain',JSON.stringify({question_id:qid}),'application/json');setText(r.text);}
-    catch{setText('Chưa tải được giải thích. Hãy thử lại hoặc bấm Tiếp tục.');}finally{setBusy(false);}}
+  async function explain(){
+    if(busy)return;
+    setBusy(true);
+    try {
+      const cached=await db!.rpc('explain_my_answer',{qid});
+      const saved=typeof cached.data==='string' ? cached.data.trim() : '';
+      if(saved){setText(saved);return;}
+      const response=await tutorRequest('/explain',JSON.stringify({question_id:qid}),'application/json');
+      const message=typeof response?.text==='string' ? response.text.trim() : '';
+      setText(message || 'Không đọc được lời giải. Hãy thử lại hoặc bấm Tiếp tục.');
+    } catch {
+      setText('Chưa tải được giải thích. Hãy thử lại hoặc bấm Tiếp tục.');
+    } finally {
+      setBusy(false);
+    }
+  }
+  return {text,busy,explain};
+}
+export function ExplanationPanel({theme,text,busy,explain}:{theme:AppTheme}&ReturnType<typeof useExplanation>) {
   return <View style={{gap:8}}><Action theme={theme} title={busy?'Đang giải thích…':'Giải thích lỗi sai bằng AI'} run={explain} disabled={busy}/>
     {!!text&&<Text numberOfLines={4} accessibilityLiveRegion="polite" style={{...theme.typography.aiBody,color:theme.colors.textPrimary}}>{text}</Text>}</View>;
+}
+export function Explain({qid,theme}:{qid:string;theme:AppTheme}) {
+  const explanation=useExplanation(qid);
+  return <ExplanationPanel theme={theme} {...explanation}/>;
 }
 const phrases:Record<string,[string,string]>={'a1-daily':['daily','Good morning. Nice to meet you.'],office:['office','Thanks for your help.'],'toeic-b1':['exam','Please confirm your attendance.']};
 type Score={xp?:number;method?:string;score:number;words:{word:string;ok:boolean}[];transcript:string};
@@ -81,6 +99,7 @@ export function Speaking({theme,track,onRefresh,quiet,onQuiet}:{quiet:boolean;on
     <View style={{flexDirection:'row',alignItems:'center',gap:12}}><Wave size={28} color={recording?c.error:sky.ink}/><Text style={{...theme.typography.caption,color:recording?c.error:sky.ink}}>{recording?'Đang thu âm':'Câu nói mẫu'}</Text></View>
     <Text style={{...theme.typography.questionTitle,color:theme.colors.textPrimary}}>{phrase}</Text>
     <DeckButton theme={theme} variant="secondary" icon="volume-high-outline" title="Nghe mẫu" disabled={recording||busy} onPress={()=>Speech.speak(phrase,{language:'en-US',rate:0.85})}/>
+    {!process.env.EXPO_PUBLIC_TUTOR_URL && <Text style={{color:c.textSecondary}}>Khi bạn dừng thu, Gemini sẽ nhận bản ghi để chuyển lời nói thành văn bản.</Text>}
     <DeckButton theme={theme} variant={recording?'danger':'primary'} icon={recording?'stop-circle-outline':'mic-outline'} disabled={busy} title={busy?'Đang xử lý…':recording?'Dừng và kiểm tra':'Thu âm câu trên'} onPress={toggle}/>
     {score&&<><Text style={{color:theme.colors.textPrimary}}>{score.method==='pronunciation'?'Điểm phát âm':'Khớp lời đọc'}: {score.score}%{score.xp ? " · +"+score.xp+" XP" : ""}</Text>
       <Text>{score.words.map((w,i)=><Text key={i} style={{color:w.ok?theme.colors.success:theme.colors.error}}>{w.word}{w.ok?' ✓  ':' ×  '}</Text>)}</Text>

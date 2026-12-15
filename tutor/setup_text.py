@@ -1,26 +1,34 @@
+"""Install the pinned GGUF; Windows development also uses the bundled CPU runtime."""
+import os
+import urllib.request
+import tempfile
 from pathlib import Path
-import urllib.request, zipfile
-import hashlib
+
 from model_config import MODEL_PATH, MODEL_URL, MODEL_SHA256
-root=Path(__file__).parent/"models"
-root.mkdir(exist_ok=True)
-archive=root/"llama-win.zip"
-exe=root/"llama"
-if not list(exe.rglob("llama-server.exe")):
-    urllib.request.urlretrieve("https://github.com/ggml-org/llama.cpp/releases/download/b12823/llama-b12823-bin-win-cpu-x64.zip",archive)
-    with zipfile.ZipFile(archive) as z:
-        if any(not (exe/member).resolve().is_relative_to(exe.resolve()) for member in z.namelist()):
-            raise ValueError("Invalid archive")
-        z.extractall(exe)
-    archive.unlink()
-model=MODEL_PATH
-if not model.exists():
-    tmp=model.with_suffix(".part")
-    urllib.request.urlretrieve(MODEL_URL,tmp)
-    digest=hashlib.sha256()
-    with tmp.open("rb") as source:
-        for chunk in iter(lambda: source.read(1024*1024), b""):
-            digest.update(chunk)
-    if digest.hexdigest()!=MODEL_SHA256:
-        raise ValueError("Incomplete or unexpected model download")
-    tmp.replace(model)
+from setup_model import download, extract
+
+
+def install_text():
+    root = MODEL_PATH.parent
+    root.mkdir(exist_ok=True, parents=True)
+    if os.name == "nt" and not any((root / "llama").rglob("llama-server.exe")):
+        with tempfile.TemporaryDirectory() as tmp:
+            archive = Path(tmp) / "llama-win.zip"
+            urllib.request.urlretrieve(
+                "https://github.com/ggml-org/llama.cpp/releases/download/b12823/llama-b12823-bin-win-cpu-x64.zip", archive,
+            )
+            extract(archive, root / "llama")
+    if MODEL_PATH.is_file():
+        return
+    # Reuse the partial filename after a killed download. Only publish a verified file.
+    partial = MODEL_PATH.with_suffix(".part")
+    try:
+        print("Downloading Qwen text model (2.50 GB)...", flush=True)
+        download(MODEL_URL, partial, MODEL_SHA256)
+        partial.replace(MODEL_PATH)
+    finally:
+        partial.unlink(missing_ok=True)
+
+
+if __name__ == "__main__":
+    install_text()

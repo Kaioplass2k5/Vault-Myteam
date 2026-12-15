@@ -12,6 +12,8 @@ function phoneCallback(): string {
   // iOS hands the matching exp: callback to the active authentication session.
   // The callback identifies this flow; Metro's LAN address is only for loading JS.
   if(Platform.OS==='ios')return 'exp://lingocraft/auth/callback';
+  const branchUrl = Constants.expoConfig?.extra?.expoGoBranchUrl;
+  if (!__DEV__ && typeof branchUrl === 'string') return branchUrl + '/--/auth/callback';
   const host=Constants.expoConfig?.hostUri;
   if(!host)throw new Error('Hãy mở lại LingoCraft bằng mã QR Expo của dự án.');
   return 'exp://'+host+'/--/auth/callback';
@@ -19,13 +21,13 @@ function phoneCallback(): string {
 let lastCallback = '';
 let pending: Promise<void> = Promise.resolve();
 
-export function finishGoogle(url:string): Promise<void> {
-  const target = Platform.OS === 'web' ? window.location.origin + '/' : phoneCallback();
-  if (url.split(/[?#]/)[0] !== target) return Promise.resolve();
+export async function finishGoogle(url:string): Promise<void> {
   const parsed = new URL(url);
   const code = parsed.searchParams.get('code');
   const error = parsed.searchParams.get('error') || new URLSearchParams(parsed.hash.slice(1)).get('error');
   if (!code && !error) return Promise.resolve();
+  const target = Platform.OS === 'web' ? window.location.origin + '/' : phoneCallback();
+  if (url.split(/[?#]/)[0] !== target) return;
   if (url === lastCallback) return pending;
   lastCallback = url;
   pending = (async () => {

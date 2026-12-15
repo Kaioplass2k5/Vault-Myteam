@@ -1,5 +1,5 @@
 import {useCallback,useEffect,useRef,useState} from 'react';
-import Constants from 'expo-constants';
+import {publicReference, type Page} from './publicReference';
 import * as Speech from 'expo-speech';
 import {Linking,Pressable,Text,TextInput,View} from 'react-native';
 import {DeckButton} from './StudioUI';
@@ -7,10 +7,8 @@ import type {AppTheme} from './theme';
 import {ContextDictionary} from './ContextDictionary';
 
 type Kind = 'word'|'sentence'|'context';
-type Hit = {id:number; title:string; word?:string; pos?:string; ipa?:string[]; text:string; author:string; source:string; license:string; licenseUrl:string};
-type Page = {results:Hit[]; next:number|null};
 const wordClasses:Record<string,string>={
-  noun:'Danh từ',verb:'Động từ',adj:'Tính từ',adv:'Trạng từ',article:'Mạo từ',
+  adjective:'Tính từ',adverb:'Trạng từ',preposition:'Giới từ',conjunction:'Liên từ',determiner:'Từ hạn định',pronoun:'Đại từ',interjection:'Thán từ',noun:'Danh từ',verb:'Động từ',adj:'Tính từ',adv:'Trạng từ',article:'Mạo từ',
   pron:'Đại từ',prep:'Giới từ',conj:'Liên từ',det:'Từ hạn định',num:'Số từ',
   intj:'Thán từ',name:'Tên riêng',particle:'Tiểu từ',phrase:'Cụm từ',
   prep_phrase:'Cụm giới từ',proverb:'Tục ngữ',contraction:'Dạng rút gọn',
@@ -19,12 +17,7 @@ const wordClasses:Record<string,string>={
   symbol:'Ký hiệu',punct:'Dấu câu',
 };
 
-function referenceBase(){
-  if(process.env.EXPO_PUBLIC_REFERENCE_URL) return process.env.EXPO_PUBLIC_REFERENCE_URL.replace(/\/$/,'');
-  const host=Constants.expoConfig?.hostUri;
-  if(__DEV__ && host) return 'http://'+new URL('http://'+host).hostname+':'+(process.env.EXPO_PUBLIC_REFERENCE_PORT||'8094');
-  return undefined;
-}
+const base = process.env.EXPO_PUBLIC_REFERENCE_URL?.trim().replace(/\/+$/,'');
 
 export function ReferenceSearch({theme,quiet,uid}:{theme:AppTheme;quiet:boolean;uid:string}){
   const [kind,setKind]=useState<Kind>('word'),[query,setQuery]=useState('');
@@ -66,18 +59,22 @@ export function ReferenceSearch({theme,quiet,uid}:{theme:AppTheme;quiet:boolean;
     stop();
     pending.current?.abort();setPage(null);setBusy(false);setError('');
   }
-  async function search(after=0){
+  async function search(after:string|number=0){
     stop();
-    const base=referenceBase();
-    if(!base){setError('Ứng dụng chưa được cấu hình địa chỉ kho tra cứu.');return;}
+    if(kind==='context')return;
     pending.current?.abort();
     const request=new AbortController();
     pending.current=request;setBusy(true);setError('');
     try{
-      const params=new URLSearchParams({kind,q:query.trim(),after:String(after)});
-      const response=await fetch(base+'/reference?'+params,{signal:request.signal});
-      if(!response.ok)throw Error();
-      const result:Page=await response.json();
+      let result:Page;
+      if(base){
+        const params=new URLSearchParams({kind,q:query.trim(),after:String(after)});
+        const response=await fetch(base+'/reference?'+params,{signal:request.signal});
+        if(!response.ok)throw Error();
+        result=await response.json();
+      }else{
+        result=await publicReference(kind,query.trim(),after,request.signal);
+      }
       if(!request.signal.aborted)setPage(result);
     }catch{
       if(!request.signal.aborted)setError('Chưa tra được dữ liệu. Kiểm tra kết nối với máy chủ rồi thử lại.');
@@ -93,7 +90,7 @@ export function ReferenceSearch({theme,quiet,uid}:{theme:AppTheme;quiet:boolean;
       </Pressable>)}
     </View>
     {kind==='context'?<ContextDictionary key={uid} uid={uid} theme={theme}/>:<>
-    <Text style={{color:colors.textSecondary}}>{kind==='word'?'Nhập mục từ tiếng Anh để đọc định nghĩa tiếng Anh từ Wiktionary qua Kaikki.':'Nhập từ hoặc cụm tiếng Anh để tìm câu có cụm đó trong Tatoeba.'}</Text>
+    <Text style={{color:colors.textSecondary}}>{kind==='word'?'Nhập mục từ tiếng Anh để đọc định nghĩa tiếng Anh từ Wiktionary.':'Nhập từ hoặc cụm tiếng Anh để tìm câu có cụm đó trong Tatoeba.'}</Text>
     <TextInput accessibilityLabel="Từ hoặc cụm tiếng Anh" value={query} maxLength={80} autoCapitalize="none" placeholder={kind==='word'?'Nhập từ tiếng Anh':'Nhập từ hoặc cụm từ'}
       placeholderTextColor={colors.textSecondary} style={{color:colors.textPrimary,fontSize:16,minHeight:48,padding:12,backgroundColor:colors.surface,borderWidth:1,borderColor:colors.border,borderRadius:12}}
       onChangeText={value=>{reset();setQuery(value);}} returnKeyType="search" onSubmitEditing={()=>{if(query.trim())void search();}}/>

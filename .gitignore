@@ -1,0 +1,12 @@
+# Local recordings and service configuration
+/*.m4a
+/*.wav
+/*.mp3
+/.env
+/.env.*
+!/.env.example
+**/.env.local
+**/.env.*.local
+**/~$*
+/supabase/.temp/
+/supabase/.branches/
