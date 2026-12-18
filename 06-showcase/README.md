@@ -47,7 +47,7 @@ Nhóm SBTC, VKU. Đợt rà soát ngày 15/12/2026 dựa trên 36 mục của h�
 | 28 | Deployed MVP | [Các phiên bản](../05-verify-release/release-notes.md) và [biên bản Android](../05-verify-release/android.md). Bản thử cục bộ 15/12 đã mở được trên máy ảo. Bản sửa chưa phát hành lại qua EAS. |
 | 29 | Release Notes | [Ghi chú phát hành](../05-verify-release/release-notes.md) |
 | 30 | Product Usage Guide | [Hướng dẫn sử dụng](../05-verify-release/user-guide.md) |
-| 31 | Final Working Product | [Ứng dụng trên máy thử và phạm vi đã xác minh](../05-verify-release/integration-evidence.md), [luồng diễn tập](../qa/reports/acceptance.md) và [video](demo-web-mo-phong.mp4). |
+| 31 | Final Working Product | [Xem demo LingoCraft ngay trên GitHub](final-working-product.md) · [Tải video MP4](https://raw.githubusercontent.com/Kaioplass2k5/Vault-Myteam/prepare/final-showcase/06-showcase/demo-web-mo-phong.mp4) · [Chạy ứng dụng trên máy](../mobile/README.md#chạy-thử-trên-windows) |
 | 32 | Complete SDLC Artifact Repository | [Kho hồ sơ](../README.md) và [sổ rà soát](LingoCraft-Checklist-36-v3.xlsx). Những phần cần xác nhận nêu bên dưới. |
 | 33 | AI Skills Kit | [Bộ skill cho PO, BA, Dev và QA](../00-ai-harness/skills-kit.md) |
 | 34 | Product Value Assessment | [Phân tích 7 lượt bài](product-value.md) và [truy vấn tổng hợp](learning-metrics.sql) |
