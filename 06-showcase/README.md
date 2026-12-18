@@ -36,7 +36,7 @@ Nhóm SBTC, VKU. Đợt rà soát ngày 15/12/2026 dựa trên 36 mục của h�
 | 17 | Database and API foundation | [Hàm SQL làm bài](../04-architecture/lesson-practice.sql), [Edge Function](../supabase/functions/lingocraft-ai/) và [migration](../supabase/migrations/) |
 | 18 | Initial working application | [Phiên bản đầu ngày 28/11](https://github.com/Kaioplass2k5/Vault-Myteam/commit/73a741fbab674ffa9fcecdedf8e9e673485fff7d) và [biên bản cũ](../mobile/ACCEPTANCE.md) |
 | 19 | Pull Requests and code review records | [PR số 1](https://github.com/Kaioplass2k5/Vault-Myteam/pull/1), [lần review ban đầu](../05-verify-release/code-review.md) và [kết quả kiểm tra lại của AI](../05-verify-release/pr-review-independent.md). Thành viên chưa phê duyệt PR. |
-| 20 | Core MVP features | [Ứng dụng](../mobile/) và [phạm vi](../03-requirements/mvp-traceability.md) |
+| 20 | Core MVP features | [Tính năng cốt lõi, ảnh minh họa và cách demo](core-mvp-features.md) và [đối chiếu 8 user story](../03-requirements/mvp-traceability.md) |
 | 21 | Integrated frontend and backend | [Kiểm tra Auth và 22 bài trên Supabase](../05-verify-release/integration-evidence.md), [trợ giảng](../mobile/Tutor.tsx). TC-05 còn cần điện thoại thật. |
 | 22 | Test Cases and Test Data | [Kịch bản và dữ liệu thử](../qa/tests/us-03.spec.js) |
 | 23 | Unit and Integration Test Results | [Kết quả cục bộ](../05-verify-release/test-execution.md) và [CI trên Linux](https://github.com/Kaioplass2k5/Vault-Myteam/actions/runs/49436314364) |
