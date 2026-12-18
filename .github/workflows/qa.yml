@@ -5,6 +5,8 @@ on:
     paths:
       - 'mobile/**'
       - 'qa/**'
+      - 'supabase/**'
+      - 'content/tracks/**'
       - '03-requirements/user-stories/us-03-*.md'
       - '.github/workflows/qa.yml'
   workflow_dispatch:
@@ -27,6 +29,14 @@ jobs:
             qa/package-lock.json
       - run: npm ci --prefix mobile
       - run: npm ci --prefix qa
+      - run: npm run typecheck --prefix mobile
+      - run: npm run lint --prefix mobile
+      - name: Kiểm thử bài thi và thẻ từ
+        run: node --experimental-strip-types --test mobile/tests/*.test.mjs
+      - name: Tạo học liệu cho Edge Function và kiểm thử trợ giảng
+        run: |
+          node supabase/prepare-tutor.mjs
+          node --test supabase/tests/tutor.test.mjs
       - run: npx playwright install --with-deps chromium
         working-directory: qa
       - run: npm test

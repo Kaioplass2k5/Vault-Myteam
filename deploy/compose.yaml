@@ -1,0 +1,50 @@
+name: lingocraft
+services:
+  gateway:
+    image: caddy:2.11.9-alpine
+    restart: unless-stopped
+    environment:
+      API_DOMAIN: ${API_DOMAIN:?Set the public DNS name in deploy/.env}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+      - caddy_config:/config
+
+  tutor:
+    build:
+      context: ..
+      dockerfile: tutor/Dockerfile
+    restart: unless-stopped
+    environment:
+      SUPABASE_URL: ${SUPABASE_URL:?Set the app's Supabase URL}
+      SUPABASE_PUBLISHABLE_KEY: ${SUPABASE_PUBLISHABLE_KEY:?Set the app's publishable key}
+      REFERENCE_INDEX: /data/reference.sqlite
+      SPEECH_REWARD_TOKEN: ${SPEECH_REWARD_TOKEN:-}
+      LINGOCRAFT_EDITOR_IDS: ${LINGOCRAFT_EDITOR_IDS:-}
+      AZURE_SPEECH_REGION: ${AZURE_SPEECH_REGION:-}
+      AZURE_SPEECH_KEY: ${AZURE_SPEECH_KEY:-}
+    volumes:
+      - models:/app/tutor/models
+      - tutor_data:/app/tutor/.data
+      - &reference_index
+        type: bind
+        source: ${REFERENCE_DB_PATH:-../content/corpus-cache/reference.sqlite}
+        target: /data/reference.sqlite
+        read_only: true
+        bind:
+          create_host_path: false
+
+  reference:
+    build: ../content
+    restart: unless-stopped
+    volumes:
+      - *reference_index
+
+volumes:
+  certificates:
+  caddy_config:
+  models:
+  tutor_data:

@@ -1,4 +1,4 @@
-"""Local inference for the LingoCraft development build."""
+"""LingoCraft tutor API, backed by private speech and text models."""
 import asyncio
 import base64
 import io
@@ -38,6 +38,8 @@ URL = os.environ.get("SUPABASE_URL") or settings.get("EXPO_PUBLIC_SUPABASE_URL",
 KEY = os.environ.get("SUPABASE_PUBLISHABLE_KEY") or settings.get("EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY", "")
 @asynccontextmanager
 async def lifespan(app):
+    if not URL or not KEY:
+        raise RuntimeError("Set SUPABASE_URL and SUPABASE_PUBLISHABLE_KEY for tutor authentication.")
     await run_in_threadpool(speech_model)
     yield
 
@@ -48,6 +50,19 @@ app.add_middleware(CORSMiddleware, allow_origins=os.environ.get("APP_ORIGINS",
 slots = asyncio.Semaphore(2)
 phrases = {"daily":"Good morning. Nice to meet you.", "office":"Thanks for your help.",
            "exam":"Please confirm your attendance."}
+
+@app.get("/health", include_in_schema=False)
+async def health():
+    # The ASGI lifespan has already loaded Vosk before this route can serve.
+    try:
+        async with httpx.AsyncClient(timeout=2, trust_env=False) as client:
+            response = await client.get("http://127.0.0.1:8089/health")
+            response.raise_for_status()
+            if response.json().get("status") == "ok":
+                return {"status": "ok"}
+    except (httpx.HTTPError, ValueError, AttributeError):
+        pass
+    raise HTTPException(503, "Text model unavailable")
 
 async def authenticated(request: Request, authorization: str = Header("")):
     if not authorization.startswith("Bearer "):

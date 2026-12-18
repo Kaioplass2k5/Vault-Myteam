@@ -1,14 +1,16 @@
-import Constants from 'expo-constants';
 import {db} from './supabase';
 
-const metroHost=Constants.expoConfig?.hostUri;
-const devTutor=__DEV__ && metroHost ? 'http://'+metroHost+'/lingocraft-api' : undefined;
-const tutor=process.env.EXPO_PUBLIC_TUTOR_URL || devTutor || 'http://127.0.0.1:8091';
+const override = process.env.EXPO_PUBLIC_TUTOR_URL?.trim().replace(/\/+$/,'');
+const project = process.env.EXPO_PUBLIC_SUPABASE_URL?.trim().replace(/\/+$/,'');
+const tutor = override || (project && project+'/functions/v1/lingocraft-ai');
 
 export async function tutorRequest(path:string,body:BodyInit,type:string,signal?:AbortSignal){
+  if(!tutor)throw Error('Ứng dụng chưa được cấu hình địa chỉ trợ giảng.');
   const token=(await db?.auth.getSession())?.data.session?.access_token;
   if(!token)throw Error('Bạn cần đăng nhập.');
-  const response=await fetch(tutor+path,{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':type},body,signal});
+  const headers:Record<string,string>={Authorization:'Bearer '+token,'Content-Type':type};
+  if(!override && process.env.EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY)headers.apikey=process.env.EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
+  const response=await fetch(tutor+path,{method:'POST',headers,body,signal});
   if(!response.ok){
     if(response.status===401)throw Error('Phiên đăng nhập đã hết hạn.');
     const detail=await response.json().catch(()=>null);

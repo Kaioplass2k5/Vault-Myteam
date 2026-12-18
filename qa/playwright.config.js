@@ -28,7 +28,7 @@ export default defineConfig({
       EXPO_NO_TELEMETRY: '1',
       EXPO_PUBLIC_SUPABASE_URL: 'https://qa.invalid',
       EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY: 'offline-qa',
-      EXPO_PUBLIC_TUTOR_URL: 'https://qa.invalid/functions/v1/lingocraft-ai',
+      EXPO_PUBLIC_TUTOR_URL: '',
       EXPO_PUBLIC_REFERENCE_URL: '',
     },
   },

@@ -223,7 +223,7 @@ export default function App() {
           </View>
           <Text accessibilityRole="header" style={{fontSize:28,fontWeight:'800',letterSpacing:-0.8,color:c.textPrimary}}>{signup?'Tạo tài khoản học':'Chào bạn trở lại'}</Text>
           <DeckButton theme={theme} icon="logo-google" title={pairing?'Đang chờ máy tính…':googleBusy?'Đang mở Google…':'Tiếp tục với Google'} onPress={()=>googleLogin()} disabled={busy||googleBusy}/>
-          {inExpoGo&&!googleBusy&&<Pressable accessibilityRole="button" disabled={busy} onPress={()=>googleLogin(true)} style={{minHeight:44,alignItems:'center',justifyContent:'center'}}>
+          {inExpoGo&&__DEV__&&!googleBusy&&<Pressable accessibilityRole="button" disabled={busy} onPress={()=>googleLogin(true)} style={{minHeight:44,alignItems:'center',justifyContent:'center'}}>
             <Text style={{color:c.textSecondary}}>Dùng mã ghép nối với máy tính</Text>
           </Pressable>}
           {pairing&&<View style={{gap:8,padding:14,backgroundColor:c.primarySurface,borderRadius:14}}>

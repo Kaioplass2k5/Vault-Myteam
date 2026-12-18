@@ -1,0 +1,15 @@
+**
+!tutor/
+!tutor/*.py
+tutor/test_*.py
+!tutor/requirements.txt
+!mobile/
+!mobile/grammarChapters.json
+!mobile/grammarLessonBank.json
+!mobile/grammarTransfer.json
+!mobile/grammarWorkshop.json
+!mobile/chapterWriting.json
+!mobile/roleplayMissions.json
+!content/
+!content/tracks/
+!content/tracks/*.json

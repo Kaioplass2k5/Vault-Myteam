@@ -1,0 +1,3 @@
+[functions.lingocraft-ai]
+# The handler checks each access token with Supabase Auth, including asymmetric JWTs.
+verify_jwt = false

@@ -1,0 +1,58 @@
+{
+  "source": "Playwright HTML report.json",
+  "platform": "Expo Web / Microsoft Edge (msedge), mocked APIs",
+  "config": "qa/playwright.config.js with port 8198 instead of 8197 and an isolated output directory",
+  "baseCommit": "63d8795527f662e6e80208a6988dfeb74904bf48",
+  "workingTree": "local changes included",
+  "sha256Utf8Lf": {
+    "mobile/FeedbackBottomSheet.tsx": "120a65d6df41c1dca0b455c1639173378fdf8e799735e6c792d32f1de0a10ad9",
+    "mobile/LessonPractice.tsx": "83b4895d57d24d4acb032778eb429f29bb6419475099aba1088b1f33c96bc957",
+    "mobile/Tutor.tsx": "4b1878e8b16d54c4d47df8638ac4a285c64ae38d59101c036924e50574ed4e9f",
+    "mobile/tutorClient.ts": "2de540712410f867c75185867c84a47d251b7618f2b5f1709abefd593d4c9e6b",
+    "qa/tests/us-03.spec.js": "86221076c19008f7438acbc6834af04524adb58ca92dff91f998432fcdc54252",
+    "qa/playwright.config.js": "446f075b36ad4f96b48852fc51e61224af78f22b65259757607b6c58a076deb1"
+  },
+  "startTime": 1797296765979,
+  "duration": 57478.396,
+  "durationUnit": "ms",
+  "stats": {
+    "total": 5,
+    "expected": 5,
+    "unexpected": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "ok": true
+  },
+  "tests": [
+    {
+      "title": "TC-01 · AC-01 · chỉ hiện nút giải thích khi trả lời sai",
+      "duration": 21366,
+      "outcome": "expected",
+      "ok": true
+    },
+    {
+      "title": "TC-02 · AC-01/02 · sai đáp án, bấm giải thích và dùng lời giải đã lưu",
+      "duration": 4603,
+      "outcome": "expected",
+      "ok": true
+    },
+    {
+      "title": "TC-03 · AC-02 · thiếu lời giải, hỏi trợ giảng đúng câu và hiển thị kết quả",
+      "duration": 3745,
+      "outcome": "expected",
+      "ok": true
+    },
+    {
+      "title": "TC-04 · AC-03 · thử lại khi lời giải rỗng và đi tiếp khi mất kết nối",
+      "duration": 3549,
+      "outcome": "expected",
+      "ok": true
+    },
+    {
+      "title": "TC-06 · AC-01/02 · mở lại bảng khi đang chờ và khi đã có lời giải",
+      "duration": 6743,
+      "outcome": "expected",
+      "ok": true
+    }
+  ]
+}
